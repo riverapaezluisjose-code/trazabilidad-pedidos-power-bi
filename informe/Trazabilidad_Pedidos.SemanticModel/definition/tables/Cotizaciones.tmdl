@@ -1,0 +1,81 @@
+/// Cotizaciones pedidas por los clientes, con las fechas de su paso por ingeniería y comercial.
+table Cotizaciones
+	lineageTag: 595ac7fb-9a5c-5bfa-bc3b-ce22f50aed67
+
+	column Cotización
+		dataType: string
+		lineageTag: 17e2c5c1-4a59-59ef-a5a6-a88dcfca4ff6
+		summarizeBy: none
+		sourceColumn: Cotización
+
+	column Cliente
+		dataType: string
+		lineageTag: 1001168e-1b16-5f5b-8785-f4ec679462b4
+		summarizeBy: none
+		sourceColumn: Cliente
+
+	column Línea
+		dataType: string
+		lineageTag: b45e6827-bd50-554b-8689-feb59351371c
+		summarizeBy: none
+		sourceColumn: Línea
+
+	column Vendedor
+		dataType: string
+		lineageTag: 7aa1250c-3841-5bbd-a037-9d7155f4d0c8
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+	column Estado
+		dataType: string
+		lineageTag: e7d259f7-79b1-5d2b-8a99-8e2056f2ae2e
+		summarizeBy: none
+		sourceColumn: Estado
+
+	column Solicitud
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 38f3a8c4-d55e-509e-934f-093fc79ac586
+		summarizeBy: none
+		sourceColumn: Solicitud
+
+	column Envío
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: c9d81b03-1e88-5ed0-aee0-bcf121b69e86
+		summarizeBy: none
+		sourceColumn: Envío
+
+	column Aprobación
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 5dbd39eb-ae7d-5b42-940b-3312a601370e
+		summarizeBy: none
+		sourceColumn: Aprobación
+
+	/// La cotización llegó a pedido.
+	column 'Tiene pedido' =
+			Cotizaciones[Cotización] IN DISTINCT(Pedidos[Cotización])
+		dataType: boolean
+		lineageTag: 2ec8bed3-dcce-5c44-b2c2-ad694f85f19a
+		summarizeBy: none
+
+	/// Año de la solicitud. Filtra lo comercial.
+	column Año =
+			YEAR(Cotizaciones[Solicitud])
+		dataType: int64
+		formatString: 0
+		lineageTag: d221e3b5-d62b-5139-90f9-cb334e6cceb4
+		summarizeBy: none
+
+	partition Cotizaciones = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCsv("cotizaciones.csv"),
+				    Nombres = Table.RenameColumns(Origen, {{"cotizacion", "Cotización"}, {"cliente", "Cliente"}, {"linea", "Línea"}, {"vendedor", "Vendedor"}, {"estado", "Estado"}, {"solicitud", "Solicitud"}, {"envio", "Envío"}, {"aprobacion", "Aprobación"}}),
+				    Tipos = Table.TransformColumnTypes(Nombres, {{"Cotización", type text}, {"Cliente", type text}, {"Línea", type text}, {"Vendedor", type text}, {"Estado", type text}, {"Solicitud", type date}, {"Envío", type date}, {"Aprobación", type date}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

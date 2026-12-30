@@ -1,0 +1,39 @@
+/// En qué se va el tiempo de planta: dentro o fuera de un pedido.
+table 'Tipos de trabajo'
+	lineageTag: b36bb912-b85b-5fe0-b05f-acaeaee9ca55
+
+	column Tipo
+		dataType: string
+		lineageTag: 21bba19d-5d61-5dcd-87c8-529f787b2afd
+		summarizeBy: none
+		sourceColumn: [Tipo]
+		sortByColumn: Orden
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c9047c17-b665-5b0b-82f2-34a694686ace
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+	column Grupo
+		dataType: string
+		lineageTag: f32823fc-e73d-5978-9542-37c2e8e3a0db
+		summarizeBy: none
+		sourceColumn: [Grupo]
+
+	partition 'Tipos de trabajo' = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Tipo", STRING, "Orden", INTEGER, "Grupo", STRING,
+				    {
+				        {"Preparación", 1, "En pedidos"},
+				        {"Proceso", 2, "En pedidos"},
+				        {"Trabajo manual", 3, "En pedidos"},
+				        {"Apoyo", 4, "Fuera de pedidos"},
+				        {"Detención", 5, "Fuera de pedidos"},
+				        {"Descanso", 6, "Fuera de pedidos"}
+				    }
+				)

@@ -1,0 +1,104 @@
+/// Un tramo por pedido y etapa. Inicio es el primer día de la etapa; Fin es el día en que empieza la siguiente.
+table Recorrido
+	lineageTag: 058a6a42-27f6-5787-af02-ff8bab4bb28f
+
+	column Pedido
+		dataType: string
+		lineageTag: a7c84528-f7be-51c7-bb83-d12b3122217b
+		summarizeBy: none
+		sourceColumn: [Pedido]
+
+	column Código
+		dataType: string
+		lineageTag: ad7e4a3b-df08-55d1-aa65-967d55fa3e13
+		summarizeBy: none
+		sourceColumn: [Código]
+
+	column Inicio
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 52b676da-85de-5b48-b678-5bd7ef5c1c43
+		summarizeBy: none
+		sourceColumn: [Inicio]
+
+	column Fin
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 24c29e5a-efa0-55e5-89e0-b9c686cced98
+		summarizeBy: none
+		sourceColumn: [Fin]
+
+	column Días
+		dataType: int64
+		formatString: #,0
+		lineageTag: fbd8b9a4-9432-53d6-8f20-51b79c3b0744
+		summarizeBy: none
+		sourceColumn: [Días]
+
+	/// Falso en la etapa donde está hoy un pedido abierto.
+	column Terminada
+		dataType: boolean
+		lineageTag: b9f09dc6-0fb4-5877-aa94-acd9a71824cd
+		summarizeBy: none
+		sourceColumn: [Terminada]
+
+	partition Recorrido = calculated
+		mode: import
+		source =
+				// Cadena sin solapes ni huecos: cada etapa llega hasta la siguiente fecha conocida. Una fecha anterior
+				// a la que la precede se corre hasta ella; el dato mal registrado se reporta en 'Qué corregir'.
+				VAR hoy = MAX(Corte[Fecha])
+				VAR base =
+				    ADDCOLUMNS(
+				        FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido])),
+				        "@s", IF(ISBLANK(Pedidos[Solicitud]), BLANK(), MIN(Pedidos[Creado], Pedidos[Solicitud])),
+				        "@pd", Pedidos[Creado],
+				        // Fin es excluyente: un pedido abierto llega hasta el día siguiente al corte para que ese día se pinte
+				        "@fin", MAX(Pedidos[Creado], IF(ISBLANK(Pedidos[Entrega]), hoy + 1, Pedidos[Entrega]))
+				    )
+				VAR c1 =
+				    ADDCOLUMNS(
+				        base,
+				        "@fp", IF(ISBLANK(Pedidos[Fin de planeación]), BLANK(), MIN([@fin], MAX([@pd], Pedidos[Fin de planeación])))
+				    )
+				VAR c2 =
+				    ADDCOLUMNS(
+				        c1,
+				        "@ini", IF(ISBLANK(Pedidos[Inicio de fabricación]), BLANK(), MIN([@fin], MAX(COALESCE([@fp], [@pd]), Pedidos[Inicio de fabricación])))
+				    )
+				VAR c3 =
+				    ADDCOLUMNS(
+				        c2,
+				        "@ff", IF(ISBLANK(Pedidos[Fin de fabricación]), BLANK(), MIN([@fin], MAX(COALESCE([@ini], [@fp], [@pd]), Pedidos[Fin de fabricación])))
+				    )
+				VAR c4 =
+				    ADDCOLUMNS(
+				        c3,
+				        "@sb", IF(ISBLANK(Pedidos[Salida de bodega]), BLANK(), MIN([@fin], MAX(COALESCE([@ff], [@ini], [@fp], [@pd]), Pedidos[Salida de bodega])))
+				    )
+				VAR c5 =
+				    ADDCOLUMNS(
+				        c4,
+				        "@fa", IF(ISBLANK(Pedidos[Factura]), BLANK(), MIN([@fin], MAX(COALESCE([@sb], [@ff], [@ini], [@fp], [@pd]), Pedidos[Factura])))
+				    )
+				VAR t =
+				    UNION(
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "1", "Inicio", [@s], "Fin", [@pd]),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "2", "Inicio", [@pd], "Fin", COALESCE([@fp], [@ini], [@ff], [@sb], [@fa], [@fin])),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "3", "Inicio", [@fp], "Fin", COALESCE([@ini], [@ff], [@sb], [@fa], [@fin])),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "4", "Inicio", [@ini], "Fin", COALESCE([@ff], [@sb], [@fa], [@fin])),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "5", "Inicio", [@ff], "Fin", COALESCE([@sb], [@fa], [@fin])),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "6", "Inicio", [@sb], "Fin", COALESCE([@fa], [@fin])),
+				        SELECTCOLUMNS(c5, "Pedido", Pedidos[Pedido], "Código", "7", "Inicio", [@fa], "Fin", [@fin])
+				    )
+				RETURN
+				    SELECTCOLUMNS(
+				        FILTER(t, NOT ISBLANK([Inicio]) && NOT ISBLANK([Fin]) && [Fin] >= [Inicio]),
+				        "Pedido", [Pedido],
+				        "Código", [Código],
+				        "Inicio", [Inicio],
+				        "Fin", [Fin],
+				        // los días se cuentan hasta el corte, así la suma por pedido es su ciclo
+				        "Días", INT(MIN([Fin], hoy)) - INT(MIN([Inicio], hoy)),
+				        "Terminada", [Fin] <= hoy
+				    )

@@ -1,0 +1,149 @@
+{
+  "name": "Grises",
+  "dataColors": [
+    "#2F3437",
+    "#8A9096",
+    "#C4C8CC",
+    "#1F2326",
+    "#5E6469",
+    "#A9AEB3",
+    "#DADDDF",
+    "#3F454A",
+    "#7D8389",
+    "#BCC0C4"
+  ],
+  "foreground": "#1F2326",
+  "foregroundNeutralSecondary": "#4A4F54",
+  "foregroundNeutralTertiary": "#C4C8CC",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F3F4F4",
+  "backgroundNeutral": "#DADDDF",
+  "tableAccent": "#2F3437",
+  "good": "#3F454A",
+  "neutral": "#8A9096",
+  "bad": "#1F2326",
+  "maximum": "#2F3437",
+  "center": "#C4C8CC",
+  "minimum": "#ECEDEE",
+  "null": "#DADDDF",
+  "hyperlink": "#2F3437",
+  "visitedHyperlink": "#4A4F54",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2326"
+    },
+    "title": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2326"
+    },
+    "header": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#4A4F54"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#7A8087"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane": [
+          {
+            "backgroundColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#1F2326"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#DADDDF"
+              }
+            }
+          }
+        ],
+        "filterCard": [
+          {
+            "$id": "Applied",
+            "backgroundColor": {
+              "solid": {
+                "color": "#ECEDEE"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#1F2326"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#C4C8CC"
+              }
+            },
+            "inputBoxColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          },
+          {
+            "$id": "Available",
+            "backgroundColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#1F2326"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#DADDDF"
+              }
+            },
+            "inputBoxColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F4F4"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F4F4"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

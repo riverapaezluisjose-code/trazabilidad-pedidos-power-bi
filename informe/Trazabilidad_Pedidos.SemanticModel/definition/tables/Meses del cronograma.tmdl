@@ -1,0 +1,41 @@
+/// Meses para el filtro del cronograma, el más reciente primero. Sin relaciones.
+table 'Meses del cronograma'
+	lineageTag: eaeef618-ced6-5bfd-9b89-4a23538c4cfa
+
+	column Mes
+		dataType: string
+		lineageTag: 6d8f53ee-c53e-5454-8511-936fada2eb8d
+		summarizeBy: none
+		sourceColumn: [Mes]
+		sortByColumn: Orden
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 255ae928-c71c-5ee7-bdfa-1e0fdba90078
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+	column Periodo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0c79cb93-f954-5634-bad7-bf9a9c56b539
+		summarizeBy: none
+		sourceColumn: [Periodo]
+
+	partition 'Meses del cronograma' = calculated
+		mode: import
+		source =
+				VAR corte = MAX(Corte[Fecha])
+				VAR ultimo = DATE(YEAR(corte), MONTH(corte), 1)
+				RETURN
+				    SELECTCOLUMNS(
+				        GENERATESERIES(0, (YEAR(corte) - 2025) * 12 + MONTH(corte) - 1),
+				        "Mes",
+				            VAR m = EDATE(ultimo, -[Value])
+				            RETURN MID("enefebmarabrmayjunjulagosepoctnovdic", MONTH(m) * 3 - 2, 3) & " " & YEAR(m),
+				        "Orden", [Value],
+				        "Periodo", YEAR(EDATE(ultimo, -[Value])) * 100 + MONTH(EDATE(ultimo, -[Value]))
+				    )

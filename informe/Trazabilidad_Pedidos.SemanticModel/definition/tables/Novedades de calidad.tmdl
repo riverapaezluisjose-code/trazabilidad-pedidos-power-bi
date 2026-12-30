@@ -1,0 +1,52 @@
+/// No conformes de planta y reclamos de clientes.
+table 'Novedades de calidad'
+	lineageTag: 85e4141c-fe56-545c-90df-1a432165cdbb
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 9635d32c-0d39-541d-b20c-e0aa04389ae6
+		summarizeBy: none
+		sourceColumn: Fecha
+
+	column Tipo
+		dataType: string
+		lineageTag: 9d16d536-dcd5-5e38-b042-b2f2ea41816a
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Pedido
+		dataType: string
+		lineageTag: feb937bb-365a-5e80-8a76-709bfea54d52
+		summarizeBy: none
+		sourceColumn: Pedido
+
+	column Área
+		dataType: string
+		lineageTag: 4a21d684-b5e9-5949-bd59-71be4e889388
+		summarizeBy: none
+		sourceColumn: Área
+
+	column Causa
+		dataType: string
+		lineageTag: 4bbc38cc-0c21-593b-a7aa-4a4030e57698
+		summarizeBy: none
+		sourceColumn: Causa
+
+	column Estado
+		dataType: string
+		lineageTag: c2d3a22f-da66-5cad-80d4-0efe03418a5d
+		summarizeBy: none
+		sourceColumn: Estado
+
+	partition 'Novedades de calidad' = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCsv("novedades_calidad.csv"),
+				    Nombres = Table.RenameColumns(Origen, {{"fecha", "Fecha"}, {"tipo", "Tipo"}, {"pedido", "Pedido"}, {"area", "Área"}, {"causa", "Causa"}, {"estado", "Estado"}}),
+				    Tipos = Table.TransformColumnTypes(Nombres, {{"Fecha", type date}, {"Tipo", type text}, {"Pedido", type text}, {"Área", type text}, {"Causa", type text}, {"Estado", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

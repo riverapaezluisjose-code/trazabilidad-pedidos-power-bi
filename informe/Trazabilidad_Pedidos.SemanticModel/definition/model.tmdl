@@ -1,0 +1,26 @@
+model Model
+	culture: es-CO
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Cotizaciones
+ref table Pedidos
+ref table Etapas
+ref table Recorrido
+ref table Registros
+ref table Centros
+ref table 'Tipos de trabajo'
+ref table 'Novedades de calidad'
+ref table Calendario
+ref table Pasos
+ref table 'Días del cronograma'
+ref table 'Meses del cronograma'
+ref table Corte
+ref table Indicadores
+
+ref cultureInfo es-CO

@@ -1,0 +1,27 @@
+/// Columnas del cronograma, desde enero de 2025 hasta el corte.
+table 'Días del cronograma'
+	lineageTag: 4626fc62-632b-54f5-9cd2-47d54800b5f5
+
+	column Día
+		dataType: dateTime
+		formatString: dd
+		lineageTag: 270ec3b1-151a-504f-bf79-dccab5a95221
+		summarizeBy: none
+		sourceColumn: [Día]
+
+	column Periodo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 94c1ba2f-4107-55f0-9507-7fb75c761bcb
+		summarizeBy: none
+		sourceColumn: [Periodo]
+
+	partition 'Días del cronograma' = calculated
+		mode: import
+		source =
+				SELECTCOLUMNS(
+				    CALENDAR(DATE(2025, 1, 1), MAX(Corte[Fecha])),
+				    "Día", [Date],
+				    "Periodo", YEAR([Date]) * 100 + MONTH([Date])
+				)

@@ -1,0 +1,21 @@
+/// Carpeta o dirección web donde están los CSV. Termina en \ o /.
+expression RutaDatos = "https://raw.githubusercontent.com/riverapaezluisjose-code/trazabilidad-pedidos-power-bi/main/datos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 07b09e26-70af-57f3-b774-423d6935ce75
+
+	annotation PBI_ResultType = Text
+
+/// Lee un CSV de RutaDatos y deja en null las celdas vacías.
+expression LeerCsv =
+		(archivo as text) as table =>
+		    let
+		        Contenido = if Text.StartsWith(RutaDatos, "http")
+		            then Web.Contents(RutaDatos & archivo)
+		            else File.Contents(RutaDatos & archivo),
+		        Csv = Csv.Document(Contenido, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		        Encabezados = Table.PromoteHeaders(Csv, [PromoteAllScalars = true]),
+		        SinVacios = Table.TransformColumns(Encabezados, {}, each if _ = "" then null else _)
+		    in
+		        SinVacios
+	lineageTag: 9c8f6000-1e36-574d-905d-45610a912795
+
+	annotation PBI_ResultType = Function

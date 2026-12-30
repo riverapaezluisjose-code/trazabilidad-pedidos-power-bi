@@ -1,0 +1,197 @@
+/// Un pedido por fila, con las fechas que marcan cada paso hasta la entrega.
+table Pedidos
+	lineageTag: 29a09462-fda2-5366-be85-3f1796f1356d
+
+	column Pedido
+		dataType: string
+		lineageTag: 30709704-70b6-56d1-9ed3-6a253292cbc0
+		summarizeBy: none
+		sourceColumn: Pedido
+
+	column Cotización
+		dataType: string
+		lineageTag: 3a94eb78-2ace-56fc-bd01-782a2d7b6a12
+		summarizeBy: none
+		sourceColumn: Cotización
+
+	column Cliente
+		dataType: string
+		lineageTag: f76cc5cc-c85c-5ddb-99d6-04db2692b92d
+		summarizeBy: none
+		sourceColumn: Cliente
+
+	column Proyecto
+		dataType: string
+		lineageTag: 3a763913-a49e-5789-b7bd-78a8752d4127
+		summarizeBy: none
+		sourceColumn: Proyecto
+
+	column Estado
+		dataType: string
+		lineageTag: 5aaf35af-cb6f-5cbb-9cde-374f9a16c1fa
+		summarizeBy: none
+		sourceColumn: Estado
+
+	column Creado
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 9c298763-d9c3-5beb-905e-afd93364e559
+		summarizeBy: none
+		sourceColumn: Creado
+
+	column Prometido
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 1d8f6e1d-0e02-5e98-9bee-5319dff438c9
+		summarizeBy: none
+		sourceColumn: Prometido
+
+	column 'Fin de planeación'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: c8838331-1470-521c-a211-474dab314946
+		summarizeBy: none
+		sourceColumn: Fin de planeación
+
+	column 'Fin de fabricación'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: df2949b1-8ae0-59f0-bc44-dfdbec9c91d5
+		summarizeBy: none
+		sourceColumn: Fin de fabricación
+
+	column 'Salida de bodega'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 600d713b-7242-5236-a68c-e1139b48d33f
+		summarizeBy: none
+		sourceColumn: Salida de bodega
+
+	column Factura
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 5aa6086b-2ec6-5df1-b9b5-658075eb6808
+		summarizeBy: none
+		sourceColumn: Factura
+
+	column Entrega
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f5906261-fee3-56a2-813f-5929e9b46dfe
+		summarizeBy: none
+		sourceColumn: Entrega
+
+	/// Línea de la cotización del pedido.
+	column Línea =
+			VAR l = RELATED(Cotizaciones[Línea])
+			RETURN
+			    IF(ISBLANK(l), "Sin cotización", l)
+		dataType: string
+		lineageTag: 0c8a8902-5e85-52ab-8385-d6028b0d3f51
+		summarizeBy: none
+
+	/// Vendedor de la cotización del pedido.
+	column Vendedor =
+			VAR v = RELATED(Cotizaciones[Vendedor])
+			RETURN
+			    IF(ISBLANK(v), "Sin cotización", v)
+		dataType: string
+		lineageTag: 12158c0e-b858-54d9-b164-85406d99ca58
+		summarizeBy: none
+
+	/// Día en que el cliente pidió la cotización.
+	column Solicitud =
+			RELATED(Cotizaciones[Solicitud])
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 8f13275a-4009-504e-83e3-a9a154f35221
+		summarizeBy: none
+
+	/// El pedido apunta a una cotización que existe.
+	column 'Cotización hallada' =
+			NOT ISBLANK(RELATED(Cotizaciones[Cotización]))
+		dataType: boolean
+		lineageTag: c21a0fef-1c3d-574f-b464-d761a2e57f62
+		summarizeBy: none
+
+	/// Etiqueta para filtros y cronograma.
+	column 'Pedido y proyecto' =
+			Pedidos[Pedido] & "  ·  " & Pedidos[Proyecto]
+		dataType: string
+		lineageTag: 36734f77-9645-5b95-a9d9-74d753e19608
+		summarizeBy: none
+
+	/// Empezó con horas válidas de fabricación en planta.
+	column 'Inicio de fabricación' =
+			VAR p = Pedidos[Pedido]
+			RETURN
+			    MINX(
+			        FILTER(
+			            ALLNOBLANKROW(Registros[Pedido], Registros[Fecha], Registros[Tipo], Registros[Completa]),
+			            Registros[Pedido] = p && Registros[Completa] && Registros[Tipo] IN {"Preparación", "Proceso", "Trabajo manual"}
+			        ),
+			        Registros[Fecha]
+			    )
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 2610d3ad-9363-581b-bc03-e2dbe020d3bd
+		summarizeBy: none
+
+	/// Día de la entrega; si el pedido sigue abierto, la fecha de corte.
+	column 'Fin del ciclo' =
+			VAR hoy = MAX(Corte[Fecha])
+			RETURN
+			    COALESCE(Pedidos[Entrega], hoy)
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 5d5fe578-ae23-52d9-b3d4-ef06e93ea2e3
+		summarizeBy: none
+
+	/// Dónde está el pedido a la fecha de corte.
+	column 'Dónde va' =
+			SWITCH(
+			    TRUE(),
+			    NOT ISBLANK(Pedidos[Entrega]), "Entregado",
+			    NOT ISBLANK(Pedidos[Factura]), "Entrega",
+			    NOT ISBLANK(Pedidos[Salida de bodega]), "Facturación",
+			    NOT ISBLANK(Pedidos[Fin de fabricación]), "Bodega",
+			    NOT ISBLANK(Pedidos[Inicio de fabricación]), "Fabricación",
+			    NOT ISBLANK(Pedidos[Fin de planeación]), "Espera de fabricación",
+			    "Planeación"
+			)
+		dataType: string
+		lineageTag: 28be92ff-4c74-5038-b3c0-029c321d10a9
+		summarizeBy: none
+
+	/// Días que lleva en la etapa actual. Vacío si ya se entregó.
+	column 'Días en el paso' =
+			VAR hoy = MAX(Corte[Fecha])
+			VAR desde =
+			    SWITCH(
+			        Pedidos[Dónde va],
+			        "Planeación", Pedidos[Creado],
+			        "Espera de fabricación", Pedidos[Fin de planeación],
+			        "Fabricación", Pedidos[Inicio de fabricación],
+			        "Bodega", Pedidos[Fin de fabricación],
+			        "Facturación", Pedidos[Salida de bodega],
+			        "Entrega", Pedidos[Factura]
+			    )
+			RETURN
+			    IF(NOT ISBLANK(desde), MAX(0, INT(hoy) - INT(desde)))
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8569c4aa-8ed4-520a-9a4b-9e85837fa316
+		summarizeBy: none
+
+	partition Pedidos = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCsv("pedidos.csv"),
+				    Nombres = Table.RenameColumns(Origen, {{"pedido", "Pedido"}, {"cotizacion", "Cotización"}, {"cliente", "Cliente"}, {"proyecto", "Proyecto"}, {"estado", "Estado"}, {"fecha_pedido", "Creado"}, {"fecha_prometida", "Prometido"}, {"fin_planeacion", "Fin de planeación"}, {"fin_fabricacion", "Fin de fabricación"}, {"salida_bodega", "Salida de bodega"}, {"factura", "Factura"}, {"entrega", "Entrega"}}),
+				    Tipos = Table.TransformColumnTypes(Nombres, {{"Pedido", type text}, {"Cotización", type text}, {"Cliente", type text}, {"Proyecto", type text}, {"Estado", type text}, {"Creado", type date}, {"Prometido", type date}, {"Fin de planeación", type date}, {"Fin de fabricación", type date}, {"Salida de bodega", type date}, {"Factura", type date}, {"Entrega", type date}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

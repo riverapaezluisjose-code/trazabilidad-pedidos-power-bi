@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "01_panorama",
+    "02_pedidos_abiertos",
+    "03_dia_a_dia",
+    "04_un_pedido",
+    "05_cuellos_de_botella",
+    "06_cotizaciones",
+    "07_planta",
+    "08_datos_por_corregir"
+  ],
+  "activePageName": "01_panorama"
+}

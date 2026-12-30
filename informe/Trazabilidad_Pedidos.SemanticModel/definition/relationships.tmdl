@@ -1,0 +1,31 @@
+relationship 15539757-a15b-56d8-8b3a-623ead793e21
+	fromColumn: Pedidos.Cotización
+	toColumn: Cotizaciones.Cotización
+
+relationship 7a2f37da-aa29-59c3-ab7f-00e165913780
+	fromColumn: Pedidos.Creado
+	toColumn: Calendario.Fecha
+
+relationship 5e3a7491-4a46-5f86-bc0d-b72e8449f44e
+	fromColumn: Recorrido.Pedido
+	toColumn: Pedidos.Pedido
+
+relationship 0ed14154-3470-5d43-9fe2-9ca87bb896bb
+	fromColumn: Recorrido.Código
+	toColumn: Etapas.Código
+
+relationship 2aaef693-b163-5e5b-8e2e-d4b632e871fa
+	fromColumn: Registros.Pedido
+	toColumn: Pedidos.Pedido
+
+relationship 976ddcf0-2f48-5e39-b893-3f73561afc01
+	fromColumn: Registros.'Id centro'
+	toColumn: Centros.'Id centro'
+
+relationship 971b0abe-bf5f-538e-9b4e-89e7ad6663d1
+	fromColumn: Registros.Tipo
+	toColumn: 'Tipos de trabajo'.Tipo
+
+relationship e3c62777-d547-5fb1-8126-23f25d417d66
+	fromColumn: 'Novedades de calidad'.Pedido
+	toColumn: Pedidos.Pedido

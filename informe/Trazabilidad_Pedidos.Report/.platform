@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Trazabilidad_Pedidos"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0eb1dc6f-08dd-5e4e-9c28-ead47ff8a03f"
+  }
+}

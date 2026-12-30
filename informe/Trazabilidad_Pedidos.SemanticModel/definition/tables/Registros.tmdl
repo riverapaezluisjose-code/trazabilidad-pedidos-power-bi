@@ -1,0 +1,104 @@
+/// Horas registradas en planta, una fila por labor de un operario.
+table Registros
+	lineageTag: 887d2021-bc70-5a32-801b-acc5b3b94872
+
+	column Fecha
+		dataType: dateTime
+		formatString: d/m
+		lineageTag: f22b6de4-48be-568e-8149-2bd6d3215bfd
+		summarizeBy: none
+		sourceColumn: Fecha
+
+	column Operario
+		dataType: string
+		lineageTag: 6c262d47-8875-5b63-ac25-866402d0cf2a
+		summarizeBy: none
+		sourceColumn: Operario
+
+	column Pedido
+		dataType: string
+		lineageTag: 61c86595-2a10-59fa-9141-50a95ad9cd88
+		summarizeBy: none
+		sourceColumn: Pedido
+
+	column 'Id centro'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 908f581a-de54-527b-88dc-2f686f6c1e4b
+		summarizeBy: none
+		sourceColumn: Id centro
+
+	column Tipo
+		dataType: string
+		lineageTag: 0e7b57cd-de01-59f4-9a21-d767a2d11584
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Máquina
+		dataType: string
+		lineageTag: b5a8eb23-5222-598a-ad53-2b0c7acc704d
+		summarizeBy: none
+		sourceColumn: Máquina
+
+	column Inicio
+		dataType: dateTime
+		formatString: hh:nn
+		lineageTag: 0dae820b-936c-54ee-a11e-f4817082b5e7
+		summarizeBy: none
+		sourceColumn: Inicio
+
+	column Fin
+		dataType: dateTime
+		formatString: hh:nn
+		lineageTag: b268179f-db59-5fc2-9cd2-74a66a24f7be
+		summarizeBy: none
+		sourceColumn: Fin
+
+	column Horas
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9e39be65-62e2-5018-a33a-695a51196978
+		summarizeBy: none
+		sourceColumn: Horas
+
+	column Estado
+		dataType: string
+		lineageTag: 955f33ac-90ee-55dc-8081-89a7c21073d4
+		summarizeBy: none
+		sourceColumn: Estado
+
+	column Completa
+		dataType: boolean
+		lineageTag: e5749e8b-da4e-54b9-980a-3fccb665a286
+		summarizeBy: none
+		sourceColumn: Completa
+
+	/// Lunes de la semana de la labor.
+	column Semana =
+			Registros[Fecha] + 1 - WEEKDAY(Registros[Fecha], 2)
+		dataType: dateTime
+		formatString: dd/mm/yy
+		lineageTag: bbf23a23-3e4b-5d77-a06a-d11623285cc0
+		summarizeBy: none
+
+	/// Año de la labor. Filtra la página Planta.
+	column Año =
+			YEAR(Registros[Fecha])
+		dataType: int64
+		formatString: 0
+		lineageTag: e5e2e613-43b5-5f54-a74f-a2f4981a7f69
+		summarizeBy: none
+
+	partition Registros = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCsv("labores.csv"),
+				    Nombres = Table.RenameColumns(Origen, {{"fecha", "Fecha"}, {"operario", "Operario"}, {"pedido", "Pedido"}, {"id_centro", "Id centro"}, {"tipo", "Tipo"}, {"maquina", "Máquina"}, {"inicio", "Inicio"}, {"fin", "Fin"}, {"horas", "Horas"}, {"estado", "Estado"}}),
+				    Tipos = Table.TransformColumnTypes(Nombres, {{"Fecha", type date}, {"Operario", type text}, {"Pedido", type text}, {"Id centro", Int64.Type}, {"Tipo", type text}, {"Máquina", type text}, {"Inicio", type time}, {"Fin", type time}, {"Horas", type number}, {"Estado", type text}}, "en-US"),
+				    Validas = Table.AddColumn(Tipos, "Completa", each [Estado] = "OK", type logical)
+				in
+				    Validas
+
+	annotation PBI_ResultType = Table

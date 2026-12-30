@@ -1,0 +1,53 @@
+/// Etapas del ciclo en orden, con el área que responde por cada una.
+table Etapas
+	lineageTag: 20abc37b-dab8-574e-8d89-0229e9a1d1d7
+
+	column Código
+		dataType: string
+		lineageTag: 5f66713d-e911-5ba8-8278-2abedb52e45d
+		summarizeBy: none
+		sourceColumn: [Código]
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 506c5442-74bf-5c3d-b29c-f0eb63d911f0
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+	column Etapa
+		dataType: string
+		lineageTag: 93364720-b8af-56c3-93b3-62a6e1ad3ece
+		summarizeBy: none
+		sourceColumn: [Etapa]
+		sortByColumn: Orden
+
+	column Área
+		dataType: string
+		lineageTag: 6ef43cf3-5333-57e7-8d63-9e38e4b54c64
+		summarizeBy: none
+		sourceColumn: [Área]
+
+	column Color
+		dataType: string
+		isHidden
+		lineageTag: 842aba8b-8233-5a87-8bb5-4384d64f962b
+		summarizeBy: none
+		sourceColumn: [Color]
+
+	partition Etapas = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Código", STRING, "Orden", INTEGER, "Etapa", STRING, "Área", STRING, "Color", STRING,
+				    {
+				        {"1", 1, "Cotización", "Ventas", "#A9AEB3"},
+				        {"2", 2, "Planeación", "Planeación", "#CDD0D3"},
+				        {"3", 3, "Espera de fabricación", "Planeación", "#ECEDEE"},
+				        {"4", 4, "Fabricación", "Planta", "#2F3437"},
+				        {"5", 5, "Bodega", "Bodega", "#B5B9BD"},
+				        {"6", 6, "Facturación", "Contabilidad", "#8E949A"},
+				        {"7", 7, "Entrega", "Transporte", "#666C72"}
+				    }
+				)

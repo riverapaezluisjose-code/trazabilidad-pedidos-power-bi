@@ -1,0 +1,667 @@
+/// Todas las medidas del informe, por carpeta.
+table Indicadores
+	lineageTag: d7892e59-374d-58cd-ab60-98c1ddc3e029
+
+	/// Solo etapas terminadas: un pedido que sigue parado todavía no dice cuánto tarda la etapa.
+	measure 'Días promedio' =
+			CALCULATE(AVERAGE(Recorrido[Días]), KEEPFILTERS(Recorrido[Terminada] = TRUE()))
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: ece4a111-4ba8-5815-be38-b2aba5b12a35
+
+	measure 'Días mediana' =
+			CALCULATE(MEDIAN(Recorrido[Días]), KEEPFILTERS(Recorrido[Terminada] = TRUE()))
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: 1cd01650-29ed-5d27-8b3f-c561d54ac845
+
+	/// Parte del ciclo que ocupa la etapa: su promedio sobre la suma de los promedios de todas.
+	measure 'Peso en el ciclo' =
+			VAR ciclo = SUMX(ALL(Etapas), [Días promedio])
+			VAR etapa = [Días promedio]
+			RETURN
+			    IF(ciclo > 0, etapa / ciclo)
+		formatString: 0%
+		displayFolder: Días
+		lineageTag: 3f813ce7-2c53-5913-953d-83d71124f28d
+
+	/// Pedidos que ya terminaron la etapa.
+	measure 'Pedidos con la etapa' =
+			CALCULATE(DISTINCTCOUNT(Recorrido[Pedido]), KEEPFILTERS(Recorrido[Terminada] = TRUE()))
+		formatString: #,0
+		displayFolder: Días
+		lineageTag: f2b02fad-87e7-56f7-9206-801e76795b47
+
+	measure 'Días del pedido' =
+			IF(DISTINCTCOUNTNOBLANK(Pedidos[Pedido]) = 1, SUMX(Recorrido, Recorrido[Días]))
+		formatString: #,0
+		displayFolder: Días
+		lineageTag: 9d3be7be-1ee2-51fb-a143-9fff362f6744
+
+	/// De la solicitud (o el pedido, si no hay cotización) a la entrega. Solo pedidos entregados.
+	measure 'Solicitud a entrega (días)' =
+			AVERAGEX(
+			    FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Entrega]) && COALESCE(Pedidos[Solicitud], Pedidos[Creado]) <= Pedidos[Entrega]),
+			    INT(Pedidos[Entrega]) - INT(COALESCE(Pedidos[Solicitud], Pedidos[Creado]))
+			)
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: 6ccf7e00-625c-5354-b2eb-b7541f444b21
+
+	/// Del pedido a la entrega.
+	measure 'Creación a entrega (días)' =
+			AVERAGEX(
+			    FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Entrega]) && Pedidos[Creado] <= Pedidos[Entrega]),
+			    INT(Pedidos[Entrega]) - INT(Pedidos[Creado])
+			)
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: 26243508-ac67-5b8d-b76b-847861b3d52d
+
+	/// De la solicitud del cliente al pedido.
+	measure 'Solicitud a pedido (días)' =
+			AVERAGEX(
+			    FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Solicitud]) && Pedidos[Solicitud] <= Pedidos[Creado]),
+			    INT(Pedidos[Creado]) - INT(Pedidos[Solicitud])
+			)
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: 87ce1d47-697d-5d53-b1d4-32b4114eda41
+
+	/// De la solicitud al envío de la cotización.
+	measure 'Días hasta enviar' =
+			AVERAGEX(
+			    FILTER(
+			        Cotizaciones,
+			        NOT ISBLANK(Cotizaciones[Solicitud]) && NOT ISBLANK(Cotizaciones[Envío]) && Cotizaciones[Solicitud] <= Cotizaciones[Envío]
+			    ),
+			    INT(Cotizaciones[Envío]) - INT(Cotizaciones[Solicitud])
+			)
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: a5550ad7-ef31-5ee8-bea6-75016350e9ae
+
+	/// Del envío a la aprobación del cliente.
+	measure 'Días hasta aprobar' =
+			AVERAGEX(
+			    FILTER(
+			        Cotizaciones,
+			        NOT ISBLANK(Cotizaciones[Envío]) && NOT ISBLANK(Cotizaciones[Aprobación]) && Cotizaciones[Envío] <= Cotizaciones[Aprobación]
+			    ),
+			    INT(Cotizaciones[Aprobación]) - INT(Cotizaciones[Envío])
+			)
+		formatString: 0.0
+		displayFolder: Días
+		lineageTag: 2f041065-12ea-5c1a-9fae-973f8a65c7fc
+
+	/// La etapa con más días promedio en lo que está filtrado, en una frase.
+	measure 'Cuello de botella' =
+			VAR con_dias =
+			    FILTER(
+			        ADDCOLUMNS(SUMMARIZE(Etapas, Etapas[Etapa], Etapas[Orden]), "@d", [Días promedio]),
+			        NOT ISBLANK([@d])
+			    )
+			VAR mayor = TOPN(1, con_dias, [@d], DESC, Etapas[Orden], ASC)
+			VAR dias = MAXX(mayor, [@d])
+			VAR parte = DIVIDE(dias, SUMX(ALL(Etapas), [Días promedio]))
+			RETURN
+			    IF(
+			        NOT ISEMPTY(con_dias),
+			        "El cuello de botella es " & MAXX(mayor, Etapas[Etapa]) & ": " & FORMAT(dias, "0.0", "es-CO") & " días, "
+			            & FORMAT(parte * 100, "0", "es-CO") & " % del ciclo"
+			    )
+		displayFolder: Días
+		lineageTag: bea0919d-e796-59c7-ae17-3d812d940da4
+
+	/// Resalta la barra de la etapa más larga.
+	measure 'Tono de la etapa' =
+			VAR dias = [Días promedio]
+			VAR mayor = CALCULATE(MAXX(VALUES(Etapas[Etapa]), [Días promedio]), REMOVEFILTERS(Etapas))
+			RETURN
+			    IF(NOT ISBLANK(dias) && dias = mayor, "#1F2326", "#A9AEB3")
+		displayFolder: Días
+		lineageTag: e0ab3c6c-ae3a-52cd-a9ae-fab8d2e9e002
+
+	/// Promedio de la etapa en el periodo filtrado sobre su promedio de todo el periodo. 1,00 es lo normal.
+	measure 'Días frente a lo usual' =
+			DIVIDE([Días promedio], CALCULATE([Días promedio], REMOVEFILTERS(Calendario)))
+		formatString: 0.00
+		displayFolder: Días
+		lineageTag: ca301e80-1aee-55da-ad22-d8061aae5ead
+
+	measure 'Tono del mapa' =
+			VAR r = [Días frente a lo usual]
+			RETURN
+			    IF(NOT ISBLANK(r), SWITCH(TRUE(), r < 1.1, "#F3F4F4", r < 1.35, "#CDD0D3", r <= 1.75, "#8E949A", "#2F3437"))
+		displayFolder: Días
+		lineageTag: e5e79dad-153c-5b19-86ff-9e7888eae974
+
+	measure 'Letra del mapa' =
+			VAR r = [Días frente a lo usual]
+			RETURN
+			    IF(NOT ISBLANK(r), IF(r < 1.35, "#1F2326", "#FFFFFF"))
+		displayFolder: Días
+		lineageTag: 96f9f01e-7287-55fe-b527-257d86ade44e
+
+	/// Cuántas veces lo usual tardó un pedido en la etapa. Vacío si estuvo cerca de lo normal.
+	measure 'Exceso del pedido' =
+			VAR dias = [Días del pedido]
+			VAR usual = CALCULATE([Días promedio], REMOVEFILTERS(Pedidos), REMOVEFILTERS(Calendario))
+			RETURN
+			    // Con menos de tres días de diferencia no se marca: en una etapa corta un día ya parece mucho.
+			    IF(HASONEVALUE(Etapas[Etapa]) && dias - usual >= 3, DIVIDE(dias, usual))
+		formatString: 0.00
+		displayFolder: Días
+		lineageTag: 179c1df0-468e-5be2-b079-fb83e7b65697
+
+	measure 'Tono del pedido' =
+			VAR r = [Exceso del pedido]
+			RETURN
+			    IF(NOT ISBLANK(r) && r >= 1.5, SWITCH(TRUE(), r < 2, "#CDD0D3", r < 3, "#8E949A", "#2F3437"), "#FFFFFF")
+		displayFolder: Días
+		lineageTag: 071055e7-1ea3-5272-805d-37d171cf7be8
+
+	measure 'Letra del pedido' =
+			IF([Exceso del pedido] >= 2, "#FFFFFF", "#1F2326")
+		displayFolder: Días
+		lineageTag: 7773b5c6-ca14-5c76-a1b1-a5134702b5e2
+
+	measure 'Pedidos creados' =
+			CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(NOT ISBLANK(Pedidos[Pedido])))
+		formatString: #,0
+		displayFolder: Totales
+		lineageTag: 74c9e372-54f5-5c14-bebf-a85539cb2144
+
+	measure 'Pedidos entregados' =
+			CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(NOT ISBLANK(Pedidos[Pedido])), KEEPFILTERS(NOT ISBLANK(Pedidos[Entrega])))
+		formatString: #,0
+		displayFolder: Totales
+		lineageTag: 5b726a15-416a-5c24-82eb-cbbc1d95071d
+
+	measure 'Pedidos abiertos' =
+			CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(NOT ISBLANK(Pedidos[Pedido])), KEEPFILTERS(Pedidos[Dónde va] <> "Entregado"))
+		formatString: #,0
+		displayFolder: Abiertos
+		lineageTag: 2cba3f11-1ae6-58c9-b6a4-471f7d24f1db
+
+	/// Pedidos abiertos que hoy están en cada etapa.
+	measure 'Abiertos en la etapa' =
+			CALCULATE([Pedidos abiertos], TREATAS(VALUES(Etapas[Etapa]), Pedidos[Dónde va]))
+		formatString: #,0
+		displayFolder: Abiertos
+		lineageTag: fd733669-450e-5228-bc23-71b7f0d0dd81
+
+	measure 'Días sin avanzar' =
+			IF(DISTINCTCOUNTNOBLANK(Pedidos[Pedido]) = 1, SUM(Pedidos[Días en el paso]))
+		formatString: #,0
+		displayFolder: Abiertos
+		lineageTag: c6d8f2fe-706a-50d2-bdad-eff2e87533e9
+
+	/// Prometido de los pedidos abiertos.
+	measure 'Entrega prometida' =
+			IF(NOT ISBLANK([Días sin avanzar]), MAX(Pedidos[Prometido]))
+		formatString: dd/mm/yyyy
+		displayFolder: Abiertos
+		lineageTag: af8db3b3-fcef-58d4-98a7-dd64dc2d92f4
+
+	/// Pedidos abiertos con la promesa ya vencida al corte.
+	measure 'Días de atraso' =
+			VAR hoy = MAX(Corte[Fecha])
+			VAR p = [Entrega prometida]
+			RETURN
+			    IF(NOT ISBLANK(p) && p < hoy, INT(hoy) - INT(p))
+		formatString: #,0
+		displayFolder: Abiertos
+		lineageTag: 101630de-9a34-53ef-b58c-fc540a7c261d
+
+	measure 'Entregas con promesa' =
+			COUNTROWS(FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Entrega]) && NOT ISBLANK(Pedidos[Prometido])))
+		formatString: #,0
+		displayFolder: Fecha prometida
+		lineageTag: 6740d259-cba1-5858-8660-020640ffaba3
+
+	measure 'Entregas a tiempo' =
+			COUNTROWS(FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Entrega]) && NOT ISBLANK(Pedidos[Prometido]) && Pedidos[Entrega] <= Pedidos[Prometido]))
+		formatString: #,0
+		displayFolder: Fecha prometida
+		lineageTag: dc622426-c7f0-5226-a1c1-f16a4cb2e1bb
+
+	/// Entregado en la fecha prometida o antes.
+	measure '% a tiempo' =
+			DIVIDE([Entregas a tiempo], [Entregas con promesa])
+		formatString: 0%
+		displayFolder: Fecha prometida
+		lineageTag: 133b0e1b-9ec4-5b2d-bf7f-f537c34533bc
+
+	/// Solo entre las entregas que llegaron tarde.
+	measure 'Atraso promedio (días)' =
+			AVERAGEX(
+			    FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK(Pedidos[Entrega]) && NOT ISBLANK(Pedidos[Prometido]) && Pedidos[Entrega] > Pedidos[Prometido]),
+			    INT(Pedidos[Entrega]) - INT(Pedidos[Prometido])
+			)
+		formatString: 0.0
+		displayFolder: Fecha prometida
+		lineageTag: c859c3ec-6304-5fbb-8414-c6e7674b00d7
+
+	/// Sin entregar y con la fecha prometida vencida.
+	measure 'Atrasados al corte' =
+			VAR hoy = MAX(Corte[Fecha])
+			RETURN
+			    COUNTROWS(
+			        FILTER(
+			            Pedidos,
+			            NOT ISBLANK(Pedidos[Pedido])
+			                && ISBLANK(Pedidos[Entrega])
+			                && NOT ISBLANK(Pedidos[Prometido])
+			                && Pedidos[Prometido] < hoy
+			        )
+			    ) + 0
+		formatString: #,0
+		displayFolder: Fecha prometida
+		lineageTag: 7ff4da2c-ce19-53ee-a658-ced54f5e6841
+
+	measure 'Cotizaciones pedidas' =
+			CALCULATE(COUNTROWS(Cotizaciones), KEEPFILTERS(NOT ISBLANK(Cotizaciones[Cotización])))
+		formatString: #,0
+		displayFolder: Cotizaciones
+		lineageTag: 61ad67ff-b4ec-53f5-8874-1bc75a385dc9
+
+	measure 'Cotizaciones ganadas' =
+			CALCULATE([Cotizaciones pedidas], KEEPFILTERS(Cotizaciones[Tiene pedido] = TRUE()))
+		formatString: #,0
+		displayFolder: Cotizaciones
+		lineageTag: 62e4af86-d3a9-5ba9-97b2-f790b0b82aee
+
+	/// Cotizaciones que llegaron a pedido.
+	measure '% que llega a pedido' =
+			DIVIDE([Cotizaciones ganadas], [Cotizaciones pedidas])
+		formatString: 0%
+		displayFolder: Cotizaciones
+		lineageTag: 12980924-80ef-5e68-8dbe-a2986c989d57
+
+	/// Preparación, proceso y trabajo manual, sin los registros incompletos.
+	measure 'Horas en pedidos' =
+			CALCULATE(SUM(Registros[Horas]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Grupo] = "En pedidos"))
+		formatString: #,0.0
+		displayFolder: Planta
+		lineageTag: af936fb1-e0c0-561a-8bc5-7081471fb132
+
+	measure 'Horas de preparación' =
+			CALCULATE(SUM(Registros[Horas]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Tipo] = "Preparación"))
+		formatString: #,0.0
+		displayFolder: Planta
+		lineageTag: 9a0012a1-f64e-5dc9-bd4b-7a07929398f9
+
+	measure 'Horas de apoyo' =
+			CALCULATE(SUM(Registros[Horas]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Tipo] = "Apoyo"))
+		formatString: #,0.0
+		displayFolder: Planta
+		lineageTag: b3c48975-d58a-52a2-8b05-08dce49d193f
+
+	measure 'Horas detenidas' =
+			CALCULATE(SUM(Registros[Horas]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Tipo] = "Detención")) + 0
+		formatString: #,0.0
+		displayFolder: Planta
+		lineageTag: d2612733-cc5c-5dff-ad9b-d8fef66876c7
+
+	/// Todos los tipos de trabajo.
+	measure 'Horas completas' =
+			CALCULATE(SUM(Registros[Horas]), KEEPFILTERS(Registros[Completa] = TRUE()))
+		formatString: #,0.0
+		displayFolder: Planta
+		lineageTag: 2a94724d-3c45-54e2-a141-35b45d7529a6
+
+	/// Parte de las horas en pedidos que se va preparando máquinas.
+	measure '% preparación' =
+			DIVIDE([Horas de preparación], [Horas en pedidos])
+		formatString: 0%
+		displayFolder: Planta
+		lineageTag: a5702bb3-00a6-59d6-86d0-03a8c697a82f
+
+	measure 'Operarios con horas' =
+			CALCULATE(DISTINCTCOUNT(Registros[Operario]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Grupo] = "En pedidos"))
+		formatString: #,0
+		displayFolder: Planta
+		lineageTag: c0691ec5-a572-56df-84a4-f39347b10c5f
+
+	measure 'Días trabajados' =
+			CALCULATE(DISTINCTCOUNT(Registros[Fecha]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Grupo] = "En pedidos"))
+		formatString: #,0
+		displayFolder: Planta
+		lineageTag: 3ae8ae2e-31ff-5b39-88b4-8cd147339215
+
+	/// Días entre el primero y el último en que nadie trabajó el pedido, con domingos y festivos.
+	measure 'Días quietos en planta' =
+			VAR a = [Empezó]
+			VAR b = [Terminó]
+			RETURN
+			    IF(NOT ISBLANK(a), INT(b) - INT(a) + 1 - [Días trabajados])
+		formatString: #,0
+		displayFolder: Planta
+		lineageTag: efdae1bf-b36a-52a6-90a6-d94f5a3a8d36
+
+	measure 'Pedidos trabajados' =
+			COUNTROWS(FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && [Horas en pedidos] > 0))
+		formatString: #,0
+		displayFolder: Planta
+		lineageTag: 2688204b-9a6b-5a58-b3df-eed8992349b6
+
+	/// Sin hora de fin o con fin antes del inicio. Quedan por fuera de los totales.
+	measure 'Registros incompletos' =
+			CALCULATE(COUNTROWS(Registros), KEEPFILTERS(Registros[Completa] = FALSE()))
+		formatString: #,0
+		displayFolder: Planta
+		lineageTag: a52ae970-f7a9-5526-965d-fda1a6da64ac
+
+	measure 'Horas de un pedido' =
+			AVERAGEX(FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && [Horas en pedidos] > 0), [Horas en pedidos])
+		formatString: 0.0
+		displayFolder: Planta
+		lineageTag: 6f6c8843-7789-5035-97d2-31492048dc4a
+
+	measure Empezó =
+			CALCULATE(MIN(Registros[Fecha]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Grupo] = "En pedidos"))
+		formatString: dd/mm/yyyy
+		displayFolder: Planta
+		lineageTag: cd8da9b7-b9bb-5020-be47-d28f85d0ed41
+
+	measure Terminó =
+			CALCULATE(MAX(Registros[Fecha]), KEEPFILTERS(Registros[Completa] = TRUE()), KEEPFILTERS('Tipos de trabajo'[Grupo] = "En pedidos"))
+		formatString: dd/mm/yyyy
+		displayFolder: Planta
+		lineageTag: 0d89bacd-3e2c-5737-9208-568aa917e5cb
+
+	/// Para la matriz por centro y día. Solo con un pedido elegido.
+	measure 'Horas de la fecha' =
+			IF(HASONEVALUE(Pedidos[Pedido]), [Horas en pedidos])
+		formatString: 0.0
+		displayFolder: Planta
+		lineageTag: 122ee02d-3444-5850-a916-64c17623d2b3
+
+	measure 'Tono de horas' =
+			VAR h = [Horas de la fecha]
+			RETURN
+			    IF(NOT ISBLANK(h), SWITCH(TRUE(), h > 12, "#2F3437", h > 6, "#666C72", h > 3, "#B5B9BD", "#E6E8E9"))
+		displayFolder: Planta
+		lineageTag: 6b761e6c-7cd3-5b85-96a9-eb7c1ff15066
+
+	measure 'Letra de horas' =
+			VAR h = [Horas de la fecha]
+			RETURN
+			    IF(h > 6, "#FFFFFF", IF(h > 0, "#1F2326"))
+		displayFolder: Planta
+		lineageTag: 2b17d664-57f4-5715-a468-09799359b8c4
+
+	measure 'No conformes' =
+			CALCULATE(COUNTROWS('Novedades de calidad'), KEEPFILTERS('Novedades de calidad'[Tipo] = "No conforme"))
+		formatString: #,0
+		displayFolder: Reclamos y no conformes
+		lineageTag: b33bf674-4aae-5905-9767-57e00c2c7c4b
+
+	measure Reclamos =
+			CALCULATE(COUNTROWS('Novedades de calidad'), KEEPFILTERS('Novedades de calidad'[Tipo] = "Reclamo"))
+		formatString: #,0
+		displayFolder: Reclamos y no conformes
+		lineageTag: 5191f2ff-a309-595f-b09f-66c923bf5048
+
+	measure 'Pedidos con reclamo' =
+			COUNTROWS(FILTER(Pedidos, NOT ISBLANK(Pedidos[Pedido]) && [Reclamos] > 0))
+		formatString: #,0
+		displayFolder: Reclamos y no conformes
+		lineageTag: b46996c4-8be0-56d8-8b1a-6250bcd8839b
+
+	/// Pedidos entregados con reclamo sobre pedidos entregados.
+	measure '% con reclamo' =
+			DIVIDE(CALCULATE([Pedidos con reclamo], KEEPFILTERS(NOT ISBLANK(Pedidos[Entrega]))), [Pedidos entregados])
+		formatString: 0.0%
+		displayFolder: Reclamos y no conformes
+		lineageTag: 24ada68a-ca70-554a-b2a6-e3dee9cb0603
+
+	/// Datos del pedido que faltan o no cuadran.
+	measure 'Qué corregir' =
+			IF(
+			    HASONEVALUE(Pedidos[Pedido]),
+			    VAR hoy = MAX(Corte[Fecha])
+			    VAR ref = MAX(Pedidos[Cotización])
+			    VAR existe = NOT ISEMPTY(FILTER(Pedidos, Pedidos[Cotización hallada]))
+			    VAR envio = MAXX(Pedidos, RELATED(Cotizaciones[Envío]))
+			    VAR aprobado = MAXX(Pedidos, RELATED(Cotizaciones[Aprobación]))
+			    VAR pd = MAX(Pedidos[Creado])
+			    VAR ini = MAX(Pedidos[Inicio de fabricación])
+			    VAR fin = MAX(Pedidos[Fin de fabricación])
+			    VAR fac = MAX(Pedidos[Factura])
+			    VAR entrega = MAX(Pedidos[Entrega])
+			    VAR reglas =
+			        FILTER(
+			            {
+			                (1, "No dice de qué cotización viene", ISBLANK(ref)),
+			                (2, "El número de cotización no aparece en el CRM", NOT ISBLANK(ref) && NOT existe),
+			                (3, "El CRM no dice cuándo se envió la cotización", existe && ISBLANK(envio)),
+			                (4, "Aprobada antes de enviarse", NOT ISBLANK(aprobado) && NOT ISBLANK(envio) && aprobado < envio),
+			                (5, "La planta empezó antes de crear el pedido", NOT ISBLANK(ini) && ini < pd),
+			                (6, "La fabricación termina antes de empezar", NOT ISBLANK(fin) && NOT ISBLANK(ini) && fin < ini),
+			                (7, "Fabricado y sin horas en planta", NOT ISBLANK(fin) && ISBLANK(ini)),
+			                (8, "Entregado antes de terminar de fabricar", NOT ISBLANK(entrega) && NOT ISBLANK(fin) && entrega < fin),
+			                (9, "Entregado y sin facturar", NOT ISBLANK(entrega) && ISBLANK(fac)),
+			                (10, "Lleva más de 120 días sin entregarse", ISBLANK(entrega) && INT(hoy) - INT(pd) > 120)
+			            },
+			            [Value3]
+			        )
+			    RETURN
+			        IF(NOT ISEMPTY(reglas), CONCATENATEX(reglas, [Value2], " · ", [Value1], ASC))
+			)
+		displayFolder: Calidad de datos
+		lineageTag: bce80f08-eab3-5f2f-89d3-bf1e22452a49
+
+	measure 'Pedidos por corregir' =
+			COUNTROWS(FILTER(VALUES(Pedidos[Pedido]), NOT ISBLANK(Pedidos[Pedido]) && NOT ISBLANK([Qué corregir])))
+		formatString: #,0
+		displayFolder: Calidad de datos
+		lineageTag: bbbb0307-e63e-5e14-be81-674af85d17d3
+
+	measure '% con cotización hallada' =
+			DIVIDE(CALCULATE(COUNTROWS(Pedidos), KEEPFILTERS(NOT ISBLANK(Pedidos[Pedido])), KEEPFILTERS(Pedidos[Cotización hallada] = TRUE())), [Pedidos creados])
+		formatString: 0%
+		displayFolder: Calidad de datos
+		lineageTag: 0da480ce-b05f-50ae-80e1-c1b3734851d1
+
+	/// Código de la etapa del pedido ese día; "●" el día de la entrega.
+	measure 'Código del día' =
+			IF(
+			    HASONEVALUE(Pedidos[Pedido]) && HASONEVALUE('Días del cronograma'[Día]),
+			    VAR d = MAX('Días del cronograma'[Día])
+			    RETURN
+			        IF(
+			            CONTAINS(VALUES('Meses del cronograma'[Periodo]), 'Meses del cronograma'[Periodo], YEAR(d) * 100 + MONTH(d)),
+			            IF(
+			                d = MAX(Pedidos[Entrega]),
+			                "●",
+			                MAXX(FILTER(Recorrido, Recorrido[Inicio] <= d && Recorrido[Fin] > d), Recorrido[Código])
+			            )
+			        )
+			)
+		displayFolder: Día a día
+		lineageTag: 0903441b-ea9b-59e3-b13c-a14bc5a365ba
+
+	measure 'Tono del día' =
+			VAR e = [Código del día]
+			RETURN
+			    IF(e = "●", "#000000", LOOKUPVALUE(Etapas[Color], Etapas[Código], e))
+		displayFolder: Día a día
+		lineageTag: 7684d70f-b9bc-5b2a-a7db-f1aec7d3a495
+
+	measure 'Letra de la marca' =
+			VAR e = [Código del día]
+			RETURN
+			    IF(NOT ISBLANK(e), IF(e IN {"●", "4", "7"}, "#FFFFFF", "#1F2326"))
+		displayFolder: Día a día
+		lineageTag: 1ef2cf46-a938-58e7-9ac6-4d871d71b1a9
+
+	/// Número de la etapa el primer día visible de cada tramo y "●" en la entrega.
+	measure 'Marca del día' =
+			VAR e = [Código del día]
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        ISBLANK(e), BLANK(),
+			        e = "●", "●",
+			        VAR d = MAX('Días del cronograma'[Día])
+			        VAR inicio = MAXX(FILTER(Recorrido, Recorrido[Inicio] <= d && Recorrido[Fin] > d), Recorrido[Inicio])
+			        VAR periodos = VALUES('Meses del cronograma'[Periodo])
+			        VAR primero =
+			            CALCULATE(
+			                MIN('Días del cronograma'[Día]),
+			                REMOVEFILTERS('Días del cronograma'),
+			                'Días del cronograma'[Día] >= inicio,
+			                TREATAS(periodos, 'Días del cronograma'[Periodo])
+			            )
+			        RETURN IF(d = primero, e, " ")
+			    )
+		displayFolder: Día a día
+		lineageTag: 593eeeed-be38-531e-870e-cce1b2fe37f9
+
+	/// Pedidos con algún día pintado en los meses elegidos.
+	measure 'Pedidos en el cronograma' =
+			VAR periodos = VALUES('Meses del cronograma'[Periodo])
+			RETURN
+			    COUNTROWS(
+			        FILTER(
+			            Pedidos,
+			            NOT ISBLANK(Pedidos[Pedido])
+			                && NOT ISEMPTY(
+			                    FILTER(
+			                        periodos,
+			                        VAR p = 'Meses del cronograma'[Periodo]
+			                        VAR primero = DATE(INT(p / 100), MOD(p, 100), 1)
+			                        VAR ultimo = EOMONTH(primero, 0)
+			                        VAR entrega = Pedidos[Entrega]
+			                        RETURN
+			                            (NOT ISBLANK(entrega) && entrega >= primero && entrega <= ultimo)
+			                                || NOT ISEMPTY(
+			                                    FILTER(RELATEDTABLE(Recorrido), Recorrido[Inicio] <= ultimo && Recorrido[Fin] > primero && Recorrido[Fin] > Recorrido[Inicio])
+			                                )
+			                    )
+			                )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: Día a día
+		lineageTag: b0b9f02e-c2d9-5627-8a88-85b1fe18ead0
+
+	/// Número y proyecto del pedido elegido.
+	measure 'Pedido · Nombre' =
+			SELECTEDVALUE(Pedidos[Pedido y proyecto])
+		displayFolder: Un pedido
+		lineageTag: 61c34ef3-bc05-5aa1-95da-b1e398d3c59d
+
+	measure 'Pedido · Dónde va' =
+			IF(HASONEVALUE(Pedidos[Pedido]), MAX(Pedidos[Dónde va]))
+		displayFolder: Un pedido
+		lineageTag: 5e80460e-4393-5167-aa56-a57a15361baa
+
+	/// Si el pedido sigue abierto, cuenta hasta el corte.
+	measure 'Pedido · Solicitud a entrega' =
+			IF(HASONEVALUE(Pedidos[Pedido]), INT(MAX(Pedidos[Fin del ciclo])) - INT(MIN(MAX(Pedidos[Creado]), COALESCE(MAX(Pedidos[Solicitud]), MAX(Pedidos[Creado])))))
+		formatString: #,0
+		displayFolder: Un pedido
+		lineageTag: 7086ce46-9f88-5897-a168-321ed18bfb56
+
+	/// Si el pedido sigue abierto, cuenta hasta el corte.
+	measure 'Pedido · Creación a entrega' =
+			IF(HASONEVALUE(Pedidos[Pedido]), INT(MAX(Pedidos[Fin del ciclo])) - INT(MAX(Pedidos[Creado])))
+		formatString: #,0
+		displayFolder: Un pedido
+		lineageTag: 418c367e-aaa5-50b4-95a6-9795e57593d7
+
+	/// Entrega frente a la fecha prometida.
+	measure 'Pedido · Entrega' =
+			IF(
+			    HASONEVALUE(Pedidos[Pedido]),
+			    VAR hoy = MAX(Corte[Fecha])
+			    VAR p = MAX(Pedidos[Prometido])
+			    VAR r = MAX(Pedidos[Entrega])
+			    RETURN
+			        SWITCH(
+			            TRUE(),
+			            ISBLANK(p) && ISBLANK(r), "Sin entrega",
+			            ISBLANK(p), "Sin fecha prometida",
+			            ISBLANK(r) && p < hoy, "Atrasado " & (INT(hoy) - INT(p)) & " d",
+			            ISBLANK(r), "Prometido " & FORMAT(p, "dd/mm/yyyy"),
+			            r < p, "A tiempo (" & (INT(p) - INT(r)) & " d antes)",
+			            r = p, "A tiempo",
+			            "Tarde " & (INT(r) - INT(p)) & " d"
+			        )
+			)
+		displayFolder: Un pedido
+		lineageTag: d4e1d58f-7e00-5b53-90fd-847d9b5ea106
+
+	measure 'Pedido · Avisos' =
+			IF(HASONEVALUE(Pedidos[Pedido]), COALESCE([Qué corregir], "Sin datos por corregir"))
+		displayFolder: Un pedido
+		lineageTag: bc296cf6-267f-59e6-92fc-44a7f0aa2eb5
+
+	measure 'Paso · Fecha' =
+			IF(
+			    HASONEVALUE(Pedidos[Pedido]) && HASONEVALUE(Pasos[Orden]),
+			    SWITCH(
+			        MAX(Pasos[Orden]),
+			        1, MAX(Pedidos[Solicitud]),
+			        2, MAXX(Pedidos, RELATED(Cotizaciones[Envío])),
+			        3, MAXX(Pedidos, RELATED(Cotizaciones[Aprobación])),
+			        4, MAX(Pedidos[Creado]),
+			        5, MAX(Pedidos[Fin de planeación]),
+			        6, MAX(Pedidos[Inicio de fabricación]),
+			        7, MAX(Pedidos[Fin de fabricación]),
+			        8, MAX(Pedidos[Salida de bodega]),
+			        9, MAX(Pedidos[Factura]),
+			        10, MAX(Pedidos[Entrega])
+			    )
+			)
+		formatString: dd/mm/yyyy
+		displayFolder: Un pedido
+		lineageTag: d383d192-9491-5d29-8178-ca430ef1a962
+
+	/// Contra el paso anterior que tenga fecha. Negativo: quedó registrado antes que él.
+	measure 'Paso · Días de diferencia' =
+			VAR k = MAX(Pasos[Orden])
+			VAR f = [Paso · Fecha]
+			VAR previos = FILTER(ALL(Pasos), Pasos[Orden] < k && NOT ISBLANK(CALCULATE([Paso · Fecha])))
+			VAR anterior = MAXX(TOPN(1, previos, Pasos[Orden], DESC), CALCULATE([Paso · Fecha]))
+			RETURN
+			    IF(NOT ISBLANK(f) && NOT ISBLANK(anterior), INT(f) - INT(anterior))
+		formatString: #,0
+		displayFolder: Un pedido
+		lineageTag: 984ce8d7-9fc1-572e-b48a-da161fda782a
+
+	measure 'Paso · Nota' =
+			IF(
+			    HASONEVALUE(Pedidos[Pedido]) && HASONEVALUE(Pasos[Orden]),
+			    VAR f = [Paso · Fecha]
+			    VAR d = [Paso · Días de diferencia]
+			    RETURN
+			        SWITCH(
+			            TRUE(),
+			            ISBLANK(f), "Falta la fecha",
+			            d < 0, "Fecha anterior al paso previo",
+			            d > 180, "Más de seis meses entre pasos"
+			        )
+			)
+		displayFolder: Un pedido
+		lineageTag: d428aa66-3e47-55f6-8eaf-6d397134e4ee
+
+	measure 'Texto de corte' =
+			"Datos ficticios al " & FORMAT(MAX(Corte[Fecha]), "dd/mm/yyyy")
+		displayFolder: Textos
+		lineageTag: 2d28d790-94c2-5e92-91a2-783f49c680a3
+
+	column Nota
+		dataType: string
+		isHidden
+		lineageTag: 1750e8bc-241d-5adf-8841-15f4646fd59b
+		summarizeBy: none
+		sourceColumn: [Nota]
+
+	partition Indicadores = calculated
+		mode: import
+		source =
+				DATATABLE("Nota", STRING, {{"Aquí solo hay medidas"}})

@@ -1,0 +1,15 @@
+/// Fecha de la foto de los datos. Hace las veces de "hoy" en todo el modelo.
+table Corte
+	lineageTag: a18cb8bf-3a3e-50c9-bb07-3eacef0ddba9
+
+	column Fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 5943525a-1fc8-597d-9b82-9576e07aa71c
+		summarizeBy: none
+		sourceColumn: [Fecha]
+
+	partition Corte = calculated
+		mode: import
+		source =
+				DATATABLE("Fecha", DATETIME, {{"2026-11-30"}})

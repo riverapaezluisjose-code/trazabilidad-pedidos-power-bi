@@ -1,0 +1,30 @@
+/// Centros de trabajo de la planta.
+table Centros
+	lineageTag: d3ed3a93-2ca0-510a-917f-8e92e3b5590d
+
+	column 'Id centro'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 578382ae-8578-5420-b68d-7485dcbff5dc
+		summarizeBy: none
+		sourceColumn: Id centro
+
+	column Centro
+		dataType: string
+		lineageTag: 9b777201-5c5f-5dee-8105-506583de92f8
+		summarizeBy: none
+		sourceColumn: Centro
+		sortByColumn: 'Id centro'
+
+	partition Centros = m
+		mode: import
+		source =
+				let
+				    Origen = LeerCsv("centros.csv"),
+				    Nombres = Table.RenameColumns(Origen, {{"id_centro", "Id centro"}, {"centro", "Centro"}}),
+				    Tipos = Table.TransformColumnTypes(Nombres, {{"Id centro", Int64.Type}, {"Centro", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

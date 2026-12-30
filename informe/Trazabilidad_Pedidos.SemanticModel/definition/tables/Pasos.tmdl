@@ -1,0 +1,43 @@
+/// Las fechas que marcan el avance de un pedido. Sin relaciones: las medidas 'Paso' leen el pedido elegido.
+table Pasos
+	lineageTag: 367b4eeb-ef45-5998-b41c-7cb6251432a6
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 478b621c-1398-51d8-ad8e-a4b6cff82474
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+	column Paso
+		dataType: string
+		lineageTag: 6f0c408a-002d-545f-9fc9-43137241a495
+		summarizeBy: none
+		sourceColumn: [Paso]
+		sortByColumn: Orden
+
+	column Fuente
+		dataType: string
+		lineageTag: 857d4360-7ec4-57c9-8516-03b09c87d5f5
+		summarizeBy: none
+		sourceColumn: [Fuente]
+
+	partition Pasos = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Orden", INTEGER, "Paso", STRING, "Fuente", STRING,
+				    {
+				        {1, "Solicitud del cliente", "CRM"},
+				        {2, "Cotización enviada", "CRM"},
+				        {3, "Aprobación del cliente", "CRM"},
+				        {4, "Pedido creado", "ERP"},
+				        {5, "Fin de planeación", "ERP"},
+				        {6, "Inicio de fabricación", "Planta"},
+				        {7, "Fin de fabricación", "Planta"},
+				        {8, "Salida de bodega", "ERP"},
+				        {9, "Factura", "ERP"},
+				        {10, "Entrega al cliente", "ERP"}
+				    }
+				)
