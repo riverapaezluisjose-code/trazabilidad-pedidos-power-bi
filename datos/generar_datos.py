@@ -392,7 +392,7 @@ def recortar_al_corte(pedido):
 
 
 def dejar_rezagados(azar, pedidos):
-    """Unos pocos pedidos viejos que siguen abiertos, como pasa en cualquier planta."""
+    """Unos pocos pedidos viejos que siguen abiertos."""
     for desde, hasta, cuantos in REZAGADOS:
         candidatos = [p for p in pedidos if desde <= p["fecha_pedido"] <= hasta and not p.get("muestra")]
         for pedido in azar.sample(candidatos, cuantos):

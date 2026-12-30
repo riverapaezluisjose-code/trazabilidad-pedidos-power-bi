@@ -31,9 +31,9 @@ fechas AS (
            s.solicitud, p.fecha AS creado, m.fin_planeacion, i.inicio,
            m.fin_fabricacion, m.salida_bodega, m.factura, m.entrega
     FROM erp_pedidos AS p
-    LEFT JOIN solicitudes AS s ON s.numero = p.cotizacion_ref
-    LEFT JOIN pasos       AS m ON m.pedido_id = p.id
-    LEFT JOIN inicios     AS i ON i.pedido = p.numero
+    LEFT JOIN solicitudes AS s ON s.numero = p.cotizacion_ref  -- CRM: cuándo pidió el cliente
+    LEFT JOIN pasos       AS m ON m.pedido_id = p.id           -- ERP: planeación, bodega, factura y entrega
+    LEFT JOIN inicios     AS i ON i.pedido = p.numero          -- planta: primera hora de trabajo
 ),
 tramos AS (
     SELECT mes, 1 AS paso, 'Cotización' AS etapa, julianday(creado) - julianday(solicitud) AS dias FROM fechas

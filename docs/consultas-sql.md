@@ -1,6 +1,6 @@
 # Consultas SQL
 
-El informe cruza tres fuentes: el CRM (cotizaciones), el ERP (pedidos) y el registro de horas de planta, más una tabla de novedades de calidad. En este repositorio esos sistemas son simulados: tablas inventadas en SQLite que se llenan con `datos/generar_datos.py`. Las consultas de `sql/` sí se ejecutan y son las que escriben los CSV.
+El informe cruza tres fuentes: el CRM (cotizaciones), el ERP (pedidos) y el registro de horas de planta, más una tabla de novedades de calidad. En este repositorio esos sistemas son simulados: tablas inventadas en SQLite que se llenan con `datos/generar_datos.py`. Las consultas de `sql/` corren sobre esa base y escriben los CSV que lee el informe.
 
 ```
 python datos/generar_datos.py   # crea datos/sistemas.db
@@ -94,7 +94,7 @@ El CRM y el ERP no comparten llaves internas. El enlace es el número de cotizac
 
 ## Qué hace cada consulta
 
-| Archivo | Devuelve | Decisión que vale la pena saber |
+| Archivo | Devuelve | Detalle |
 |---|---|---|
 | `cotizaciones.sql` | Una fila por cotización con solicitud, envío y aprobación | Los eventos de la bitácora pasan a columnas; si hubo reenvíos cuenta el primero |
 | `pedidos.sql` | Una fila por pedido con la fecha de cada paso | Deja por fuera los movimientos anulados |
@@ -105,7 +105,7 @@ El CRM y el ERP no comparten llaves internas. El enlace es el número de cotizac
 
 `cuellos_de_botella.sql` no alimenta el informe: responde la misma pregunta directamente en la base. En su resultado, `frente_a_lo_usual` en 1,00 es lo normal y 2,00 es el doble de lo que la etapa suele tardar.
 
-Algunos meses no dan exactamente lo mismo que el informe. La consulta descarta las etapas con una fecha faltante o al revés; el informe las acomoda, porque allá los días de cada pedido tienen que sumar su ciclo ([cómo lo hace](modelo.md#las-etapas-se-calculan-en-cadena)). Con fechas completas y en orden, los dos coinciden.
+Algunos meses no dan exactamente lo mismo que el informe. La consulta descarta las etapas con una fecha faltante o al revés; el informe las acomoda, porque los días de cada pedido tienen que sumar su ciclo ([cómo lo hace](modelo.md#las-etapas-se-calculan-en-cadena)). Con fechas completas y en orden, los dos coinciden.
 
 ## Conexión a un servidor desde Power Query
 

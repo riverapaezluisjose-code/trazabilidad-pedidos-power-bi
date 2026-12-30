@@ -2,21 +2,31 @@
 
 [![Pruebas](https://github.com/riverapaezluisjose-code/trazabilidad-pedidos-power-bi/actions/workflows/pruebas.yml/badge.svg)](https://github.com/riverapaezluisjose-code/trazabilidad-pedidos-power-bi/actions/workflows/pruebas.yml)
 
-Informe que sigue cada pedido desde la cotización hasta la entrega y señala en qué etapa se frena.
+Informe de Power BI que une los datos del ERP y del CRM con SQL y muestra en qué etapa se frena cada pedido, desde la cotización hasta la entrega.
 
 ![Página Panorama](docs/imagenes/01_panorama.png)
 
 ## De dónde sale
 
-El informe original se conecta con SQL al ERP y al CRM de una planta que fabrica por pedido. Cruza esos datos con las horas de producción y muestra dónde están los cuellos de botella, para decidir qué etapa atacar primero.
+Hice el informe original para una planta que fabrica por pedido. Se conecta con SQL al ERP y al CRM, los cruza con las horas de producción y sirve para decidir qué etapa atacar primero.
 
 Este repositorio es una versión de demostración. Las consultas están escritas de nuevo sobre tablas inventadas, y los clientes, los pedidos, las personas y las cifras salen de [`datos/generar_datos.py`](datos/generar_datos.py). No contiene servidores, credenciales ni datos reales.
 
 ## El problema
 
-La fecha de entrega se promete al comienzo y se incumple al final. En el medio el pedido pasa por comercial, planeación, producción, bodega y facturación, y cada área guarda su parte de la historia en un sistema distinto. Cuando alguien pregunta por qué un pedido se demoró dos meses, toca armar la respuesta a mano.
+Cuando un pedido se entrega tarde, cuesta saber dónde se perdió el tiempo. Pasó por comercial, planeación, producción, bodega y facturación, y la información queda repartida en sistemas distintos. Para explicar por qué se demoró dos meses toca armar la historia a mano.
 
-El informe parte la vida de cada pedido en siete etapas seguidas: cotización, planeación, espera de fabricación, fabricación, bodega, facturación y entrega. No quedan huecos ni días contados dos veces, y así se separa el tiempo en que alguien trabajó el pedido del tiempo en que solo esperó.
+El informe divide la vida de cada pedido en siete etapas seguidas: cotización, planeación, espera de fabricación, fabricación, bodega, facturación y entrega. Cada día cuenta en una sola etapa, así se ve cuánto tiempo estuvo en trabajo y cuánto estuvo esperando.
+
+## Un ejemplo de lectura
+
+En 2026 un pedido tarda en promedio 44,3 días desde la solicitud hasta la entrega. La etapa más larga es la cotización: 15,8 días, el 36 % del ciclo. En la página Cotizaciones se ve por qué: enviarla toma 4,5 días en promedio y el cliente tarda 9,9 en aprobarla, así que hacerle seguimiento a la aprobación rinde más que cotizar más rápido.
+
+El otro hallazgo no se ve en el promedio del año. La espera de fabricación suele estar por debajo de cuatro días, pero entre junio y agosto superó los ocho. De los pedidos creados en mayo llegó a tiempo el 94 %; de los creados en julio, el 54 %. En esos meses ninguna otra etapa subió tantos días, así que primero hay que revisar el orden de entrada a la planta y después pedirle más velocidad a producción.
+
+La página Cuellos de botella también muestra qué pedidos se frenaron. El P-1319, por ejemplo, ya está fabricado y lleva 184 días en bodega.
+
+![Página Cuellos de botella](docs/imagenes/05_cuellos_de_botella.png)
 
 ## Del ERP y el CRM al informe
 
@@ -37,29 +47,18 @@ flowchart LR
 | [`cotizaciones.sql`](sql/cotizaciones.sql) | Pasa la bitácora del CRM a columnas: solicitud, envío y aprobación. Si hubo reenvíos, cuenta el primero. |
 | [`pedidos.sql`](sql/pedidos.sql) | Reúne las fechas de cada paso en el ERP y descarta los movimientos anulados. |
 | [`labores.sql`](sql/labores.sql) | Calcula la duración de cada labor y marca los registros mal cerrados. |
-| [`cuellos_de_botella.sql`](sql/cuellos_de_botella.sql) | Compara cada etapa, mes a mes, con lo que suele tardar. |
+| [`cuellos_de_botella.sql`](sql/cuellos_de_botella.sql) | Une CRM, ERP y planta, y compara cada etapa, mes a mes, con lo que suele tardar. |
 
-La última responde la pregunta central sin abrir el informe:
+El CRM y el ERP no comparten llaves. El enlace es el número de cotización que queda escrito en el pedido, y así los une la última consulta:
 
 ```sql
-SELECT *,
-       SUM(dias_totales) OVER (PARTITION BY paso) / SUM(pedidos) OVER (PARTITION BY paso) AS dias_usuales,
-       LAG(dias_promedio) OVER (PARTITION BY paso ORDER BY mes)                          AS mes_anterior,
-       RANK() OVER (PARTITION BY mes ORDER BY dias_promedio DESC)                        AS puesto_en_el_mes
-FROM por_mes
+FROM erp_pedidos AS p
+LEFT JOIN solicitudes AS s ON s.numero = p.cotizacion_ref  -- CRM: cuándo pidió el cliente
+LEFT JOIN pasos       AS m ON m.pedido_id = p.id           -- ERP: planeación, bodega, factura y entrega
+LEFT JOIN inicios     AS i ON i.pedido = p.numero          -- planta: primera hora de trabajo
 ```
 
 Las tablas simuladas y la forma de conectar un servidor están en [docs/consultas-sql.md](docs/consultas-sql.md).
-
-## Un ejemplo de lectura
-
-En 2026 un pedido tarda en promedio 44,3 días desde la solicitud hasta la entrega. La etapa más larga es la cotización: 15,8 días, el 36 % del ciclo. Prepararla toma 4,5 días, la aprobación del cliente 9,9 y el resto se va en crear el pedido, así que hacerle seguimiento a la aprobación rinde más que cotizar más rápido.
-
-El otro hallazgo no se ve en el promedio del año. La espera de fabricación suele estar por debajo de cuatro días y entre junio y agosto pasó de ocho. Las entregas a tiempo cayeron de 94 % en mayo a 54 % en julio, mientras que el tiempo de fabricación casi no cambió. Los pedidos se atrasaron esperando turno: hay que revisar el orden de entrada a la planta antes de pedirle más velocidad a producción.
-
-La página también baja hasta el pedido y marca la etapa que se salió de lo normal. El P-1319, por ejemplo, ya está fabricado y lleva 184 días quieto en bodega.
-
-![Página Cuellos de botella](docs/imagenes/05_cuellos_de_botella.png)
 
 ## Las páginas
 
@@ -82,8 +81,8 @@ La página también baja hasta el pedido y marca la etapa que se salió de lo no
 
 - Es un proyecto PBIP: el modelo está en TMDL y las páginas en PBIR, todo en texto, para revisar cada cambio en el historial.
 - Cada etapa empieza donde termina la anterior. Los días de un pedido siempre suman su ciclo, aunque le falten fechas.
-- Los datos son una foto al 30 de noviembre de 2026. El informe usa esa fecha de corte y no la del día, para que abra igual en cualquier momento.
-- Los errores de digitación no se esconden: diez reglas revisan las fechas y dicen qué corregir en cada pedido.
+- Los datos son una foto al 30 de noviembre de 2026. El informe usa esa fecha de corte y no la del día, así siempre muestra lo mismo.
+- Diez reglas revisan las fechas y dicen qué corregir en cada pedido.
 
 El diagrama de tablas y las medidas principales están en [docs/modelo.md](docs/modelo.md); el significado de cada columna, en [docs/diccionario-de-datos.md](docs/diccionario-de-datos.md).
 
@@ -91,7 +90,7 @@ El diagrama de tablas y las medidas principales están en [docs/modelo.md](docs/
 
 Para verlo basta con descargar [`Trazabilidad_Pedidos.pbix`](Trazabilidad_Pedidos.pbix) y abrirlo en Power BI Desktop. Trae los datos cargados.
 
-Para trabajar sobre el proyecto, clone el repositorio, abra `informe/Trazabilidad_Pedidos.pbip` y pulse Actualizar. Los datos se leen de los CSV de este repositorio; si Power BI pregunta cómo conectarse, elija Anónimo. Para leerlos del disco, cambie el parámetro `RutaDatos` por la carpeta local, terminada en `\`.
+Para trabajar sobre el proyecto hay que clonar el repositorio, abrir `informe/Trazabilidad_Pedidos.pbip` y pulsar Actualizar. Los datos se leen de los CSV de este repositorio; si Power BI pregunta cómo conectarse, la opción es Anónimo. Para leerlos del disco se cambia el parámetro `RutaDatos` por la carpeta local, terminada en `\`.
 
 Los CSV se vuelven a crear con dos comandos y siempre salen iguales:
 
@@ -107,9 +106,9 @@ Las pruebas (`pytest`) revisan llaves, orden de fechas y totales, y comparan el 
 Este informe cierra una cadena de tres proyectos:
 
 1. [reporte-horas-apps-script](https://github.com/riverapaezluisjose-code/reporte-horas-apps-script): los operarios registran su jornada desde el celular.
-2. [reporte-horas-normalizacion](https://github.com/riverapaezluisjose-code/reporte-horas-normalizacion): un script en Python limpia y valida esos registros.
+2. [reporte-horas-normalizacion](https://github.com/riverapaezluisjose-code/reporte-horas-normalizacion): un ETL en Python limpia el histórico que venía del formulario anterior.
 3. Este: las horas se cruzan con cotizaciones, pedidos, despachos y facturas.
 
 ## Licencia
 
-MIT
+[MIT](LICENSE)
