@@ -2,7 +2,7 @@
 
 [![Pruebas](https://github.com/riverapaezluisjose-code/trazabilidad-pedidos-power-bi/actions/workflows/pruebas.yml/badge.svg)](https://github.com/riverapaezluisjose-code/trazabilidad-pedidos-power-bi/actions/workflows/pruebas.yml)
 
-Informe de Power BI que une los datos del ERP y del CRM con SQL y muestra en qué etapa se frena cada pedido, desde la cotización hasta la entrega.
+Informe de Power BI que cruza los datos del ERP y del CRM, extraídos con SQL, y muestra en qué etapa se frena cada pedido, desde la cotización hasta la entrega.
 
 ![Página Panorama](docs/imagenes/01_panorama.png)
 
@@ -39,7 +39,7 @@ flowchart LR
     C --> M[Modelo en Power BI]
     P --> M
     L --> M
-    M --> R[Cuellos de botella]
+    M --> R[Informe]
 ```
 
 | Consulta | Qué resuelve |
@@ -47,9 +47,9 @@ flowchart LR
 | [`cotizaciones.sql`](sql/cotizaciones.sql) | Pasa la bitácora del CRM a columnas: solicitud, envío y aprobación. Si hubo reenvíos, cuenta el primero. |
 | [`pedidos.sql`](sql/pedidos.sql) | Reúne las fechas de cada paso en el ERP y descarta los movimientos anulados. |
 | [`labores.sql`](sql/labores.sql) | Calcula la duración de cada labor y marca los registros mal cerrados. |
-| [`cuellos_de_botella.sql`](sql/cuellos_de_botella.sql) | Une CRM, ERP y planta, y compara cada etapa, mes a mes, con lo que suele tardar. |
+| [`cuellos_de_botella.sql`](sql/cuellos_de_botella.sql) | Une CRM, ERP y planta, y compara cada etapa, mes a mes, con lo que suele tardar. No alimenta el informe: responde la misma pregunta directamente en la base. |
 
-El CRM y el ERP no comparten llaves. El enlace es el número de cotización que queda escrito en el pedido, y así los une la última consulta:
+El CRM y el ERP no comparten llaves. El enlace es el número de cotización que queda escrito en el pedido. En el informe, ese cruce es una relación del modelo de Power BI; la última consulta lo hace en SQL:
 
 ```sql
 FROM erp_pedidos AS p
