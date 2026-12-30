@@ -1,0 +1,469 @@
+pedido,cotizacion,cliente,proyecto,estado,fecha_pedido,fecha_prometida,fin_planeacion,fin_fabricacion,salida_bodega,factura,entrega
+P-1001,C-5005,Hotel Arroyuelo,Closets de habitaciones del bloque B,Entregado,2025-01-16,2025-02-19,2025-01-21,2025-02-05,2025-02-10,2025-02-12,2025-02-15
+P-1002,C-5007,Cadena Tiendas La Plazuela,Exhibidores sede norte,Entregado,2025-01-23,2025-02-25,2025-01-27,2025-02-14,2025-02-15,2025-02-17,2025-02-18
+P-1003,C-5008,Grupo Empresarial Montelirio,Puestos de trabajo sede centro,Entregado,2025-01-24,2025-02-18,2025-01-29,2025-02-10,2025-02-11,2025-02-12,2025-02-14
+P-1004,C-5010,Hotel Bruma Alta,Estares de huéspedes piso 3,Entregado,2025-01-28,2025-03-01,2025-02-03,2025-02-15,2025-02-18,2025-02-19,2025-02-21
+P-1005,C-5014,Hostería Las Luciérnagas,Estares de huéspedes sede norte,Entregado,2025-01-30,2025-02-28,2025-02-06,2025-02-19,2025-02-24,2025-02-25,2025-02-26
+P-1006,C-5012,Clínica Lumbre Nueva,Laboratorio del bloque B,Entregado,2025-02-01,2025-03-10,2025-02-10,2025-02-26,2025-02-28,2025-03-01,2025-03-03
+P-1007,C-5016,Agencia Tinta Fresca,Puestos de trabajo fase 2,Entregado,2025-02-01,2025-03-04,2025-02-06,2025-02-20,2025-02-22,2025-02-24,2025-02-25
+P-1008,C-5022,Colegio Cometa Mayor,Sala de sistemas piso 6,Entregado,2025-02-03,2025-03-04,2025-02-05,2025-02-18,2025-02-19,2025-02-20,2025-02-21
+P-1009,C-5019,Clínica Lumbre Nueva,Farmacia sede campestre,Entregado,2025-02-05,2025-03-10,2025-02-10,2025-02-24,2025-02-28,2025-03-01,2025-03-04
+P-1010,C-5027,Fundación Universitaria Montejara,Sala de profesores sede sur,Entregado,2025-02-12,2025-03-21,2025-02-19,2025-03-03,2025-03-04,2025-03-05,2025-03-07
+P-1011,C-5002,Hotel Bruma Alta,Estares de huéspedes fase 2,Entregado,2025-02-13,2025-03-20,2025-02-18,2025-03-07,2025-03-10,2025-03-11,2025-03-12
+P-1012,C-5030,Hotel Bruma Alta,Suites primer piso,Entregado,2025-02-13,2025-03-13,2025-02-22,2025-03-10,2025-03-14,2025-03-17,2025-03-20
+P-1013,C-5031,Colegio Cometa Mayor,Sala de sistemas piso 2,Entregado,2025-02-15,2025-03-19,2025-02-20,2025-03-06,2025-03-08,2025-03-10,2025-03-14
+P-1014,C-5033,Hotel Arroyuelo,Suites sede occidente,Entregado,2025-02-19,2025-03-28,2025-02-24,2025-03-05,2025-03-07,2025-03-08,2025-03-10
+P-1015,C-5035,Hostería Las Luciérnagas,Closets de habitaciones piso 2,Entregado,2025-02-21,2025-03-24,2025-02-24,2025-02-22,2025-03-10,2025-03-12,2025-03-15
+P-1016,C-5040,Instituto Técnico Brújula,Biblioteca primer piso,Entregado,2025-02-25,2025-03-25,2025-03-03,2025-03-24,2025-03-28,2025-03-31,2025-04-04
+P-1017,C-5052,Clínica Lumbre Nueva,Laboratorio torre norte,Entregado,2025-02-27,2025-03-29,2025-03-06,2025-03-15,2025-03-18,2025-03-20,2025-03-22
+P-1018,C-5044,Liceo Valdeluna,Laboratorio piso 2,Entregado,2025-03-01,2025-04-02,2025-03-05,2025-03-24,2025-03-26,2025-03-28,2025-03-29
+P-1019,C-5037,Grupo Empresarial Montelirio,Sala de juntas del bloque A,Entregado,2025-03-03,2025-04-04,2025-03-05,2025-03-19,2025-03-22,2025-03-24,2025-03-27
+P-1020,C-5049,IPS Valdemora,Habitaciones de pacientes primer piso,Entregado,2025-03-03,2025-04-01,2025-03-11,2025-03-25,2025-03-31,2025-04-01,2025-04-07
+P-1021,C-5064,Grupo Empresarial Montelirio,Oficinas piso 3,Entregado,2025-03-03,2025-04-07,2025-03-08,2025-03-18,2025-03-19,2025-03-20,2025-03-21
+P-1022,C-5055,Clínica Lumbre Nueva,Estaciones de enfermería ala occidental,Entregado,2025-03-04,2025-04-01,2025-03-10,2025-04-01,2025-04-03,2025-04-04,2025-04-07
+P-1023,C-5057,Aseguradora Velamar,Sala de juntas ala oriental,Entregado,2025-03-06,2025-04-07,2025-03-08,2025-03-17,2025-03-18,2025-03-19,2025-03-21
+P-1024,C-5059,Hostería Las Luciérnagas,Salón de eventos fase 1,Entregado,2025-03-06,2025-04-04,2025-03-13,2025-03-24,2025-03-27,2025-03-28,2025-03-29
+P-1025,C-5062,Grupo Empresarial Montelirio,Oficinas piso 2,Entregado,2025-03-06,2025-04-07,2025-03-08,2025-03-20,2025-03-21,2025-03-24,2025-03-26
+P-1026,C-5071,Café Canela,Exhibidores sede centro,Entregado,2025-03-08,2025-04-07,2025-03-12,2025-04-01,2025-04-04,2025-04-07,2025-04-08
+P-1027,C-5034,Hotel Bruma Alta,Restaurante sede sur,Entregado,2025-03-10,2025-04-14,2025-03-18,2025-03-27,2025-03-28,2025-03-29,2025-04-01
+P-1028,C-5065,Liceo Valdeluna,Aulas sede sur,Entregado,2025-03-10,2025-05-06,2025-03-21,2025-03-31,2025-04-21,2025-04-22,2025-04-25
+P-1029,C-5048,Cadena Tiendas La Plazuela,Vitrinas sede sur,Entregado,2025-03-11,2025-04-12,2025-03-14,2025-03-26,2025-03-31,2025-04-01,2025-04-02
+P-1030,C-5072,Hotel Bruma Alta,Salón de eventos ampliación,Entregado,2025-03-14,2025-04-21,2025-03-17,2025-04-01,2025-04-02,,2025-04-07
+P-1031,C-5073,Constructora Murallones,Área comercial del bloque B,Entregado,2025-03-14,2025-05-03,2025-03-17,2025-03-31,2025-04-17,2025-04-18,2025-04-21
+P-1032,C-5080,Firma Contable Olmedo y Asociados,Gerencia fase 1,Entregado,2025-03-14,2025-04-14,2025-03-18,2025-04-19,2025-04-11,2025-04-12,2025-04-15
+P-1033,C-5078,Hotel Bruma Alta,Salón de eventos sede occidente,Entregado,2025-03-21,2025-04-18,2025-03-26,2025-04-12,2025-04-14,2025-04-15,2025-04-17
+P-1034,C-5087,Constructora Murallones,Gerencia torre norte,Entregado,2025-03-21,2025-04-18,2025-03-24,2025-04-05,2025-04-07,2025-04-08,2025-04-10
+P-1035,C-5089,Grupo Empresarial Montelirio,Gerencia fase 2,Entregado,2025-03-25,2025-04-25,2025-03-29,2025-04-09,2025-04-12,2025-04-14,2025-04-17
+P-1036,C-5061,Hotel Arroyuelo,Suites sede sur,Entregado,2025-03-28,2025-05-05,2025-04-01,2025-04-12,2025-04-14,2025-04-15,2025-04-19
+P-1037,C-5104,Centro Médico Tornasol,Habitaciones de pacientes sede campestre,Entregado,2025-03-28,2025-04-25,2025-04-03,2025-04-18,2025-04-21,2025-04-23,2025-04-25
+P-1038,C-5101,Aseguradora Velamar,Recepción y sala de espera torre sur,Entregado,2025-03-29,2025-05-01,2025-04-10,2025-04-24,2025-04-25,2025-04-26,2025-04-28
+P-1039,C-5093,Farmacias Botiquín,Exhibidores primer piso,Entregado,2025-03-31,2025-04-28,2025-04-05,2025-04-15,2025-04-16,2025-04-18,2025-04-19
+P-1040,C-5095,Supermercados Canasta Feliz,Mesas de exhibición sede occidente,Entregado,2025-03-31,2025-04-28,2025-04-05,2025-04-23,2025-04-28,2025-04-29,2025-05-01
+P-1041,C-5116,Liceo Valdeluna,Sala de sistemas piso 5,Entregado,2025-03-31,2025-05-05,2025-04-07,2025-04-23,2025-04-24,2025-04-25,2025-04-28
+P-1042,C-5079,Fundación Universitaria Montejara,Sala de profesores del bloque A,Entregado,2025-04-03,2025-05-19,2025-04-07,2025-04-19,2025-05-03,2025-05-05,2025-05-06
+P-1043,C-5086,Hostería Las Luciérnagas,Salón de eventos sede campestre,Entregado,2025-04-04,2025-05-12,2025-04-12,2025-04-24,2025-04-26,2025-04-28,2025-05-05
+P-1044,C-5091,Constructora Murallones,Puestos de trabajo piso 4,Entregado,2025-04-04,2025-05-07,2025-04-07,2025-04-15,2025-04-17,2025-04-18,2025-04-21
+P-1045,C-5117,Aseguradora Velamar,Gerencia sede norte,Entregado,2025-04-04,2025-04-30,2025-04-07,2025-04-21,2025-04-24,2025-04-25,2025-04-28
+P-1046,C-5118,Centro Empresarial Calle Nueve,Oficinas torre norte,Entregado,2025-04-05,2025-05-07,2025-04-10,2025-04-22,2025-04-23,2025-04-25,2025-04-28
+P-1047,C-5100,Hotel Bruma Alta,Bar sede sur,Entregado,2025-04-07,2025-05-12,2025-04-17,2025-04-28,2025-04-29,2025-04-30,2025-05-01
+P-1048,C-5111,Hotel Arroyuelo,Salas de reuniones sede occidente,Entregado,2025-04-07,2025-05-09,2025-04-10,2025-04-23,2025-04-25,2025-04-26,2025-04-28
+P-1049,C-5105,Instituto Técnico Brújula,Laboratorio fase 2,Entregado,2025-04-09,2025-05-15,2025-04-15,2025-04-26,2025-04-28,2025-04-29,2025-05-01
+P-1050,C-5109,Hotel Bruma Alta,Salas de reuniones sede oriente,Entregado,2025-04-09,2025-05-07,2025-04-14,2025-04-26,2025-04-29,2025-04-30,2025-05-01
+P-1051,C-5123,Cooperativa Progresar,Puestos de trabajo sede occidente,Entregado,2025-04-10,2025-05-26,2025-04-18,2025-05-05,2025-05-19,2025-05-21,2025-05-23
+P-1052,C-5130,Centro Médico Tornasol,Consultorios sede sur,Entregado,2025-04-14,2025-05-16,2025-04-18,2025-05-15,2025-05-16,2025-05-19,2025-05-24
+P-1053,C-5137,Jardín Infantil Garabatos,Sala de sistemas piso 3,Entregado,2025-04-15,2025-05-22,2025-04-21,2025-05-02,2025-05-03,2025-05-07,2025-05-10
+P-1054,C-5131,Cooperativa Progresar,Área comercial ampliación,Entregado,2025-04-17,2025-05-21,2025-04-22,2025-05-05,2025-05-08,2025-05-12,2025-05-14
+P-1055,C-5136,Hotel Bruma Alta,Suites ala oriental,Entregado,2025-04-18,2025-05-17,2025-04-24,2025-05-10,2025-05-13,2025-05-14,2025-05-16
+P-1056,C-5125,Cadena Tiendas La Plazuela,Isla de atención sede sur,Entregado,2025-04-22,2025-05-26,2025-04-26,2025-05-08,2025-05-10,2025-05-12,2025-05-15
+P-1057,C-5128,Clínica Lumbre Nueva,Laboratorio fase 1,Entregado,2025-04-22,2025-05-24,2025-04-29,2025-04-29,2025-05-12,2025-05-13,2025-05-16
+P-1058,C-5122,Hotel Bruma Alta,Salas de reuniones fase 2,Entregado,2025-04-25,2025-05-29,2025-05-02,2025-05-13,2025-05-14,2025-05-15,2025-05-17
+P-1059,C-5149,Clínica Lumbre Nueva,Recepción y sala de espera fase 1,Entregado,2025-04-28,2025-05-26,2025-05-03,2025-05-17,2025-05-20,2025-05-22,2025-05-23
+P-1060,C-5145,Constructora Murallones,Puestos de trabajo piso 2,Entregado,2025-04-29,2025-05-31,2025-05-07,2025-05-21,2025-05-23,2025-05-24,2025-05-26
+P-1061,C-5153,Cadena Tiendas La Plazuela,Vitrinas sede centro,Entregado,2025-04-29,2025-06-04,2025-05-06,2025-05-24,2025-05-26,2025-05-27,2025-05-30
+P-1062,C-5158,Hostería Las Luciérnagas,Salas de reuniones sede campestre,Entregado,2025-04-29,2025-06-12,2025-05-05,2025-05-13,2025-05-24,2025-05-26,2025-05-29
+P-1063,C-5159,Fundación Universitaria Montejara,Sala de sistemas primer piso,Entregado,2025-04-30,2025-06-06,2025-05-05,2025-05-19,2025-05-21,2025-05-22,2025-05-24
+P-1064,C-5161,Centro Médico Tornasol,Habitaciones de pacientes piso 4,Entregado,2025-04-30,2025-05-28,2025-05-05,2025-05-22,2025-05-24,2025-05-26,2025-05-29
+P-1065,C-5148,Cooperativa Progresar,Puestos de trabajo ampliación,Entregado,2025-05-03,2025-06-06,2025-05-08,2025-05-20,2025-05-27,2025-05-28,2025-05-29
+P-1066,C-5162,Clínica Lumbre Nueva,Consultorios piso 2,Entregado,2025-05-03,2025-05-31,2025-05-12,2025-05-26,2025-05-27,2025-05-28,2025-05-30
+P-1067,C-5152,Hostería Las Luciérnagas,Closets de habitaciones sede oriente,Entregado,2025-05-05,2025-06-09,2025-05-10,2025-05-14,2025-05-27,2025-05-29,2025-05-30
+P-1068,C-5142,Odontología Sonrisa Amable,Laboratorio torre sur,Entregado,2025-05-12,2025-06-16,2025-05-19,2025-06-06,2025-06-07,2025-06-09,2025-06-13
+P-1069,C-5166,Clínica Lumbre Nueva,Urgencias ampliación,Entregado,2025-05-15,2025-06-16,2025-05-19,2025-06-02,2025-06-04,2025-06-09,2025-06-10
+P-1070,C-5181,Grupo Empresarial Montelirio,Cafetería de empleados sede occidente,Entregado,2025-05-15,2025-06-09,2025-05-19,2025-06-02,2025-06-03,2025-06-05,2025-06-09
+P-1071,C-5172,Constructora Murallones,Oficinas piso 6,Entregado,2025-05-16,2025-06-12,2025-05-20,2025-06-03,2025-06-04,2025-06-05,2025-06-07
+P-1072,C-5176,Fundación Universitaria Montejara,Casilleros fase 1,Entregado,2025-05-16,2025-06-17,2025-05-20,2025-06-10,2025-06-11,2025-06-12,2025-06-13
+P-1073,C-5179,Clínica Lumbre Nueva,Farmacia primer piso,Entregado,2025-05-19,2025-06-18,2025-05-26,2025-06-10,2025-06-14,2025-06-16,2025-06-17
+P-1074,C-5169,Colegio Cometa Mayor,Casilleros del bloque C,Entregado,2025-05-20,2025-06-23,2025-05-26,2025-06-10,2025-06-12,2025-06-13,2025-06-14
+P-1075,C-5185,Colegio Cometa Mayor,Sala de sistemas sede norte,Entregado,2025-05-20,2025-06-20,2025-05-26,2025-06-12,2025-06-17,2025-06-19,2025-06-23
+P-1076,C-5183,Hotel Bruma Alta,Estares de huéspedes piso 4,Entregado,2025-05-21,2025-06-24,2025-05-26,2025-06-06,2025-06-11,2025-06-12,2025-06-17
+P-1077,C-5192,Centro Empresarial Calle Nueve,Puestos de trabajo primer piso,Entregado,2025-05-26,2025-06-30,2025-05-31,2025-06-16,2025-06-17,2025-06-18,2025-06-23
+P-1078,C-5200,Hostería Las Luciérnagas,Estares de huéspedes sede occidente,Entregado,2025-05-26,2025-06-25,2025-06-03,2025-06-16,2025-06-17,2025-06-18,2025-06-21
+P-1079,C-5143,Hotel Boutique El Zaguán,Lobby y recepción sede norte,Entregado,2025-05-28,2025-07-04,2025-06-02,2025-06-09,2025-06-10,2025-06-11,2025-06-13
+P-1080,C-5188,Centro Empresarial Calle Nueve,Oficinas ampliación,Entregado,2025-05-28,2025-07-01,2025-06-02,2025-06-23,2025-06-25,2025-06-26,2025-06-30
+P-1081,C-5191,Hotel Arroyuelo,Lobby y recepción sede occidente,Entregado,2025-05-29,2025-06-27,2025-06-02,2025-06-24,2025-06-26,2025-06-27,2025-06-28
+P-1082,C-5216,Hotel Bruma Alta,Lobby y recepción sede sur,Entregado,2025-06-02,2025-07-07,2025-06-07,2025-06-18,2025-06-19,2025-06-20,2025-06-23
+P-1083,C-5196,Constructora Murallones,Recepción y sala de espera sede norte,Entregado,2025-06-03,2025-07-14,2025-06-05,2025-06-20,2025-07-07,2025-07-09,2025-07-14
+P-1084,C-5204,Hotel Arroyuelo,Zona de desayunos sede oriente,Entregado,2025-06-03,2025-07-08,2025-06-07,2025-06-23,2025-06-25,2025-06-27,2025-06-30
+P-1085,C-5215,Hotel Arroyuelo,Habitaciones ala oriental,Entregado,2025-06-03,2025-07-11,2025-06-06,2025-06-23,2025-06-25,2025-06-26,2025-06-27
+P-1086,C-5201,Grupo Empresarial Montelirio,Cafetería de empleados piso 5,Entregado,2025-06-05,2025-06-30,2025-06-09,2025-06-18,2025-06-19,2025-06-20,2025-06-24
+P-1087,C-5219,IPS Valdemora,Recepción y sala de espera torre sur,Entregado,2025-06-07,2025-07-09,2025-06-10,2025-06-24,2025-06-25,2025-06-26,2025-06-27
+P-1088,C-5206,Jardín Infantil Garabatos,Comedor escolar fase 2,Entregado,2025-06-09,2025-07-12,2025-06-13,2025-06-23,2025-06-24,2025-06-25,2025-06-27
+P-1089,C-5213,Centro Empresarial Calle Nueve,Recepción y sala de espera sede occidente,Entregado,2025-06-09,2025-07-11,2025-06-12,2025-06-23,2025-06-27,2025-06-30,2025-07-02
+P-1090,C-5224,Hotel Bruma Alta,Habitaciones sede oriente,Entregado,2025-06-09,2025-07-10,2025-06-14,2025-06-24,2025-06-26,2025-06-27,2025-06-30
+P-1091,C-5187,Liceo Valdeluna,Comedor escolar primer piso,Entregado,2025-06-10,2025-07-16,2025-06-17,2025-07-05,2025-07-07,2025-07-08,2025-07-10
+P-1092,C-5222,Grupo Empresarial Montelirio,Oficinas ala occidental,Entregado,2025-06-10,2025-07-05,2025-06-12,2025-06-25,2025-06-27,2025-06-28,2025-07-02
+P-1093,C-5203,Farmacias Botiquín,Bodega de tienda sede norte,Entregado,2025-06-13,2025-07-26,2025-06-19,2025-06-30,2025-07-22,2025-07-24,2025-07-28
+P-1094,C-5226,Instituto Técnico Brújula,Casilleros piso 3,Entregado,2025-06-13,2025-07-15,2025-06-20,2025-06-30,2025-07-01,2025-07-05,2025-07-07
+P-1095,C-5230,Hostería Las Luciérnagas,Salón de eventos sede sur,Entregado,2025-06-13,2025-07-18,2025-06-16,2025-06-26,2025-06-27,2025-06-28,2025-06-30
+P-1096,C-5239,Hostería Las Luciérnagas,Restaurante sede norte,Entregado,2025-06-17,2025-07-15,2025-06-23,2025-07-03,2025-07-05,2025-07-07,2025-07-08
+P-1097,C-5245,Hotel Bruma Alta,Salón de eventos sede centro,Entregado,2025-06-18,2025-07-17,2025-06-23,2025-07-01,2025-07-04,2025-07-05,2025-07-07
+P-1098,C-5249,Centro Empresarial Calle Nueve,Recepción y sala de espera fase 2,Entregado,2025-06-18,2025-07-22,2025-06-23,2025-07-02,2025-07-07,2025-07-08,2025-07-11
+P-1099,C-5233,Colegio Cometa Mayor,Aulas ala occidental,Entregado,2025-06-20,2025-07-22,2025-06-25,2025-07-15,2025-07-17,2025-07-18,2025-07-21
+P-1100,C-5246,Clínica Lumbre Nueva,Habitaciones de pacientes ampliación,Entregado,2025-06-23,2025-07-25,2025-06-30,2025-07-14,2025-07-15,2025-07-16,2025-07-17
+P-1101,C-5234,Hotel Arroyuelo,Closets de habitaciones torre norte,Entregado,2025-06-24,2025-08-14,2025-06-30,2025-07-09,2025-07-29,2025-07-30,2025-08-02
+P-1102,C-5242,Grupo Empresarial Montelirio,Cafetería de empleados ala occidental,Entregado,2025-06-24,2025-07-21,2025-06-28,2025-07-14,2025-07-15,2025-07-16,2025-07-17
+P-1103,C-5255,Instituto Técnico Brújula,Laboratorio sede campestre,Entregado,2025-06-25,2025-07-28,2025-07-01,2025-07-14,2025-07-15,2025-07-16,2025-07-18
+P-1104,C-5248,Café Canela,Punto de pago sede centro,Entregado,2025-06-27,2025-07-31,2025-06-30,2025-07-15,2025-07-18,2025-07-19,2025-07-21
+P-1105,C-5266,Hostería Las Luciérnagas,Restaurante fase 1,Entregado,2025-07-01,2025-07-31,2025-07-07,2025-07-23,2025-07-24,2025-07-25,2025-07-28
+P-1106,C-5270,Agencia Tinta Fresca,Sala de juntas del bloque C,Entregado,2025-07-03,2025-08-05,2025-07-07,2025-07-21,2025-07-24,2025-07-25,2025-07-29
+P-1107,C-5214,Farmacias Botiquín,Mostradores sede sur,Entregado,2025-07-04,2025-08-04,2025-07-08,2025-07-24,2025-07-26,2025-07-28,2025-07-29
+P-1108,C-5264,Agencia Tinta Fresca,Área comercial piso 4,Entregado,2025-07-05,2025-07-29,2025-07-08,2025-07-23,2025-07-25,2025-07-26,2025-07-31
+P-1109,C-5268,Clínica Lumbre Nueva,Urgencias sede norte,Entregado,2025-07-05,2025-08-08,2025-07-14,2025-08-01,2025-08-04,2025-08-05,2025-08-07
+P-1110,C-5272,Colegio Cometa Mayor,Sala de profesores fase 1,Entregado,2025-07-05,2025-08-07,2025-07-14,2025-07-28,2025-07-30,2025-08-01,2025-08-07
+P-1111,C-5262,Farmacias Botiquín,Estantería sede oriente,Entregado,2025-07-07,2025-08-04,2025-07-12,2025-07-24,2025-07-25,2025-07-26,2025-07-29
+P-1112,C-5254,Centro Empresarial Calle Nueve,Oficinas sede norte,Entregado,2025-07-10,2025-08-04,2025-07-17,2025-07-31,2025-08-02,2025-08-04,2025-08-15
+P-1113,C-5243,Farmacias Botiquín,Bodega de tienda sede oriente,Entregado,2025-07-11,2025-08-07,2025-07-14,2025-07-30,2025-08-02,2025-08-04,2025-08-06
+P-1114,C-5276,Cadena Tiendas La Plazuela,Mesas de exhibición primer piso,Entregado,2025-07-14,2025-08-19,2025-07-21,2025-08-04,2025-08-05,2025-08-11,2025-08-13
+P-1115,C-5280,Cadena Tiendas La Plazuela,Bodega de tienda sede occidente,Entregado,2025-07-17,2025-08-16,2025-07-22,2025-08-11,2025-08-16,2025-08-18,2025-08-20
+P-1116,C-5283,Café Canela,Estantería ampliación,Entregado,2025-07-17,2025-09-05,2025-07-23,2025-08-06,2025-08-21,2025-08-23,2025-08-25
+P-1117,C-5271,Laboratorio Clínico Prisma,Habitaciones de pacientes piso 6,Entregado,2025-07-18,2025-08-15,2025-07-23,2025-08-12,2025-08-14,2025-08-15,2025-08-16
+P-1118,C-5267,Jardín Infantil Garabatos,Sala de profesores del bloque C,Entregado,2025-07-22,2025-08-22,2025-07-28,2025-08-13,2025-08-15,2025-08-16,2025-08-19
+P-1119,C-5289,Odontología Sonrisa Amable,Laboratorio sede centro,Entregado,2025-07-22,2025-08-25,2025-07-28,2025-08-18,2025-08-20,2025-08-21,2025-08-22
+P-1120,C-5298,Constructora Murallones,Cafetería de empleados piso 4,Entregado,2025-07-22,2025-08-20,2025-07-24,2025-08-04,2025-08-05,2025-08-06,2025-08-07
+P-1121,C-5308,Farmacias Botiquín,Vitrinas fase 2,Entregado,2025-07-22,2025-08-20,2025-07-31,2025-08-21,2025-08-22,2025-08-23,2025-08-25
+P-1122,C-5297,Grupo Empresarial Montelirio,Gerencia piso 6,Entregado,2025-07-23,2025-08-22,2025-07-26,2025-08-04,2025-08-05,2025-08-08,2025-08-09
+P-1123,C-5303,Constructora Murallones,Archivo ampliación,Entregado,2025-07-25,2025-08-22,2025-07-28,2025-08-05,2025-08-06,2025-08-07,2025-08-08
+P-1124,C-5314,Colegio Cometa Mayor,Laboratorio piso 4,Entregado,2025-07-25,2025-08-26,2025-07-28,2025-08-11,2025-08-15,2025-08-16,2025-08-18
+P-1125,C-5302,Farmacias Botiquín,Isla de atención primer piso,Entregado,2025-07-28,2025-08-27,2025-08-06,2025-08-18,2025-08-21,2025-08-23,2025-08-25
+P-1126,C-5257,Hostería Las Luciérnagas,Salas de reuniones piso 3,Entregado,2025-07-29,2025-08-30,2025-08-01,2025-08-18,2025-08-19,2025-08-20,2025-08-23
+P-1127,C-5295,Firma Contable Olmedo y Asociados,Archivo piso 6,Entregado,2025-07-29,2025-09-17,2025-07-31,2025-09-15,2025-09-08,2025-09-10,2025-09-12
+P-1128,C-5307,Instituto Técnico Brújula,Sala de sistemas sede campestre,Entregado,2025-07-31,2025-08-30,2025-08-06,2025-08-23,2025-08-25,2025-08-26,2025-08-29
+P-1129,C-5292,Farmacias Botiquín,Mostradores sede centro,Entregado,2025-08-04,2025-09-29,2025-08-07,2025-08-25,2025-09-16,2025-09-19,2025-09-20
+P-1130,C-5296,Hostería Las Luciérnagas,Salón de eventos sede norte,Entregado,2025-08-05,2025-09-04,2025-08-11,2025-08-25,2025-08-27,2025-08-28,2025-09-01
+P-1131,C-5306,Café Canela,Probadores sede occidente,Entregado,2025-08-05,2025-09-24,2025-08-11,2025-08-28,2025-09-18,2025-09-19,2025-09-22
+P-1132,C-5326,Constructora Murallones,Oficinas del bloque C,Entregado,2025-08-05,2025-09-05,2025-08-11,2025-08-27,2025-08-29,2025-08-30,2025-09-03
+P-1133,C-5284,Hotel Bruma Alta,Bar sede centro,Entregado,2025-08-07,2025-09-09,2025-08-14,2025-08-20,2025-08-23,2025-08-25,2025-08-28
+P-1134,C-5335,Constructora Murallones,Recepción y sala de espera del bloque C,Entregado,2025-08-07,2025-09-04,2025-08-11,2025-08-27,2025-08-30,2025-09-01,2025-09-03
+P-1135,C-5321,Farmacias Botiquín,Punto de pago fase 2,Entregado,2025-08-09,2025-09-18,2025-08-12,2025-08-21,2025-09-01,2025-09-02,2025-09-04
+P-1136,C-5334,Fundación Universitaria Montejara,Casilleros fase 2,Entregado,2025-08-09,2025-09-08,2025-08-13,2025-08-28,2025-09-01,2025-09-02,2025-09-04
+P-1137,C-5312,Farmacias Botiquín,Punto de pago fase 1,Entregado,2025-08-11,2025-09-08,2025-08-14,2025-09-01,2025-09-02,2025-09-04,2025-09-06
+P-1138,C-5288,Grupo Empresarial Montelirio,Archivo torre sur,Entregado,2025-08-12,2025-09-08,2025-08-18,2025-09-01,2025-09-08,2025-09-09,2025-09-10
+P-1139,C-5329,Clínica Lumbre Nueva,Laboratorio ala occidental,Entregado,2025-08-12,2025-09-10,2025-08-20,2025-09-01,2025-09-03,2025-09-08,2025-09-12
+P-1140,C-5336,Cadena Tiendas La Plazuela,Estantería sede occidente,Entregado,2025-08-14,2025-09-13,2025-08-18,2025-09-02,2025-09-22,2025-09-24,2025-09-26
+P-1141,C-5330,Hotel Bruma Alta,Bar primer piso,Entregado,2025-08-16,2025-09-19,2025-08-21,2025-09-09,2025-09-10,2025-09-11,2025-09-13
+P-1142,C-5343,Hotel Bruma Alta,Lobby y recepción fase 2,Entregado,2025-08-18,2025-09-22,2025-08-23,2025-09-09,2025-09-10,2025-09-11,2025-09-13
+P-1143,C-5349,Centro Médico Tornasol,Admisiones sede norte,Entregado,2025-08-19,2025-09-17,2025-08-23,2025-09-06,2025-09-08,2025-09-09,2025-09-10
+P-1144,C-5347,Clínica Lumbre Nueva,Laboratorio sede norte,Entregado,2025-08-20,2025-09-26,2025-08-27,2025-09-12,2025-09-15,2025-09-17,2025-09-18
+P-1145,C-5337,Liceo Valdeluna,Laboratorio primer piso,Entregado,2025-08-21,2025-09-20,2025-08-25,2025-09-06,2025-09-08,2025-09-10,2025-09-11
+P-1146,C-5316,Clínica Lumbre Nueva,Laboratorio del bloque C,Entregado,2025-08-22,2025-09-18,2025-08-27,2025-09-15,2025-09-16,2025-09-18,2025-09-20
+P-1147,C-5339,Hotel Arroyuelo,Closets de habitaciones ala oriental,Entregado,2025-08-23,2025-10-18,2025-08-26,2025-09-09,2025-09-30,2025-10-01,2025-10-03
+P-1148,C-5358,Hostería Las Luciérnagas,Estares de huéspedes del bloque B,Entregado,2025-08-25,2025-09-22,2025-09-03,2025-09-16,2025-09-18,2025-09-19,2025-09-22
+P-1149,C-5332,Hotel Arroyuelo,Habitaciones fase 1,Entregado,2025-08-26,2025-09-27,2025-09-03,2025-09-16,2025-09-19,2025-09-22,2025-09-25
+P-1150,C-5353,Clínica Lumbre Nueva,Consultorios piso 6,Entregado,2025-08-27,2025-09-29,2025-09-01,2025-09-17,2025-09-18,2025-09-19,2025-09-23
+P-1151,C-5355,Hotel Bruma Alta,Closets de habitaciones del bloque C,Entregado,2025-08-28,2025-09-26,2025-09-01,2025-09-20,2025-09-23,2025-09-24,2025-09-25
+P-1152,C-5367,Hotel Bruma Alta,Closets de habitaciones piso 3,Entregado,2025-08-30,2025-10-13,2025-09-08,2025-09-20,2025-09-29,2025-10-03,2025-10-06
+P-1153,C-5361,Cadena Tiendas La Plazuela,Estantería primer piso,Entregado,2025-09-02,2025-10-01,2025-09-05,2025-09-19,2025-09-20,2025-09-22,2025-09-23
+P-1154,C-5372,Hotel Bruma Alta,Habitaciones sede occidente,Entregado,2025-09-02,2025-10-09,2025-09-08,2025-09-22,2025-09-23,2025-09-25,2025-09-27
+P-1155,C-5374,Constructora Murallones,Sala de juntas sede centro,Entregado,2025-09-03,2025-10-02,2025-09-09,2025-09-27,2025-09-30,2025-10-01,2025-10-02
+P-1156,C-5376,Colegio Cometa Mayor,Casilleros del bloque B,Entregado,2025-09-04,2025-10-10,2025-09-09,2025-09-23,2025-09-24,2025-09-25,2025-09-27
+P-1157,C-5369,Cooperativa Progresar,Recepción y sala de espera del bloque A,Entregado,2025-09-05,2025-10-07,2025-09-08,2025-09-25,2025-09-26,2025-09-27,2025-09-30
+P-1158,C-5388,Centro Empresarial Calle Nueve,Gerencia del bloque C,Entregado,2025-09-06,2025-10-22,2025-09-13,2025-09-27,2025-10-20,2025-10-21,2025-10-23
+P-1159,C-5379,Farmacias Botiquín,Punto de pago sede oriente,Entregado,2025-09-09,2025-10-08,2025-09-16,2025-09-30,2025-10-01,2025-10-02,2025-10-06
+P-1160,C-5394,Firma Contable Olmedo y Asociados,Gerencia sede centro,Entregado,2025-09-09,2025-10-13,2025-09-13,2025-09-25,2025-09-29,2025-10-01,2025-10-03
+P-1161,,Fundación Universitaria Montejara,Aulas piso 6,Entregado,2025-09-11,2025-10-09,2025-09-15,2025-10-06,2025-10-07,2025-10-09,2025-10-15
+P-1162,C-5382,Grupo Empresarial Montelirio,Archivo piso 3,Entregado,2025-09-13,2025-10-13,2025-09-16,2025-09-25,2025-09-27,2025-09-29,2025-10-01
+P-1163,C-5392,Constructora Murallones,Sala de juntas piso 6,Entregado,2025-09-13,2025-10-11,2025-09-19,2025-09-30,2025-10-03,2025-10-04,2025-10-11
+P-1164,C-5362,Colegio Cometa Mayor,Casilleros torre sur,Entregado,2025-09-15,2025-10-21,2025-09-25,2025-10-17,2025-10-24,2025-10-27,2025-10-28
+P-1165,C-5398,Grupo Empresarial Montelirio,Sala de juntas piso 5,Entregado,2025-09-15,2025-10-14,2025-09-22,2025-10-08,2025-10-10,2025-10-11,2025-10-13
+P-1166,C-5384,Clínica Lumbre Nueva,Consultorios fase 2,Entregado,2025-09-16,2025-10-17,2025-09-20,2025-10-09,2025-10-10,2025-10-11,2025-10-13
+P-1167,C-5407,Café Canela,Vitrinas sede oriente,Entregado,2025-09-20,2025-10-20,2025-09-24,2025-10-09,2025-10-11,2025-10-13,2025-10-16
+P-1168,C-5400,Jardín Infantil Garabatos,Casilleros ala oriental,Entregado,2025-09-22,2025-10-21,2025-09-29,2025-10-13,2025-10-16,2025-10-17,2025-10-20
+P-1169,C-5404,Hostería Las Luciérnagas,Habitaciones del bloque B,Entregado,2025-09-22,2025-10-20,2025-09-27,2025-10-07,2025-10-09,2025-10-10,2025-10-11
+P-1170,C-5386,Aseguradora Velamar,Sala de juntas sede norte,Entregado,2025-09-24,2025-10-20,2025-09-30,2025-10-11,2025-10-13,2025-10-14,2025-10-16
+P-1171,C-5403,Liceo Valdeluna,Sala de sistemas fase 1,Entregado,2025-09-25,2025-10-28,2025-09-30,2025-10-20,2025-10-21,2025-10-24,2025-10-27
+P-1172,C-5412,Liceo Valdeluna,Sala de sistemas sede sur,Entregado,2025-09-25,2025-10-27,2025-10-04,2025-10-16,2025-10-18,2025-10-20,2025-10-24
+P-1173,C-5399,Hostería Las Luciérnagas,Estares de huéspedes piso 5,Entregado,2025-09-26,2025-10-27,2025-09-29,2025-10-17,2025-10-20,2025-10-21,2025-10-23
+P-1174,C-5417,Café Canela,Barra de atención sede sur,Entregado,2025-09-26,2025-10-31,2025-09-29,2025-10-20,2025-10-21,2025-10-23,2025-10-25
+P-1175,C-5406,Colegio Cometa Mayor,Sala de profesores primer piso,Entregado,2025-09-27,2025-10-28,2025-09-30,2025-10-11,2025-10-14,2025-10-15,2025-10-16
+P-1176,C-5423,Grupo Empresarial Montelirio,Gerencia ala oriental,Entregado,2025-09-29,2025-10-29,2025-10-06,2025-10-21,2025-10-22,2025-10-24,2025-10-27
+P-1177,C-5410,Aseguradora Velamar,Área comercial sede campestre,Entregado,2025-09-30,2025-11-13,2025-10-04,2025-10-22,2025-11-10,2025-11-11,2025-11-13
+P-1178,C-5426,Constructora Murallones,Cafetería de empleados ampliación,Entregado,2025-09-30,2025-11-01,2025-10-03,2025-10-17,2025-10-20,2025-10-21,2025-10-24
+P-1179,C-5440,Boutique Lino y Sal,Mostradores fase 2,Entregado,2025-10-03,2025-11-08,2025-10-06,2025-10-20,2025-10-22,2025-10-24,2025-10-27
+P-1180,C-5439,Cooperativa Progresar,Cafetería de empleados primer piso,Entregado,2025-10-08,2025-11-01,2025-10-13,2025-10-23,2025-10-24,2025-10-25,2025-10-27
+P-1181,C-5429,IPS Valdemora,Consultorios sede centro,Entregado,2025-10-09,2025-11-11,2025-10-20,2025-11-10,2025-11-11,2025-11-13,2025-11-14
+P-1182,C-5421,Clínica Lumbre Nueva,Urgencias fase 2,Entregado,2025-10-10,2025-11-08,2025-10-15,2025-11-03,2025-11-04,2025-11-05,2025-11-07
+P-1183,C-5432,Jardín Infantil Garabatos,Laboratorio torre sur,Entregado,2025-10-10,2025-11-11,2025-10-13,2025-10-24,2025-10-27,2025-10-28,2025-10-31
+P-1184,C-5452,Supermercados Canasta Feliz,Isla de atención sede campestre,Entregado,2025-10-11,2025-11-08,2025-10-14,2025-10-27,2025-11-06,2025-11-07,2025-11-10
+P-1185,C-5441,Supermercados Canasta Feliz,Isla de atención sede norte,Entregado,2025-10-13,2025-11-11,2025-10-23,2025-11-06,2025-11-08,2025-11-10,2025-11-11
+P-1186,C-5436,Clínica Lumbre Nueva,Habitaciones de pacientes sede norte,Entregado,2025-10-14,2025-11-18,2025-10-18,2025-11-03,2025-11-05,2025-11-06,2025-11-08
+P-1187,C-5448,Colegio Cometa Mayor,Casilleros sede occidente,Entregado,2025-10-14,2025-11-17,2025-10-18,2025-11-04,2025-11-07,2025-11-08,2025-11-10
+P-1188,C-5438,Liceo Valdeluna,Biblioteca fase 1,Entregado,2025-10-15,2025-11-19,2025-10-21,2025-10-30,2025-10-31,2025-11-01,2025-11-04
+P-1189,C-5419,Clínica Lumbre Nueva,Farmacia sede norte,Entregado,2025-10-18,2025-11-19,2025-10-23,2025-11-10,2025-11-11,2025-11-14,2025-11-17
+P-1190,C-5446,IPS Valdemora,Laboratorio sede occidente,Entregado,2025-10-21,2025-11-20,2025-10-31,2025-11-15,2025-11-17,2025-11-18,2025-11-20
+P-1191,C-5468,Hotel Boutique El Zaguán,Estares de huéspedes torre sur,Entregado,2025-10-21,2025-11-27,2025-10-27,2025-11-17,2025-11-19,2025-11-20,2025-11-21
+P-1192,C-5354,Centro Médico Tornasol,Farmacia sede occidente,Entregado,2025-10-23,2025-11-19,2025-10-31,2025-11-24,2025-11-27,2025-11-29,2025-12-03
+P-1193,C-5454,Centro Médico Tornasol,Estaciones de enfermería fase 2,Entregado,2025-10-23,2025-11-20,2025-10-31,2025-11-14,2025-11-15,2025-11-17,2025-11-21
+P-1194,C-5462,Clínica Lumbre Nueva,Recepción y sala de espera sede campestre,Entregado,2025-10-23,2025-11-24,2025-10-29,2025-11-17,2025-11-18,2025-11-19,2025-11-24
+P-1195,C-5480,Farmacias Botiquín,Mostradores sede oriente,Entregado,2025-10-27,2025-11-22,2025-11-10,2025-11-25,2025-11-27,2025-11-29,2025-12-02
+P-1196,C-5481,Colegio Cometa Mayor,Laboratorio del bloque C,Entregado,2025-10-27,2025-12-01,2025-11-06,2025-11-17,2025-11-20,2025-11-21,2025-11-24
+P-1197,C-5487,Cadena Tiendas La Plazuela,Vitrinas sede campestre,Entregado,2025-10-27,2025-12-01,2025-11-03,2025-11-19,2025-12-09,2025-12-11,2025-12-12
+P-1198,C-5473,Grupo Empresarial Montelirio,Puestos de trabajo torre norte,Entregado,2025-10-28,2025-11-28,2025-11-01,2025-11-14,2025-11-17,2025-11-18,2025-11-22
+P-1199,C-5461,Hotel Bruma Alta,Suites piso 3,Entregado,2025-10-29,2025-12-06,2025-11-03,2025-11-27,2025-11-29,2025-12-01,2025-12-03
+P-1200,C-5465,Grupo Empresarial Montelirio,Archivo ala oriental,Entregado,2025-10-30,2025-12-01,2025-11-03,2025-11-12,2025-11-14,2025-11-17,2025-11-21
+P-1201,C-5472,Laboratorio Clínico Prisma,Laboratorio del bloque A,Entregado,2025-10-31,2025-12-27,2025-11-08,2025-11-19,2025-12-12,2025-12-13,2025-12-15
+P-1202,C-5503,Grupo Empresarial Montelirio,Cafetería de empleados sede norte,Entregado,2025-10-31,2025-11-26,2025-11-04,2025-11-17,2025-11-20,2025-11-21,2025-11-22
+P-1203,C-5491,Constructora Murallones,Archivo sede campestre,Entregado,2025-11-01,2025-11-28,2025-11-06,2025-11-15,2025-11-17,2025-11-19,2025-11-24
+P-1204,C-5456,Hotel Bruma Alta,Salón de eventos primer piso,Entregado,2025-11-03,2025-12-09,2025-11-08,2025-11-17,2025-11-19,2025-11-20,2025-11-24
+P-1205,C-5464,Liceo Valdeluna,Sala de profesores sede centro,Entregado,2025-11-03,2025-12-06,2025-11-07,2025-11-18,2025-11-21,2025-11-22,2025-11-25
+P-1206,C-5484,Hotel Bruma Alta,Habitaciones piso 5,Entregado,2025-11-04,2025-12-08,2025-11-18,2025-12-03,2025-12-08,2025-12-09,2025-12-18
+P-1207,C-5486,Clínica Lumbre Nueva,Recepción y sala de espera sede sur,Entregado,2025-11-05,2025-12-08,2025-11-14,2025-12-09,2025-12-10,2025-12-11,2025-12-15
+P-1208,C-5500,Constructora Murallones,Archivo sede occidente,Entregado,2025-11-06,2025-12-02,2025-11-11,2025-11-19,2025-11-22,2025-11-24,2025-11-27
+P-1209,C-5502,Hotel Bruma Alta,Salas de reuniones del bloque C,Entregado,2025-11-06,2025-12-08,2025-11-14,2025-11-26,2025-12-01,2025-12-02,2025-12-05
+P-1210,C-5445,Grupo Empresarial Montelirio,Archivo sede oriente,Entregado,2025-11-07,2025-12-08,2025-11-15,2025-11-26,2025-11-29,2025-12-01,2025-12-03
+P-1211,,Grupo Empresarial Montelirio,Recepción y sala de espera piso 6,Entregado,2025-11-11,2025-12-15,2025-11-13,2025-11-27,2025-11-29,2025-12-01,2025-12-08
+P-1212,C-5510,Fundación Universitaria Montejara,Casilleros piso 4,Entregado,2025-11-11,2025-12-17,2025-11-14,2025-11-26,2025-11-29,2025-12-01,2025-12-04
+P-1213,C-5514,Clínica Lumbre Nueva,Consultorios ampliación,Entregado,2025-11-11,2025-12-08,2025-11-18,2025-11-29,2025-12-01,2025-12-02,2025-12-03
+P-1214,C-5521,Hotel Bruma Alta,Habitaciones torre sur,Entregado,2025-11-12,2025-12-11,2025-11-17,2025-11-28,2025-11-29,2025-12-01,2025-12-03
+P-1215,C-5506,Instituto Técnico Brújula,Sala de profesores sede occidente,Entregado,2025-11-13,2025-12-11,2025-11-19,2025-12-10,2025-12-15,2025-12-16,2025-12-17
+P-1216,C-5511,Cadena Tiendas La Plazuela,Bodega de tienda fase 2,Entregado,2025-11-14,2025-12-19,2025-11-20,2025-12-04,2025-12-05,2025-12-08,2025-12-11
+P-1217,C-5512,Firma Contable Olmedo y Asociados,Área comercial torre sur,Entregado,2025-11-14,2025-12-18,2025-11-18,2025-12-02,2025-12-03,2025-12-04,2025-12-06
+P-1218,C-5519,Liceo Valdeluna,Biblioteca sede sur,Entregado,2025-11-17,2025-12-19,2025-11-19,2025-12-02,2025-12-04,2025-12-05,2025-12-06
+P-1219,C-5485,Hotel Bruma Alta,Suites ala occidental,Entregado,2025-11-19,2025-12-26,2025-11-28,2025-12-15,2025-12-19,2025-12-20,2025-12-22
+P-1220,C-5517,Hotel Bruma Alta,Suites piso 5,Entregado,2025-11-19,2025-12-26,2025-11-21,2025-12-01,2025-12-04,2025-12-05,2025-12-08
+P-1221,C-5533,Hotel Bruma Alta,Restaurante primer piso,Entregado,2025-11-19,2025-12-23,2025-11-26,2025-12-12,2025-12-13,2025-12-15,2025-12-16
+P-1222,C-5539,Aseguradora Velamar,Gerencia sede sur,Entregado,2025-11-20,2025-12-20,2025-11-26,2025-12-05,2025-12-08,2025-12-10,2025-12-11
+P-1223,C-5524,Cadena Tiendas La Plazuela,Estantería sede centro,Entregado,2025-11-21,2026-01-10,2025-11-24,2025-12-08,2025-12-22,2025-12-23,2025-12-25
+P-1224,C-5538,IPS Valdemora,Recepción y sala de espera sede centro,Entregado,2025-11-21,2025-12-22,2025-11-27,2025-12-15,2025-12-18,2025-12-19,2025-12-22
+P-1225,C-5528,Clínica Lumbre Nueva,Laboratorio ala oriental,Entregado,2025-11-24,2025-12-29,2025-12-02,2025-12-16,2025-12-18,2025-12-19,2025-12-22
+P-1226,C-5546,Cadena Tiendas La Plazuela,Bodega de tienda ampliación,Entregado,2025-11-24,2025-12-26,2025-11-29,2025-12-25,2025-12-26,2025-12-27,2025-12-29
+P-1227,C-5522,Centro Médico Tornasol,Farmacia fase 2,Entregado,2025-11-25,2025-12-23,2025-12-02,2025-12-16,2025-12-22,2025-12-23,2025-12-26
+P-1228,C-5552,Grupo Empresarial Montelirio,Archivo sede norte,Entregado,2025-11-27,2025-12-23,2025-12-05,2025-12-17,2025-12-20,2025-12-22,2025-12-26
+P-1229,C-5558,Aparta Hotel Nogalia,Estares de huéspedes ala occidental,Entregado,2025-11-27,2026-01-02,2025-12-04,2025-12-19,2025-12-22,2025-12-23,2025-12-27
+P-1230,C-5534,Clínica Lumbre Nueva,Recepción y sala de espera sede norte,Entregado,2025-11-28,2025-12-31,2025-12-05,2025-12-22,2025-12-24,2025-12-26,2026-01-01
+P-1231,C-5553,Constructora Murallones,Oficinas sede occidente,Entregado,2025-11-29,2025-12-23,2025-12-02,2025-12-13,2025-12-15,2025-12-16,2025-12-17
+P-1232,C-5565,Aseguradora Velamar,Área comercial piso 6,Entregado,2025-12-01,2025-12-27,2025-12-08,2025-12-17,2025-12-20,2025-12-22,2025-12-25
+P-1233,C-5566,Cadena Tiendas La Plazuela,Mesas de exhibición ampliación,Entregado,2025-12-01,2025-12-29,2025-12-08,2026-01-01,2025-12-24,2025-12-27,2025-12-29
+P-1234,C-5570,Instituto Técnico Brújula,Sala de sistemas fase 2,Entregado,2025-12-01,2025-12-29,2025-12-06,2025-12-22,2026-01-03,2026-01-05,2026-01-08
+P-1235,C-5554,Cooperativa Progresar,Recepción y sala de espera piso 4,Entregado,2025-12-02,2025-12-31,2025-12-04,2025-12-17,2025-12-22,2025-12-23,2025-12-27
+P-1236,C-5561,Agencia Tinta Fresca,Cafetería de empleados sede campestre,Entregado,2025-12-02,2026-01-05,2025-12-10,2025-12-26,2025-12-29,2025-12-30,2026-01-01
+P-1237,C-5578,Supermercados Canasta Feliz,Punto de pago primer piso,Entregado,2025-12-02,2025-12-31,2025-12-08,2025-12-23,2025-12-27,2025-12-31,2026-01-01
+P-1238,C-5547,Café Canela,Estantería fase 1,Entregado,2025-12-04,2025-12-30,2025-12-12,2026-01-01,2026-01-07,2026-01-09,2026-01-12
+P-1239,C-5586,Grupo Empresarial Montelirio,Área comercial del bloque A,Entregado,2025-12-04,2026-01-07,2025-12-12,2025-12-24,2025-12-26,2025-12-27,2025-12-30
+P-1240,C-5497,Jardín Infantil Garabatos,Rectoría sede oriente,Entregado,2025-12-08,2026-01-10,2025-12-11,2025-12-30,2025-12-31,2026-01-01,2026-01-05
+P-1241,C-5583,Cooperativa Progresar,Archivo sede sur,Entregado,2025-12-08,2026-01-24,2025-12-13,2025-12-27,2026-01-10,2026-01-12,2026-01-14
+P-1242,C-5580,Clínica Lumbre Nueva,Consultorios fase 1,Entregado,2025-12-10,2026-01-30,2025-12-18,2026-01-05,2026-01-22,2026-01-24,2026-01-26
+P-1243,C-5590,IPS Valdemora,Habitaciones de pacientes torre sur,Entregado,2025-12-10,2026-01-14,2025-12-13,2025-12-24,2025-12-26,2025-12-27,2025-12-30
+P-1244,C-5526,Hostería Las Luciérnagas,Suites fase 2,Entregado,2025-12-12,2026-01-19,2025-12-18,2026-01-03,2026-01-06,2026-01-07,2026-01-08
+P-1245,C-5470,Clínica Lumbre Nueva,Laboratorio ampliación,Entregado,2025-12-16,2026-01-19,2025-12-22,2026-01-15,2026-01-16,2026-01-19,2026-01-21
+P-1246,C-5556,Centro Médico Tornasol,Urgencias primer piso,Entregado,2025-12-16,2026-01-17,2025-12-22,2026-01-09,2026-01-13,2026-01-14,2026-01-17
+P-1247,C-5596,Clínica Lumbre Nueva,Farmacia sede centro,Entregado,2025-12-17,2026-01-17,2025-12-31,2026-01-23,2026-01-27,2026-01-28,2026-01-29
+P-1248,C-5550,Clínica Lumbre Nueva,Laboratorio fase 2,Entregado,2025-12-18,2026-01-19,2025-12-26,2026-01-14,2026-01-15,2026-01-16,2026-01-19
+P-1249,C-5568,Hotel Bruma Alta,Salas de reuniones del bloque B,Entregado,2025-12-20,2026-01-27,2026-01-02,2026-01-29,2026-01-30,2026-01-31,2026-02-02
+P-1250,C-5540,Hotel Bruma Alta,Bar fase 2,Entregado,2025-12-23,2026-01-28,2026-01-01,2026-01-14,2026-01-17,2026-01-19,2026-01-23
+P-1251,C-5610,Cooperativa Progresar,Archivo sede centro,Entregado,2025-12-23,2026-01-17,2025-12-29,2026-01-09,2026-01-12,2026-01-14,2026-01-15
+P-1252,C-5597,Hotel Bruma Alta,Estares de huéspedes torre norte,Entregado,2025-12-24,2026-01-27,2025-12-29,2026-01-12,2026-01-16,2026-01-17,2026-01-19
+P-1253,C-5587,Cadena Tiendas La Plazuela,Probadores ampliación,Entregado,2025-12-25,2026-01-21,2025-12-31,2026-01-12,2026-01-13,2026-01-16,2026-01-17
+P-1254,C-5591,Colegio Cometa Mayor,Casilleros piso 5,Entregado,2025-12-25,2026-01-21,2025-12-27,2026-01-13,2026-01-16,2026-01-19,2026-01-22
+P-1255,C-5599,Grupo Empresarial Montelirio,Archivo fase 1,Entregado,2025-12-27,2026-01-21,2025-12-31,2026-01-10,2026-01-12,2026-01-13,2026-01-15
+P-1256,C-5612,Grupo Empresarial Montelirio,Área comercial sede sur,Entregado,2025-12-27,2026-01-27,2025-12-30,2026-01-05,2026-01-06,2026-01-07,2026-01-08
+P-1257,C-5574,Clínica Lumbre Nueva,Farmacia sede oriente,Entregado,2025-12-29,2026-01-28,2026-01-02,2026-01-12,2026-01-13,2026-01-14,2026-01-16
+P-1258,C-5605,Hotel Bruma Alta,Salas de reuniones ala oriental,Entregado,2025-12-29,2026-01-28,2026-01-10,2026-01-24,2026-01-27,2026-01-28,2026-01-29
+P-1259,C-5611,Hotel Arroyuelo,Closets de habitaciones sede campestre,Entregado,2025-12-30,2026-02-06,2026-01-08,2026-01-24,2026-01-26,2026-01-27,2026-01-30
+P-1260,C-5608,Clínica Lumbre Nueva,Recepción y sala de espera piso 5,Entregado,2025-12-31,2026-02-02,2026-01-05,2026-01-16,2026-01-19,2026-01-20,2026-01-21
+P-1261,C-5592,Clínica Lumbre Nueva,Recepción y sala de espera ampliación,Entregado,2026-01-01,2026-01-30,2026-01-08,2026-01-26,2026-01-28,2026-01-29,2026-01-31
+P-1262,C-5623,Hostería Las Luciérnagas,Restaurante sede occidente,Entregado,2026-01-06,2026-02-04,2026-01-12,2026-01-26,2026-01-27,2026-01-30,2026-02-02
+P-1263,C-5616,Cadena Tiendas La Plazuela,Mostradores sede campestre,Entregado,2026-01-07,2026-02-09,2026-01-13,2026-01-20,2026-01-21,2026-01-23,2026-01-26
+P-1264,C-5622,Grupo Empresarial Montelirio,Oficinas sede sur,Entregado,2026-01-09,2026-02-11,2026-01-14,2026-01-21,2026-01-22,2026-01-24,2026-01-26
+P-1265,C-5613,Colegio Cometa Mayor,Biblioteca sede norte,Entregado,2026-01-12,2026-02-16,2026-01-15,2026-01-31,2026-02-02,2026-02-03,2026-02-04
+P-1266,C-5615,Grupo Empresarial Montelirio,Puestos de trabajo piso 3,Entregado,2026-01-13,2026-02-10,2026-01-19,2026-02-04,2026-02-06,2026-02-07,2026-02-09
+P-1267,C-5625,Cadena Tiendas La Plazuela,Mostradores primer piso,Entregado,2026-01-13,2026-02-18,2026-01-15,2026-01-30,2026-02-03,2026-02-04,2026-02-05
+P-1268,C-5627,Agencia Tinta Fresca,Área comercial sede norte,Entregado,2026-01-15,2026-03-05,2026-01-21,2026-02-03,2026-02-20,2026-02-23,2026-02-25
+P-1269,C-5632,Aseguradora Velamar,Gerencia sede campestre,Entregado,2026-01-17,2026-02-14,2026-01-21,2026-02-02,2026-02-05,2026-02-09,2026-02-13
+P-1270,C-5635,Jardín Infantil Garabatos,Sala de profesores piso 4,Entregado,2026-01-19,2026-02-16,2026-01-26,2026-02-05,2026-02-07,2026-02-09,2026-02-11
+P-1271,C-5631,Colegio Cometa Mayor,Aulas torre sur,Entregado,2026-01-20,2026-02-23,2026-01-28,2026-02-14,2026-02-16,2026-02-17,2026-02-20
+P-1272,C-5630,Clínica Lumbre Nueva,Habitaciones de pacientes piso 3,Entregado,2026-01-26,2026-02-24,2026-01-31,2026-02-16,2026-02-18,2026-02-19,2026-02-23
+P-1273,C-5646,Firma Contable Olmedo y Asociados,Puestos de trabajo torre sur,Entregado,2026-02-02,2026-03-04,2026-02-05,2026-02-16,2026-02-17,2026-02-19,2026-02-21
+P-1274,C-5644,Odontología Sonrisa Amable,Estaciones de enfermería torre norte,Entregado,2026-02-10,2026-03-14,2026-02-16,2026-03-02,2026-03-04,2026-03-05,2026-03-09
+P-1275,C-5641,Café Canela,Probadores fase 2,Entregado,2026-02-12,2026-03-13,2026-02-21,2026-03-07,2026-03-09,2026-03-10,2026-03-13
+P-1276,C-5651,Hostería Las Luciérnagas,Salas de reuniones primer piso,Entregado,2026-02-12,2026-03-18,2026-02-21,2026-03-09,2026-03-12,2026-03-13,2026-03-16
+P-1277,C-5656,Hostería Las Luciérnagas,Estares de huéspedes fase 1,Entregado,2026-02-14,2026-03-21,2026-02-19,2026-03-11,2026-03-13,2026-03-16,2026-03-19
+P-1278,C-5658,Hotel Boutique El Zaguán,Zona de desayunos sede occidente,Entregado,2026-02-14,2026-03-20,2026-02-21,2026-03-20,2026-03-23,2026-03-24,2026-03-26
+P-1279,C-5649,Cooperativa Progresar,Sala de juntas ampliación,Entregado,2026-02-19,2026-03-16,2026-02-28,2026-03-11,2026-03-12,2026-03-13,2026-03-16
+P-1280,C-5662,Hotel Bruma Alta,Closets de habitaciones del bloque A,Entregado,2026-02-19,2026-04-11,2026-02-25,2026-03-14,2026-03-27,2026-03-28,2026-03-30
+P-1281,C-5653,Fundación Universitaria Montejara,Laboratorio sede norte,Entregado,2026-02-21,2026-03-25,2026-02-26,2026-03-16,2026-03-17,2026-03-18,2026-03-21
+P-1282,C-5666,Aseguradora Velamar,Archivo torre norte,Entregado,2026-02-24,2026-03-27,2026-03-02,2026-03-17,2026-03-18,2026-03-20,2026-03-21
+P-1283,C-5664,Hotel Bruma Alta,Lobby y recepción primer piso,Entregado,2026-02-25,2026-03-31,2026-02-28,2026-03-13,2026-03-14,2026-03-18,2026-03-20
+P-1284,C-5668,Clínica Lumbre Nueva,Habitaciones de pacientes fase 1,Entregado,2026-02-25,2026-04-02,2026-03-05,2026-03-17,2026-03-18,2026-03-19,2026-03-21
+P-1285,C-5660,Aparta Hotel Nogalia,Zona de desayunos sede sur,Entregado,2026-02-28,2026-04-06,2026-03-06,2026-03-19,2026-03-21,2026-03-23,2026-03-24
+P-1286,C-5663,Agencia Tinta Fresca,Sala de juntas primer piso,Entregado,2026-03-03,2026-04-06,2026-03-06,2026-03-16,2026-03-19,2026-03-20,2026-03-23
+P-1287,C-5674,Café Canela,Exhibidores fase 1,Entregado,2026-03-03,2026-04-08,2026-03-06,2026-03-18,2026-03-21,2026-03-23,2026-03-25
+P-1288,C-5678,Firma Contable Olmedo y Asociados,Área comercial piso 3,Entregado,2026-03-05,2026-04-02,2026-03-09,2026-03-21,2026-03-23,2026-03-25,2026-03-27
+P-1289,,Grupo Empresarial Montelirio,Oficinas ala oriental,Entregado,2026-03-06,2026-03-31,2026-03-09,2026-03-19,2026-03-23,2026-03-24,2026-03-26
+P-1290,C-5684,Constructora Murallones,Sala de juntas sede sur,Entregado,2026-03-06,2026-04-07,2026-03-10,2026-03-21,2026-03-23,2026-03-24,2026-03-25
+P-1291,C-5675,Aseguradora Velamar,Cafetería de empleados fase 2,Entregado,2026-03-07,2026-04-03,2026-03-10,2026-03-24,2026-03-26,2026-03-27,2026-03-30
+P-1292,C-5679,Colegio Cometa Mayor,Casilleros sede sur,Entregado,2026-03-14,2026-04-18,2026-03-20,2026-04-08,2026-04-14,2026-04-15,2026-04-17
+P-1293,C-5690,Hotel Bruma Alta,Bar sede campestre,Entregado,2026-03-17,2026-04-24,2026-03-21,2026-04-09,2026-04-10,2026-04-13,2026-04-15
+P-1294,C-5686,Liceo Valdeluna,Biblioteca fase 2,Entregado,2026-03-20,2026-04-27,2026-03-23,2026-04-01,2026-04-03,2026-04-04,2026-04-07
+P-1295,C-5693,Colegio Cometa Mayor,Aulas fase 1,Entregado,2026-03-23,2026-04-20,2026-03-26,2026-04-08,2026-04-10,2026-04-13,2026-04-16
+P-1296,C-5702,Fundación Universitaria Montejara,Biblioteca sede occidente,Entregado,2026-03-25,2026-04-27,2026-03-28,2026-04-11,2026-04-13,2026-04-15,2026-04-18
+P-1297,C-5695,Hotel Arroyuelo,Lobby y recepción fase 1,Entregado,2026-03-28,2026-04-29,2026-04-03,2026-04-15,2026-04-17,2026-04-18,2026-04-20
+P-1298,C-5711,Cooperativa Progresar,Archivo ala occidental,Entregado,2026-03-28,2026-05-01,2026-03-31,2026-04-13,2026-04-14,2026-04-15,2026-04-20
+P-1299,C-5707,Liceo Valdeluna,Sala de profesores ala oriental,Entregado,2026-03-30,2026-05-04,2026-04-04,2026-04-16,2026-04-18,2026-04-20,2026-04-21
+P-1300,C-5697,Hotel Bruma Alta,Salas de reuniones torre sur,Entregado,2026-04-01,2026-05-04,2026-04-13,2026-04-30,2026-05-06,2026-05-07,2026-05-09
+P-1301,C-5706,Hotel Bruma Alta,Suites piso 6,Entregado,2026-04-01,2026-05-08,2026-04-06,2026-04-18,2026-04-20,2026-04-21,2026-04-23
+P-1302,C-5713,Supermercados Canasta Feliz,Barra de atención sede oriente,Entregado,2026-04-01,2026-04-28,2026-04-06,2026-04-24,2026-04-28,2026-05-01,2026-05-04
+P-1303,C-5708,Instituto Técnico Brújula,Sala de profesores piso 6,Entregado,2026-04-04,2026-05-05,2026-04-07,2026-04-18,2026-04-20,2026-04-21,2026-04-25
+P-1304,C-5694,Colegio Cometa Mayor,Rectoría sede norte,Entregado,2026-04-08,2026-05-06,2026-04-11,2026-04-27,2026-04-29,2026-04-30,2026-05-02
+P-1305,C-5709,Grupo Empresarial Montelirio,Área comercial del bloque C,Entregado,2026-04-09,2026-05-11,2026-04-16,2026-04-28,2026-04-29,2026-04-30,2026-05-01
+P-1306,C-5728,Cadena Tiendas La Plazuela,Mesas de exhibición fase 1,Entregado,2026-04-09,2026-05-09,2026-04-13,2026-04-23,2026-04-24,2026-04-27,2026-04-29
+P-1307,C-5725,Hotel Boutique El Zaguán,Suites torre norte,Entregado,2026-04-13,2026-05-20,2026-04-18,2026-05-04,2026-05-07,2026-05-08,2026-05-12
+P-1308,C-5731,Instituto Técnico Brújula,Sala de sistemas sede oriente,Entregado,2026-04-13,2026-05-15,2026-04-15,2026-04-28,2026-04-30,2026-05-02,2026-05-04
+P-1309,C-5718,Cadena Tiendas La Plazuela,Isla de atención fase 1,Entregado,2026-04-14,2026-05-18,2026-04-21,2026-05-04,2026-05-07,2026-05-09,2026-05-12
+P-1310,C-5719,Aseguradora Velamar,Recepción y sala de espera fase 1,Entregado,2026-04-15,2026-05-18,2026-04-20,2026-05-02,2026-05-04,2026-05-05,2026-05-07
+P-1311,C-5720,Clínica Lumbre Nueva,Admisiones fase 1,Entregado,2026-04-15,2026-05-15,2026-04-24,2026-05-18,2026-05-20,2026-05-21,2026-05-23
+P-1312,C-5717,Agencia Tinta Fresca,Cafetería de empleados sede centro,Entregado,2026-04-16,2026-05-12,2026-04-27,2026-05-11,2026-05-16,2026-05-18,2026-05-21
+P-1313,C-5740,Grupo Empresarial Montelirio,Oficinas primer piso,Entregado,2026-04-17,2026-05-18,2026-04-22,2026-05-08,2026-05-13,2026-05-14,2026-05-15
+P-1314,C-5736,Hotel Bruma Alta,Salas de reuniones sede centro,Entregado,2026-04-20,2026-05-28,2026-04-25,2026-05-09,2026-05-11,2026-05-12,2026-05-14
+P-1315,C-5742,Firma Contable Olmedo y Asociados,Puestos de trabajo sede norte,Entregado,2026-04-22,2026-05-22,2026-04-27,2026-05-11,2026-05-12,2026-05-13,2026-05-14
+P-1316,C-5729,Clínica Lumbre Nueva,Admisiones fase 2,Entregado,2026-04-23,2026-05-25,2026-04-27,2026-05-16,2026-05-20,2026-05-21,2026-05-25
+P-1317,C-5741,Clínica Lumbre Nueva,Consultorios piso 4,Entregado,2026-05-02,2026-06-04,2026-05-07,2026-05-27,2026-05-29,2026-06-01,2026-06-04
+P-1318,C-5750,Constructora Murallones,Archivo del bloque B,Entregado,2026-05-05,2026-06-03,2026-05-09,2026-05-21,2026-05-23,,2026-05-29
+P-1319,C-5758,Farmacias Botiquín,Barra de atención fase 2,Abierto,2026-05-05,2026-06-03,2026-05-11,2026-05-30,,,
+P-1320,C-5753,Cooperativa Progresar,Cafetería de empleados del bloque C,Entregado,2026-05-06,2026-06-04,2026-05-11,2026-05-26,2026-05-28,2026-05-29,2026-06-03
+P-1321,C-5763,Clínica Lumbre Nueva,Estaciones de enfermería ampliación,Entregado,2026-05-08,2026-06-10,2026-05-13,2026-05-28,2026-05-29,2026-06-01,2026-06-02
+P-1322,C-5737,Aparta Hotel Nogalia,Estares de huéspedes primer piso,Entregado,2026-05-11,2026-06-16,2026-05-18,2026-06-01,2026-06-02,2026-06-05,2026-06-08
+P-1323,C-5744,Centro Empresarial Calle Nueve,Sala de juntas sede occidente,Entregado,2026-05-11,2026-06-05,2026-05-14,2026-05-30,2026-06-01,2026-06-02,2026-06-04
+P-1324,C-5755,Grupo Empresarial Montelirio,Cafetería de empleados del bloque B,Entregado,2026-05-12,2026-06-08,2026-05-20,2026-06-01,2026-06-02,2026-06-03,2026-06-04
+P-1325,C-5761,Cooperativa Progresar,Oficinas piso 4,Entregado,2026-05-12,2026-06-15,2026-05-19,2026-06-02,2026-06-04,2026-06-06,2026-06-08
+P-1326,C-5768,Liceo Valdeluna,Sala de sistemas del bloque C,Entregado,2026-05-12,2026-06-17,2026-05-15,2026-05-27,2026-06-01,2026-06-03,2026-06-04
+P-1327,C-5771,Firma Contable Olmedo y Asociados,Sala de juntas torre sur,Entregado,2026-05-13,2026-06-11,2026-05-22,2026-06-05,2026-06-06,2026-06-08,2026-06-11
+P-1328,C-5769,Liceo Valdeluna,Aulas sede centro,Entregado,2026-05-18,2026-06-22,2026-05-22,2026-06-04,2026-06-05,2026-06-06,2026-06-09
+P-1329,C-5777,Hotel Bruma Alta,Salas de reuniones ampliación,Entregado,2026-05-20,2026-06-25,2026-05-25,2026-06-06,2026-06-09,2026-06-10,2026-06-12
+P-1330,C-5781,Cooperativa Progresar,Puestos de trabajo sede campestre,Entregado,2026-05-20,2026-06-18,2026-05-25,2026-06-04,2026-06-05,2026-06-08,2026-06-12
+P-1331,C-5775,Colegio Cometa Mayor,Sala de sistemas ala oriental,Entregado,2026-05-21,2026-06-22,2026-05-27,2026-06-09,2026-06-10,2026-06-11,2026-06-15
+P-1332,C-5785,Colegio Cometa Mayor,Sala de sistemas piso 4,Entregado,2026-05-25,2026-06-29,2026-05-29,2026-06-15,2026-06-18,2026-06-20,2026-06-22
+P-1333,C-5772,Clínica Lumbre Nueva,Habitaciones de pacientes del bloque A,Entregado,2026-05-27,2026-06-24,2026-06-02,2026-06-29,2026-07-01,2026-07-02,2026-07-06
+P-1334,C-5780,Clínica Lumbre Nueva,Habitaciones de pacientes piso 2,Entregado,2026-05-30,2026-06-30,2026-06-06,2026-06-17,2026-06-18,2026-06-19,2026-06-22
+P-1335,C-5801,Aparta Hotel Nogalia,Salas de reuniones ala occidental,Entregado,2026-06-03,2026-07-06,2026-06-08,2026-06-26,2026-06-27,2026-06-29,2026-07-01
+P-1336,C-5766,Clínica Lumbre Nueva,Urgencias sede campestre,Entregado,2026-06-06,2026-07-03,2026-06-11,2026-06-30,2026-07-01,2026-07-02,2026-07-04
+P-1337,C-5794,Constructora Murallones,Oficinas sede oriente,Entregado,2026-06-06,2026-07-09,2026-06-09,2026-06-29,2026-07-01,2026-07-02,2026-07-06
+P-1338,C-5795,Hotel Bruma Alta,Closets de habitaciones ala occidental,Entregado,2026-06-09,2026-07-07,2026-06-15,2026-07-04,2026-07-07,2026-07-09,2026-07-11
+P-1339,C-5797,Colegio Cometa Mayor,Sala de sistemas sede occidente,Entregado,2026-06-09,2026-07-11,2026-06-15,2026-07-01,2026-07-04,2026-07-06,2026-07-07
+P-1340,C-5813,Cadena Tiendas La Plazuela,Mesas de exhibición sede sur,Entregado,2026-06-09,2026-07-13,2026-06-15,2026-06-30,2026-07-02,2026-07-03,2026-07-09
+P-1341,C-5803,Hotel Arroyuelo,Closets de habitaciones sede occidente,Entregado,2026-06-10,2026-07-16,2026-06-13,2026-07-03,2026-07-06,2026-07-08,2026-07-10
+P-1342,C-5806,Cadena Tiendas La Plazuela,Punto de pago sede sur,Entregado,2026-06-10,2026-07-14,2026-06-13,2026-07-04,2026-07-06,2026-07-07,2026-07-10
+P-1343,C-5808,Hotel Bruma Alta,Restaurante sede oriente,Entregado,2026-06-10,2026-07-18,2026-06-13,2026-07-06,2026-07-07,2026-07-08,2026-07-09
+P-1344,C-5784,Fundación Universitaria Montejara,Comedor escolar sede sur,Entregado,2026-06-11,2026-07-11,2026-06-22,2026-07-07,2026-07-09,2026-07-10,2026-07-13
+P-1345,C-5809,Fundación Universitaria Montejara,Casilleros torre norte,Entregado,2026-06-11,2026-07-13,2026-06-15,2026-07-03,2026-07-06,2026-07-08,2026-07-10
+P-1346,C-5807,Farmacias Botiquín,Isla de atención fase 2,Entregado,2026-06-12,2026-07-11,2026-06-15,2026-07-06,2026-07-07,2026-07-08,2026-07-09
+P-1347,C-5823,Grupo Empresarial Montelirio,Recepción y sala de espera sede campestre,Entregado,2026-06-18,2026-07-13,2026-06-20,2026-07-10,2026-07-13,2026-07-14,2026-07-15
+P-1348,C-5789,Centro Médico Tornasol,Laboratorio piso 2,Abierto,2026-06-22,2026-07-28,2026-06-29,2026-07-24,,,
+P-1349,C-5827,Hotel Arroyuelo,Closets de habitaciones fase 1,Entregado,2026-06-27,2026-08-03,2026-07-06,2026-07-31,2026-08-05,2026-08-06,2026-08-08
+P-1350,C-5829,Hotel Bruma Alta,Habitaciones piso 3,Entregado,2026-06-27,2026-07-31,2026-07-02,2026-07-29,2026-07-31,2026-08-01,2026-08-04
+P-1351,C-5843,Agencia Tinta Fresca,Recepción y sala de espera sede sur,Entregado,2026-06-30,2026-07-29,2026-07-02,2026-07-21,2026-07-24,2026-07-25,2026-07-27
+P-1352,C-5825,Colegio Cometa Mayor,Rectoría sede sur,Entregado,2026-07-04,2026-08-04,2026-07-09,2026-07-29,2026-08-03,2026-08-04,2026-08-06
+P-1353,C-5832,Hostería Las Luciérnagas,Lobby y recepción sede centro,Entregado,2026-07-04,2026-08-10,2026-07-07,2026-07-21,2026-07-28,2026-07-29,2026-07-31
+P-1354,C-5834,Colegio Cometa Mayor,Sala de profesores piso 5,Entregado,2026-07-04,2026-08-03,2026-07-10,2026-07-27,2026-07-28,2026-07-30,2026-08-03
+P-1355,C-5846,Cadena Tiendas La Plazuela,Exhibidores fase 2,Entregado,2026-07-04,2026-08-21,2026-07-08,2026-08-03,2026-08-19,2026-08-21,2026-08-24
+P-1356,C-5835,Fundación Universitaria Montejara,Sala de profesores del bloque B,Entregado,2026-07-07,2026-08-07,2026-07-13,2026-07-31,2026-08-03,2026-08-04,2026-08-07
+P-1357,C-5848,Cooperativa Progresar,Cafetería de empleados ala oriental,Entregado,2026-07-08,2026-08-25,2026-07-15,2026-08-05,2026-08-24,2026-08-25,2026-08-26
+P-1358,C-5849,Constructora Murallones,Área comercial primer piso,Entregado,2026-07-08,2026-08-08,2026-07-13,2026-08-03,2026-08-04,2026-08-05,2026-08-07
+P-1359,C-5826,Cadena Tiendas La Plazuela,Barra de atención primer piso,Entregado,2026-07-11,2026-08-28,2026-07-16,2026-08-03,2026-08-19,2026-08-20,2026-08-22
+P-1360,C-5838,Aseguradora Velamar,Área comercial ala occidental,Entregado,2026-07-11,2026-08-12,2026-07-13,2026-08-08,2026-08-10,2026-08-11,2026-08-12
+P-1361,C-5853,Grupo Empresarial Montelirio,Sala de juntas sede campestre,Entregado,2026-07-16,2026-08-19,2026-07-21,2026-08-19,2026-08-21,2026-08-24,2026-08-28
+P-1362,C-5858,Firma Contable Olmedo y Asociados,Puestos de trabajo del bloque C,Entregado,2026-07-17,2026-08-15,2026-07-22,2026-08-08,2026-08-21,2026-08-22,2026-08-28
+P-1363,C-5856,Farmacias Botiquín,Mostradores sede occidente,Entregado,2026-07-18,2026-08-17,2026-07-24,2026-08-12,2026-08-17,2026-08-19,2026-08-21
+P-1364,C-5786,Hostería Las Luciérnagas,Habitaciones ampliación,Entregado,2026-07-20,2026-08-21,2026-07-28,2026-08-17,2026-08-18,2026-08-19,2026-08-21
+P-1365,C-5814,Colegio Cometa Mayor,Laboratorio del bloque B,Entregado,2026-07-20,2026-08-24,2026-07-23,2026-08-15,2026-08-17,2026-08-18,2026-08-19
+P-1366,C-5810,Clínica Lumbre Nueva,Farmacia fase 1,Entregado,2026-07-21,2026-08-25,2026-07-27,2026-08-14,2026-08-17,2026-08-18,2026-08-19
+P-1367,C-5861,Colegio Cometa Mayor,Rectoría sede occidente,Entregado,2026-07-21,2026-08-20,2026-07-27,2026-08-15,2026-08-19,2026-08-20,2026-08-22
+P-1368,C-5862,Constructora Murallones,Archivo del bloque A,Entregado,2026-07-22,2026-09-07,2026-07-27,2026-08-17,2026-09-01,2026-09-02,2026-09-04
+P-1369,C-5872,Hotel Bruma Alta,Salas de reuniones del bloque A,Entregado,2026-07-24,2026-08-24,2026-08-03,2026-08-26,2026-08-27,2026-08-28,2026-09-03
+P-1370,C-5864,Hotel Bruma Alta,Zona de desayunos ampliación,Entregado,2026-07-25,2026-08-24,2026-07-30,2026-08-31,2026-09-02,2026-09-03,2026-09-05
+P-1371,C-5855,Clínica Lumbre Nueva,Estaciones de enfermería del bloque A,Entregado,2026-07-27,2026-08-26,2026-08-04,2026-08-27,2026-08-31,2026-09-02,2026-09-03
+P-1372,C-5877,Colegio Cometa Mayor,Aulas piso 5,Entregado,2026-07-27,2026-09-01,2026-07-31,2026-08-26,2026-08-27,2026-08-28,2026-08-29
+P-1373,C-5867,Hotel Bruma Alta,Habitaciones ala occidental,Entregado,2026-07-28,2026-09-04,2026-08-03,2026-08-24,2026-08-25,2026-08-28,2026-08-31
+P-1374,C-5874,Fundación Universitaria Montejara,Sala de sistemas sede centro,Entregado,2026-07-28,2026-09-02,2026-07-31,2026-08-11,2026-08-12,2026-08-13,2026-08-14
+P-1375,C-5880,Clínica Lumbre Nueva,Estaciones de enfermería sede occidente,Entregado,2026-07-29,2026-09-02,2026-08-07,2026-09-01,2026-09-04,2026-09-05,2026-09-11
+P-1376,C-5865,Cadena Tiendas La Plazuela,Mesas de exhibición sede norte,Entregado,2026-08-01,2026-08-31,2026-08-10,2026-08-27,2026-08-28,2026-08-29,2026-08-31
+P-1377,C-5882,Jardín Infantil Garabatos,Laboratorio torre norte,Entregado,2026-08-04,2026-09-02,2026-08-10,2026-08-31,2026-09-01,2026-09-03,2026-09-05
+P-1378,C-5889,Laboratorio Clínico Prisma,Recepción y sala de espera fase 2,Entregado,2026-08-11,2026-09-07,2026-08-14,2026-09-04,2026-09-07,2026-09-08,2026-09-09
+P-1379,C-5887,Hotel Bruma Alta,Estares de huéspedes piso 2,Entregado,2026-08-12,2026-09-14,2026-08-17,2026-09-05,2026-09-08,2026-09-09,2026-09-14
+P-1380,C-5884,Café Canela,Bodega de tienda fase 1,Entregado,2026-08-13,2026-09-14,2026-08-19,2026-09-07,2026-09-08,2026-09-09,2026-09-11
+P-1381,C-5885,Cadena Tiendas La Plazuela,Bodega de tienda primer piso,Entregado,2026-08-13,2026-09-15,2026-08-21,2026-09-08,2026-09-09,2026-09-11,2026-09-14
+P-1382,C-5903,Grupo Empresarial Montelirio,Sala de juntas piso 4,Entregado,2026-08-14,2026-09-16,2026-08-17,2026-09-05,2026-09-09,2026-09-10,2026-09-14
+P-1383,C-5899,Laboratorio Clínico Prisma,Consultorios sede norte,Entregado,2026-08-15,2026-09-21,2026-08-20,2026-09-05,2026-09-07,2026-09-08,2026-09-14
+P-1384,C-5890,Hostería Las Luciérnagas,Suites piso 2,Entregado,2026-08-19,2026-09-21,2026-08-22,2026-09-07,2026-09-08,2026-09-12,2026-09-16
+P-1385,C-5893,Constructora Murallones,Cafetería de empleados del bloque A,Entregado,2026-08-19,2026-09-21,2026-08-21,2026-09-04,2026-09-07,2026-09-09,2026-09-11
+P-1386,C-5901,Constructora Murallones,Recepción y sala de espera primer piso,Entregado,2026-08-19,2026-09-14,2026-08-22,2026-09-07,2026-09-08,2026-09-10,2026-09-12
+P-1387,C-5909,Instituto Técnico Brújula,Laboratorio ampliación,Entregado,2026-08-20,2026-09-17,2026-08-24,2026-09-07,2026-09-10,2026-09-11,2026-09-14
+P-1388,C-5900,Colegio Cometa Mayor,Casilleros piso 6,Entregado,2026-08-21,2026-10-08,2026-08-25,2026-09-10,2026-09-29,2026-09-30,2026-10-03
+P-1389,C-5908,Colegio Cometa Mayor,Aulas torre norte,Entregado,2026-08-22,2026-09-19,2026-08-26,2026-09-26,2026-09-28,2026-09-29,2026-10-02
+P-1390,C-5912,Cooperativa Progresar,Puestos de trabajo piso 5,Entregado,2026-08-26,2026-09-24,2026-08-31,2026-09-18,2026-09-19,2026-09-21,2026-09-22
+P-1391,C-5915,Centro Médico Tornasol,Consultorios piso 5,Abierto,2026-08-31,2026-10-03,2026-09-08,2026-10-06,,,
+P-1392,C-5918,Constructora Murallones,Gerencia piso 2,Entregado,2026-08-31,2026-09-29,2026-09-04,2026-09-25,2026-09-28,2026-09-30,2026-10-03
+P-1393,C-5926,Constructora Murallones,Oficinas del bloque B,Entregado,2026-09-05,2026-10-05,2026-09-10,2026-09-21,2026-09-22,2026-09-23,2026-09-25
+P-1394,C-5928,Clínica Lumbre Nueva,Habitaciones de pacientes ala occidental,Entregado,2026-09-08,2026-10-10,2026-09-12,2026-09-21,2026-09-22,2026-09-23,2026-09-24
+P-1395,C-5913,Hotel Boutique El Zaguán,Closets de habitaciones piso 5,Entregado,2026-09-09,2026-10-13,2026-09-15,2026-09-24,2026-09-26,,2026-09-30
+P-1396,C-5937,Grupo Empresarial Montelirio,Sala de juntas torre norte,Entregado,2026-09-10,2026-10-05,2026-09-14,2026-09-25,2026-09-28,2026-09-30,2026-10-01
+P-1397,C-5934,Fundación Universitaria Montejara,Sala de profesores piso 2,Entregado,2026-09-11,2026-10-14,2026-09-18,2026-10-03,2026-10-05,2026-10-06,2026-10-08
+P-1398,C-5922,Supermercados Canasta Feliz,Isla de atención sede centro,Entregado,2026-09-15,2026-10-14,2026-09-19,2026-10-03,2026-10-05,2026-10-06,2026-10-07
+P-1399,C-5943,Firma Contable Olmedo y Asociados,Archivo del bloque C,Entregado,2026-09-16,2026-10-17,2026-09-22,2026-10-05,2026-10-08,2026-10-09,2026-10-12
+P-1400,C-5939,Hostería Las Luciérnagas,Suites ampliación,Entregado,2026-09-17,2026-10-19,2026-09-26,2026-10-12,2026-10-15,2026-10-16,2026-10-20
+P-1401,C-5951,Jardín Infantil Garabatos,Aulas del bloque B,Entregado,2026-09-17,2026-10-20,2026-09-25,2026-10-12,2026-10-16,2026-10-17,2026-10-20
+P-1402,C-5945,Constructora Murallones,Cafetería de empleados piso 3,Entregado,2026-09-18,2026-10-19,2026-09-21,2026-09-30,2026-10-02,2026-10-03,2026-10-05
+P-1403,C-5933,Hotel Arroyuelo,Zona de desayunos sede centro,Entregado,2026-09-22,2026-10-22,2026-09-24,2026-10-13,2026-10-14,2026-10-15,2026-10-17
+P-1404,C-5938,Clínica Lumbre Nueva,Admisiones sede sur,Entregado,2026-09-22,2026-10-26,2026-09-30,2026-10-21,2026-10-23,2026-10-28,2026-11-02
+P-1405,C-5948,Hotel Bruma Alta,Zona de desayunos primer piso,Entregado,2026-09-22,2026-10-24,2026-09-26,2026-10-08,2026-10-12,2026-10-15,2026-10-17
+P-1406,C-5923,Colegio Cometa Mayor,Rectoría sede centro,Entregado,2026-09-23,2026-10-29,2026-09-28,2026-10-19,2026-10-26,2026-10-28,2026-10-30
+P-1407,C-5956,Farmacias Botiquín,Exhibidores sede oriente,Entregado,2026-09-23,2026-10-26,2026-09-28,2026-10-12,2026-10-15,2026-10-17,2026-10-19
+P-1408,C-5960,Colegio Cometa Mayor,Casilleros sede campestre,Entregado,2026-09-24,2026-10-21,2026-09-26,2026-10-08,2026-10-09,2026-10-10,2026-10-12
+P-1409,C-5962,Hotel Bruma Alta,Habitaciones del bloque A,Entregado,2026-09-24,2026-10-31,2026-09-29,2026-10-12,2026-10-13,2026-10-14,2026-10-15
+P-1410,C-5964,Constructora Murallones,Oficinas fase 2,Entregado,2026-09-28,2026-10-23,2026-10-03,2026-10-17,2026-10-20,2026-10-21,2026-10-22
+P-1411,C-5940,Centro Empresarial Calle Nueve,Cafetería de empleados piso 2,Entregado,2026-09-30,2026-11-03,2026-10-05,2026-10-19,2026-10-24,2026-10-26,2026-10-29
+P-1412,C-5972,Clínica Lumbre Nueva,Habitaciones de pacientes del bloque C,Entregado,2026-09-30,2026-10-31,2026-10-06,2026-10-26,2026-10-28,2026-10-29,2026-10-31
+P-1413,C-5973,Aseguradora Velamar,Área comercial sede occidente,Entregado,2026-09-30,2026-10-26,2026-10-05,2026-10-16,2026-10-17,2026-10-19,2026-10-22
+P-1414,C-5976,Cooperativa Progresar,Sala de juntas sede oriente,Entregado,2026-09-30,2026-10-24,2026-10-05,2026-10-17,2026-10-19,2026-10-20,2026-10-22
+P-1415,C-5955,Cooperativa Progresar,Área comercial piso 2,Abierto,2026-10-03,2026-12-02,2026-10-07,2026-10-23,2026-10-26,2026-10-28,
+P-1416,C-5966,Hotel Boutique El Zaguán,Lobby y recepción sede campestre,Abierto,2026-10-05,2026-11-25,2026-10-12,2026-11-07,2026-11-09,2026-11-11,
+P-1417,C-5981,Farmacias Botiquín,Mostradores fase 1,Entregado,2026-10-06,2026-11-06,2026-10-13,2026-10-26,2026-10-27,2026-10-28,2026-10-30
+P-1418,C-5986,Liceo Valdeluna,Sala de sistemas del bloque A,Abierto,2026-10-06,2026-12-01,2026-10-09,2026-10-28,2026-10-30,2026-10-31,
+P-1419,C-5977,Liceo Valdeluna,Sala de profesores piso 3,Entregado,2026-10-08,2026-11-11,2026-10-14,2026-10-29,2026-10-30,2026-10-31,2026-11-02
+P-1420,C-5991,Laboratorio Clínico Prisma,Estaciones de enfermería sede campestre,Abierto,2026-10-08,2026-12-07,2026-10-14,2026-11-02,2026-11-03,2026-11-04,
+P-1421,C-6005,Aparta Hotel Nogalia,Closets de habitaciones primer piso,Abierto,2026-10-12,2026-11-28,2026-10-17,2026-11-02,2026-11-03,2026-11-04,
+P-1422,C-5963,Aparta Hotel Nogalia,Estares de huéspedes del bloque C,Entregado,2026-10-13,2026-11-13,2026-10-17,2026-10-28,2026-10-29,2026-10-31,2026-11-02
+P-1423,C-5970,Grupo Empresarial Montelirio,Archivo piso 4,Abierto,2026-10-13,2026-12-12,2026-10-17,,,,
+P-1424,C-6001,Cadena Tiendas La Plazuela,Probadores fase 1,Entregado,2026-10-13,2026-11-12,2026-10-19,2026-11-03,2026-11-05,2026-11-06,2026-11-10
+P-1425,C-6008,Firma Contable Olmedo y Asociados,Puestos de trabajo del bloque A,Entregado,2026-10-13,2026-11-07,2026-10-19,2026-11-04,2026-11-05,2026-11-07,2026-11-16
+P-1426,C-5997,Colegio Cometa Mayor,Laboratorio piso 3,Abierto,2026-10-14,2026-12-08,2026-10-19,2026-11-02,2026-11-03,,
+P-1427,C-5987,Clínica Lumbre Nueva,Consultorios sede oriente,Abierto,2026-10-16,2026-12-14,2026-10-23,2026-11-07,2026-11-09,,
+P-1428,C-6016,Hotel Arroyuelo,Estares de huéspedes piso 6,Abierto,2026-10-17,2026-12-04,2026-11-02,,,,
+P-1429,C-5990,Hotel Bruma Alta,Bar fase 1,Abierto,2026-10-20,2026-12-12,2026-10-24,,,,
+P-1430,C-6009,Clínica Lumbre Nueva,Laboratorio piso 3,Abierto,2026-10-20,2026-12-02,2026-10-26,2026-11-20,,,
+P-1431,C-6027,Cooperativa Progresar,Sala de juntas piso 2,Entregado,2026-10-20,2026-11-14,2026-10-27,2026-11-16,2026-11-18,2026-11-19,2026-11-23
+P-1432,C-5996,Liceo Valdeluna,Aulas ampliación,Abierto,2026-10-21,2026-11-21,2026-10-24,,,,
+P-1433,C-6012,Cadena Tiendas La Plazuela,Punto de pago ampliación,Abierto,2026-10-22,2026-11-26,2026-10-26,2026-11-04,2026-11-06,2026-11-09,
+P-1434,C-6013,Centro Médico Tornasol,Estaciones de enfermería fase 1,Abierto,2026-10-22,2026-12-01,2026-10-27,,,,
+P-1435,C-6015,Hotel Boutique El Zaguán,Bar sede oriente,Abierto,2026-10-22,2026-12-02,2026-10-26,,,,
+P-1436,C-6026,Café Canela,Estantería sede norte,Abierto,2026-10-22,2026-12-01,2026-10-27,,,,
+P-1437,C-6031,Colegio Cometa Mayor,Biblioteca sede campestre,Abierto,2026-10-22,2026-12-05,2026-10-26,2026-11-09,,,
+P-1438,C-6024,Supermercados Canasta Feliz,Exhibidores sede sur,Abierto,2026-10-23,2026-12-07,2026-10-29,2026-11-11,2026-11-12,,
+P-1439,C-5993,Jardín Infantil Garabatos,Aulas piso 4,Abierto,2026-10-24,2026-12-08,2026-10-30,2026-11-14,,,
+P-1440,C-6018,Hotel Bruma Alta,Estares de huéspedes ampliación,Abierto,2026-10-26,2026-12-07,2026-10-30,,,,
+P-1441,C-6038,Agencia Tinta Fresca,Gerencia sede oriente,Abierto,2026-10-26,2026-12-08,2026-10-28,,,,
+P-1442,C-6040,Café Canela,Barra de atención sede centro,Abierto,2026-10-31,2026-12-11,2026-11-03,,,,
+P-1443,C-6041,Aseguradora Velamar,Puestos de trabajo fase 1,Abierto,2026-10-31,2026-12-01,2026-11-02,2026-11-16,2026-11-17,,
+P-1444,C-6044,Fundación Universitaria Montejara,Biblioteca sede centro,Abierto,2026-10-31,2026-11-30,2026-11-03,,,,
+P-1445,C-6036,Supermercados Canasta Feliz,Estantería sede campestre,Abierto,2026-11-02,2026-12-08,2026-11-09,,,,
+P-1446,C-6052,Grupo Empresarial Montelirio,Gerencia primer piso,Abierto,2026-11-05,2026-12-07,2026-11-09,,,,
+P-1447,C-6054,Hotel Boutique El Zaguán,Closets de habitaciones sede sur,Abierto,2026-11-05,2026-11-27,,,,,
+P-1448,C-6073,Aseguradora Velamar,Gerencia piso 5,Abierto,2026-11-05,2026-12-02,2026-11-11,,,,
+P-1449,C-6063,Instituto Técnico Brújula,Comedor escolar sede campestre,Abierto,2026-11-06,2026-12-07,,,,,
+P-1450,C-6045,Hotel Arroyuelo,Restaurante sede centro,Abierto,2026-11-07,2026-12-05,,,,,
+P-1451,C-6048,Hotel Bruma Alta,Estares de huéspedes ala oriental,Abierto,2026-11-10,2026-12-09,2026-11-16,,,,
+P-1452,C-6061,Cadena Tiendas La Plazuela,Exhibidores sede campestre,Abierto,2026-11-11,2026-12-21,,,,,
+P-1453,C-6093,Colegio Cometa Mayor,Aulas sede occidente,Abierto,2026-11-12,2026-12-19,,,,,
+P-1454,C-6062,Café Canela,Barra de atención fase 1,Abierto,2026-11-13,2026-12-10,2026-11-17,,,,
+P-1455,C-6069,Grupo Empresarial Montelirio,Sala de juntas del bloque B,Abierto,2026-11-14,2026-12-14,2026-11-17,,,,
+P-1456,C-6077,Hotel Bruma Alta,Habitaciones sede sur,Abierto,2026-11-14,2026-12-16,,,,,
+P-1457,C-6081,Laboratorio Clínico Prisma,Laboratorio sede sur,Abierto,2026-11-18,2026-12-23,,,,,
+P-1458,C-6085,Grupo Empresarial Montelirio,Recepción y sala de espera piso 3,Abierto,2026-11-18,2026-12-12,2026-11-21,,,,
+P-1459,C-6088,Colegio Cometa Mayor,Sala de profesores ampliación,Abierto,2026-11-18,2026-12-15,2026-11-24,,,,
+P-1460,C-6084,Colegio Cometa Mayor,Casilleros piso 2,Abierto,2026-11-20,2026-12-21,2026-11-25,,,,
+P-1461,C-6100,Hotel Arroyuelo,Salón de eventos fase 2,Abierto,2026-11-23,2026-12-30,2026-11-30,,,,
+P-1462,C-6078,Farmacias Botiquín,Barra de atención sede occidente,Abierto,2026-11-24,2026-12-22,2026-11-27,,,,
+P-1463,C-6096,Fundación Universitaria Montejara,Sala de sistemas torre sur,Abierto,2026-11-24,2026-12-30,,,,,
+P-1464,C-6103,Constructora Murallones,Recepción y sala de espera ala occidental,Abierto,2026-11-24,2026-12-24,,,,,
+P-1465,C-6106,Clínica Lumbre Nueva,Recepción y sala de espera del bloque A,Abierto,2026-11-24,2026-12-25,2026-11-28,,,,
+P-1466,C-6082,Fundación Universitaria Montejara,Casilleros primer piso,Abierto,2026-11-25,2026-12-26,,,,,
+P-1467,C-6056,Hotel Arroyuelo,Lobby y recepción sede oriente,Abierto,2026-11-26,2026-12-30,,,,,
+P-1468,C-6114,Firma Contable Olmedo y Asociados,Recepción y sala de espera del bloque B,Abierto,2026-11-30,2026-12-28,,,,,

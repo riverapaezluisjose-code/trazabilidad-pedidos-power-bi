@@ -1,0 +1,67 @@
+fecha,tipo,pedido,area,causa,estado
+2025-02-07,No conforme,P-1002,Perforado,Perforación que atraviesa la cara,Cerrada
+2025-03-10,No conforme,P-1021,Enchape,Canto despegado,Cerrada
+2025-03-15,No conforme,P-1025,Empaque,Protección insuficiente,Cerrada
+2025-04-08,Reclamo,P-1018,Ingeniería,Medida no ajusta en obra,Cerrada
+2025-04-18,No conforme,P-1042,Corte,Veta en sentido contrario,Cerrada
+2025-04-19,No conforme,P-1045,Acabado,Diferencia de tono,Cerrada
+2025-04-21,Reclamo,P-1039,Armado,Puerta desalineada,Cerrada
+2025-05-10,Reclamo,P-1041,Logística,Rayón en transporte,Cerrada
+2025-05-20,Reclamo,P-1058,Acabado,Diferencia de tono,Cerrada
+2025-05-30,No conforme,P-1069,Tapizado,Espuma de densidad equivocada,Cerrada
+2025-06-02,Reclamo,P-1062,Logística,Entrega incompleta,Cerrada
+2025-06-02,No conforme,P-1073,Armado,Herraje faltante,Cerrada
+2025-06-09,No conforme,P-1075,Armado,Mueble fuera de escuadra,Cerrada
+2025-06-23,Reclamo,P-1074,Logística,Rayón en transporte,Cerrada
+2025-06-25,Reclamo,P-1075,Acabado,Superficie rayada,Cerrada
+2025-06-27,No conforme,P-1096,Perforado,Perforación que atraviesa la cara,Cerrada
+2025-07-05,No conforme,P-1101,Empaque,Protección insuficiente,Cerrada
+2025-07-07,Reclamo,P-1095,Acabado,Diferencia de tono,Cerrada
+2025-07-10,No conforme,P-1104,Empaque,Pieza sin rotular,Cerrada
+2025-07-19,No conforme,P-1105,Corte,Despostillado en el corte,Cerrada
+2025-08-09,No conforme,P-1117,Perforado,Perforación corrida,Cerrada
+2025-08-11,No conforme,P-1124,Tapizado,Costura torcida,Cerrada
+2025-08-16,No conforme,P-1133,Armado,Mueble fuera de escuadra,Cerrada
+2025-08-20,Reclamo,P-1120,Logística,Golpe en una esquina,Cerrada
+2025-08-20,No conforme,P-1136,Armado,Herraje faltante,Cerrada
+2025-08-28,No conforme,P-1141,Empaque,Pieza sin rotular,Cerrada
+2025-09-03,Reclamo,P-1119,Logística,Rayón en transporte,Cerrada
+2025-09-04,No conforme,P-1146,Perforado,Perforación que atraviesa la cara,Cerrada
+2025-09-15,No conforme,P-1150,Enchape,Canto de otro color,Cerrada
+2025-10-06,No conforme,P-1170,Armado,Mueble fuera de escuadra,Cerrada
+2025-10-09,No conforme,P-1173,Enchape,Canto de otro color,Cerrada
+2025-10-25,No conforme,P-1185,Acabado,Diferencia de tono,Cerrada
+2025-10-30,No conforme,P-1181,Corte,Despostillado en el corte,Cerrada
+2025-11-04,No conforme,P-1181,Armado,Puerta desalineada,Cerrada
+2025-11-14,No conforme,P-1208,Armado,Puerta desalineada,Abierta
+2025-12-06,No conforme,P-1227,Empaque,Protección insuficiente,Cerrada
+2025-12-11,No conforme,P-1230,Armado,Herraje faltante,Cerrada
+2025-12-16,No conforme,P-1234,Armado,Herraje faltante,Cerrada
+2025-12-30,No conforme,P-1244,Armado,Puerta desalineada,Cerrada
+2026-01-02,Reclamo,P-1206,Logística,Golpe en una esquina,Cerrada
+2026-01-07,No conforme,P-1257,Tapizado,Espuma de densidad equivocada,Abierta
+2026-01-20,No conforme,P-1247,Acabado,Diferencia de tono,Cerrada
+2026-01-22,Reclamo,P-1251,Armado,Puerta desalineada,Cerrada
+2026-01-29,No conforme,P-1269,Tapizado,Espuma de densidad equivocada,Cerrada
+2026-02-04,Reclamo,P-1247,Acabado,Superficie rayada,Cerrada
+2026-03-05,No conforme,P-1277,Perforado,Perforación que atraviesa la cara,Cerrada
+2026-03-07,No conforme,P-1281,Corte,Despostillado en el corte,Cerrada
+2026-03-23,Reclamo,P-1277,Armado,Puerta desalineada,Cerrada
+2026-04-03,No conforme,P-1295,Corte,Veta en sentido contrario,Cerrada
+2026-05-01,No conforme,P-1307,Acabado,Escurrido en la laca,Cerrada
+2026-05-21,No conforme,P-1325,Empaque,Protección insuficiente,Cerrada
+2026-05-28,No conforme,P-1321,Tapizado,Costura torcida,Cerrada
+2026-06-23,Reclamo,P-1330,Armado,Herraje faltante,Cerrada
+2026-07-16,Reclamo,P-1340,Logística,Entrega incompleta,Cerrada
+2026-07-17,Reclamo,P-1344,Acabado,Superficie rayada,Cerrada
+2026-08-10,No conforme,P-1368,Perforado,Perforación corrida,Cerrada
+2026-09-23,No conforme,P-1396,Empaque,Pieza sin rotular,Cerrada
+2026-09-26,No conforme,P-1398,Acabado,Diferencia de tono,Cerrada
+2026-09-28,No conforme,P-1399,Tapizado,Costura torcida,Cerrada
+2026-10-03,No conforme,P-1398,Perforado,Perforación corrida,Cerrada
+2026-10-13,No conforme,P-1403,Enchape,Canto de otro color,Cerrada
+2026-10-14,Reclamo,P-1397,Logística,Golpe en una esquina,Cerrada
+2026-10-19,No conforme,P-1419,Enchape,Canto de otro color,Cerrada
+2026-10-21,Reclamo,P-1401,Ingeniería,Medida no ajusta en obra,Cerrada
+2026-10-22,No conforme,P-1415,Corte,Despostillado en el corte,Cerrada
+2026-11-06,Reclamo,P-1410,Logística,Rayón en transporte,Abierta

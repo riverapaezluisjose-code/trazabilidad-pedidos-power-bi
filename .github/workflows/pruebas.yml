@@ -1,0 +1,20 @@
+name: pruebas
+
+on: push
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Simular los sistemas
+        run: python datos/generar_datos.py
+      - name: Extraer los datos con las consultas SQL
+        run: python datos/extraer.py
+      - name: Comprobar que los CSV no cambian
+        run: git diff --exit-code datos
+      - run: python -m pytest pruebas

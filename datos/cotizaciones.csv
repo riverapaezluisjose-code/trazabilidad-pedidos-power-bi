@@ -1,0 +1,1147 @@
+cotizacion,cliente,linea,vendedor,estado,solicitud,envio,aprobacion
+C-5001,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-01-02,2025-01-06,
+C-5002,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-01-04,2025-01-08,2025-02-10
+C-5003,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-01-06,2025-01-09,
+C-5004,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-01-06,2025-01-15,
+C-5005,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-01-06,2025-01-09,2025-01-15
+C-5006,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-01-06,2025-01-09,
+C-5007,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-01-10,2025-01-13,2025-01-22
+C-5008,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-01-10,2025-01-16,2025-01-23
+C-5009,Liceo Valdeluna,Educación,Andrés Pinilla,Enviada,2025-01-13,2025-01-18,
+C-5010,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-01-14,2025-01-20,2025-01-27
+C-5011,Clínica Lumbre Nueva,Salud,Julián Cuéllar,Perdida,2025-01-17,2025-01-24,
+C-5012,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-01-18,2025-01-24,2025-01-31
+C-5013,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-01-20,2025-01-23,
+C-5014,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-01-21,2025-01-24,2025-01-27
+C-5015,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-01-21,2025-01-28,
+C-5016,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2025-01-22,2025-01-27,2025-01-31
+C-5017,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-01-22,2025-01-27,
+C-5018,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2025-01-23,2025-01-31,
+C-5019,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-01-23,2025-01-27,2025-02-04
+C-5020,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-01-24,2025-01-27,
+C-5021,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-01-24,2025-01-27,
+C-5022,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-01-24,2025-01-29,2025-01-31
+C-5023,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-01-25,2025-01-30,
+C-5024,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-01-29,2025-01-30,
+C-5025,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-01-30,2025-02-03,
+C-5026,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-01-30,2025-02-03,
+C-5027,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2025-01-30,2025-02-04,2025-02-11
+C-5028,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-01-30,2025-02-03,
+C-5029,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-01-31,2025-02-06,
+C-5030,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Aprobada,2025-02-01,2025-02-05,2025-02-12
+C-5031,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-02-01,2025-02-08,2025-02-14
+C-5032,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-02-04,2025-02-10,
+C-5033,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-02-04,2025-02-07,2025-02-17
+C-5034,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-02-04,2025-02-11,2025-03-08
+C-5035,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-02-05,2025-02-08,2025-02-20
+C-5036,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-02-06,2025-02-08,
+C-5037,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-02-08,2025-02-12,2025-02-28
+C-5038,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2025-02-11,2025-02-15,
+C-5039,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-02-12,2025-02-17,
+C-5040,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-02-12,2025-02-18,2025-02-24
+C-5041,Centro Médico Tornasol,Salud,Ricardo Chaparro,Perdida,2025-02-12,2025-02-17,
+C-5042,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-02-13,2025-02-17,
+C-5043,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-02-13,2025-02-21,
+C-5044,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-02-14,2025-02-17,2025-02-28
+C-5045,IPS Valdemora,Salud,Andrés Pinilla,Perdida,2025-02-14,2025-02-24,
+C-5046,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-02-14,2025-02-17,
+C-5047,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2025-02-14,2025-02-18,
+C-5048,Cadena Tiendas La Plazuela,Comercio,Paola Buitrago,Aprobada,2025-02-15,2025-02-19,2025-03-10
+C-5049,IPS Valdemora,Salud,Camila Saavedra,Aprobada,2025-02-15,2025-02-24,2025-02-28
+C-5050,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-02-15,2025-02-19,
+C-5051,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-02-17,2025-02-22,
+C-5052,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-02-17,2025-02-24,2025-02-26
+C-5053,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-02-18,2025-02-21,
+C-5054,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-02-18,2025-02-22,
+C-5055,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-02-18,2025-02-25,2025-03-03
+C-5056,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-02-19,2025-02-24,
+C-5057,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-02-19,2025-02-26,2025-03-05
+C-5058,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-02-20,2025-02-28,
+C-5059,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-02-20,2025-02-22,2025-03-04
+C-5060,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-02-21,2025-02-25,
+C-5061,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-02-21,2025-02-27,2025-03-27
+C-5062,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-02-21,2025-02-24,2025-03-05
+C-5063,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-02-22,2025-02-24,
+C-5064,Grupo Empresarial Montelirio,Oficina,Camila Saavedra,Aprobada,2025-02-22,2025-02-24,2025-03-01
+C-5065,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-02-24,2025-02-27,2025-03-08
+C-5066,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-02-25,2025-02-27,
+C-5067,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-02-25,2025-02-28,
+C-5068,Grupo Empresarial Montelirio,Oficina,Andrés Pinilla,Enviada,2025-02-26,2025-03-01,
+C-5069,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-02-26,2025-03-03,
+C-5070,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-02-27,2025-03-04,
+C-5071,Café Canela,Comercio,Julián Cuéllar,Aprobada,2025-02-27,2025-03-03,2025-03-07
+C-5072,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-02-27,2025-03-05,2025-03-13
+C-5073,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-02-28,2025-03-03,2025-03-11
+C-5074,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-02-28,2025-03-05,
+C-5075,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2025-03-01,2025-03-11,
+C-5076,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-03-01,2025-03-06,
+C-5077,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-03-03,2025-03-05,
+C-5078,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-03-05,2025-03-08,2025-03-20
+C-5079,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2025-03-05,2025-03-12,2025-03-31
+C-5080,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2025-03-06,2025-03-10,2025-03-12
+C-5081,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-03-06,2025-03-10,
+C-5082,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-03-08,2025-03-13,
+C-5083,Grupo Empresarial Montelirio,Oficina,Camila Saavedra,Perdida,2025-03-10,2025-03-14,
+C-5084,Laboratorio Clínico Prisma,Salud,Julián Cuéllar,Perdida,2025-03-10,2025-03-17,
+C-5085,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-03-11,2025-03-17,
+C-5086,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-03-11,2025-03-24,2025-04-03
+C-5087,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-03-11,2025-03-15,2025-03-20
+C-5088,Café Canela,Comercio,Laura Quiroga,Perdida,2025-03-12,2025-03-17,
+C-5089,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-03-12,2025-03-15,2025-03-24
+C-5090,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-03-15,2025-03-20,
+C-5091,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-03-15,2025-03-20,2025-04-03
+C-5092,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-03-15,2025-03-18,
+C-5093,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-03-17,2025-03-24,2025-03-29
+C-5094,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-03-17,2025-03-20,
+C-5095,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2025-03-17,2025-03-18,2025-03-29
+C-5096,Hostería Las Luciérnagas,Hotelería,Ricardo Chaparro,Perdida,2025-03-18,2025-03-22,
+C-5097,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-03-19,2025-03-21,
+C-5098,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-03-19,2025-03-24,
+C-5099,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-03-19,2025-03-24,
+C-5100,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-03-19,2025-03-24,2025-04-01
+C-5101,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-03-19,2025-03-21,2025-03-26
+C-5102,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-03-19,2025-03-25,
+C-5103,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-03-20,2025-03-25,
+C-5104,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2025-03-20,2025-03-24,2025-03-27
+C-5105,Instituto Técnico Brújula,Educación,Laura Quiroga,Aprobada,2025-03-20,2025-03-21,2025-04-07
+C-5106,Hotel Boutique El Zaguán,Hotelería,Julián Cuéllar,Perdida,2025-03-20,2025-03-25,
+C-5107,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-03-20,2025-03-25,
+C-5108,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-03-21,2025-03-25,
+C-5109,Hotel Bruma Alta,Hotelería,Julián Cuéllar,Aprobada,2025-03-21,2025-03-24,2025-04-08
+C-5110,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-03-21,2025-03-24,
+C-5111,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-03-22,2025-03-25,2025-04-05
+C-5112,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2025-03-22,2025-03-27,
+C-5113,Cooperativa Progresar,Oficina,Paola Buitrago,Perdida,2025-03-24,2025-03-28,
+C-5114,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-03-25,2025-04-02,
+C-5115,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-03-25,2025-03-27,
+C-5116,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-03-26,2025-03-27,2025-03-29
+C-5117,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-03-26,2025-03-31,2025-04-03
+C-5118,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-03-26,2025-03-29,2025-04-04
+C-5119,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-03-27,2025-03-31,
+C-5120,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-03-27,2025-04-01,
+C-5121,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-03-27,2025-04-07,
+C-5122,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-03-27,2025-04-04,2025-04-22
+C-5123,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-03-27,2025-04-03,2025-04-09
+C-5124,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-03-29,2025-04-03,
+C-5125,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-03-31,2025-04-02,2025-04-21
+C-5126,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-03-31,2025-04-02,
+C-5127,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-03-31,2025-04-07,
+C-5128,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-04-01,2025-04-04,2025-04-19
+C-5129,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-04-02,2025-04-07,
+C-5130,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2025-04-02,2025-04-07,2025-04-12
+C-5131,Cooperativa Progresar,Oficina,Ricardo Chaparro,Aprobada,2025-04-03,2025-04-07,2025-04-15
+C-5132,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-04-04,2025-04-09,
+C-5133,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-04-04,2025-04-08,
+C-5134,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-04-05,2025-04-14,
+C-5135,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-04-05,2025-04-08,
+C-5136,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Aprobada,2025-04-07,2025-04-10,2025-04-17
+C-5137,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2025-04-08,2025-04-12,2025-04-14
+C-5138,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-04-08,2025-04-12,
+C-5139,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-04-10,2025-04-14,
+C-5140,Hotel Boutique El Zaguán,Hotelería,Julián Cuéllar,Perdida,2025-04-10,2025-04-14,
+C-5141,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-04-10,2025-04-15,
+C-5142,Odontología Sonrisa Amable,Salud,Julián Cuéllar,Aprobada,2025-04-11,2025-04-14,2025-05-10
+C-5143,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2025-04-12,2025-04-16,2025-05-26
+C-5144,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-04-14,2025-04-18,
+C-5145,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-04-14,2025-04-21,2025-04-28
+C-5146,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-04-16,2025-04-21,
+C-5147,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-04-16,2025-04-19,
+C-5148,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-04-16,2025-04-23,2025-05-02
+C-5149,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-04-17,2025-04-21,2025-04-26
+C-5150,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-04-17,2025-04-21,
+C-5151,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-04-17,2025-04-22,
+C-5152,Hostería Las Luciérnagas,Hotelería,Ricardo Chaparro,Aprobada,2025-04-17,2025-04-22,2025-05-03
+C-5153,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-04-17,2025-04-23,2025-04-28
+C-5154,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-04-17,2025-04-21,
+C-5155,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-04-18,2025-04-23,
+C-5156,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-04-18,2025-04-21,
+C-5157,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-04-18,2025-04-21,
+C-5158,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-04-18,2025-04-21,2025-04-28
+C-5159,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2025-04-18,2025-04-21,2025-04-28
+C-5160,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-04-19,2025-05-01,
+C-5162,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-04-19,2025-04-26,2025-05-02
+C-5163,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-04-21,2025-04-26,
+C-5164,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-04-23,2025-04-29,
+C-5165,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2025-04-24,2025-04-28,
+C-5166,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-04-24,2025-04-30,2025-05-14
+C-5167,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-04-25,2025-04-28,
+C-5168,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-04-26,2025-04-29,
+C-5169,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-04-26,2025-05-06,2025-05-19
+C-5170,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-04-26,2025-04-29,
+C-5171,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-04-28,2025-05-05,
+C-5172,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-04-28,2025-05-03,2025-05-15
+C-5173,IPS Valdemora,Salud,Andrés Pinilla,Perdida,2025-04-29,2025-05-07,
+C-5174,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-04-30,2025-05-05,
+C-5175,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-04-30,2025-05-06,
+C-5176,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2025-04-30,2025-05-02,2025-05-15
+C-5177,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-04-30,2025-05-10,
+C-5178,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-05-01,2025-05-08,
+C-5179,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-05-01,2025-05-05,2025-05-17
+C-5180,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-05-02,2025-05-05,
+C-5181,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-05-03,2025-05-05,2025-05-14
+C-5182,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2025-05-03,2025-05-17,
+C-5183,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-05-03,2025-05-10,2025-05-20
+C-5184,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-05-05,2025-05-12,
+C-5185,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-05-06,2025-05-14,2025-05-19
+C-5186,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-05-06,2025-05-09,
+C-5187,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-05-06,2025-05-09,2025-06-09
+C-5188,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-05-06,2025-05-13,2025-05-27
+C-5189,Colegio Cometa Mayor,Educación,Andrés Pinilla,Enviada,2025-05-07,2025-05-12,
+C-5190,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-05-08,2025-05-12,
+C-5191,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-05-09,2025-05-16,2025-05-28
+C-5192,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-05-09,2025-05-15,2025-05-24
+C-5193,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-05-10,2025-05-13,
+C-5194,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-05-12,2025-05-21,
+C-5195,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-05-12,2025-05-14,
+C-5196,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-05-13,2025-05-17,2025-06-02
+C-5197,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-05-14,2025-05-20,
+C-5198,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-05-15,2025-05-20,
+C-5199,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2025-05-16,2025-05-20,
+C-5200,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-05-16,2025-05-21,2025-05-24
+C-5201,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-05-17,2025-05-21,2025-06-04
+C-5202,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-05-19,2025-05-24,
+C-5203,Farmacias Botiquín,Comercio,Paola Buitrago,Aprobada,2025-05-19,2025-05-22,2025-06-12
+C-5204,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-05-20,2025-05-23,2025-06-02
+C-5205,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-05-20,2025-05-24,
+C-5206,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2025-05-21,2025-05-26,2025-06-07
+C-5207,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-05-21,2025-05-26,
+C-5208,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-05-21,2025-05-24,
+C-5209,Fundación Universitaria Montejara,Educación,Ricardo Chaparro,Perdida,2025-05-22,2025-05-29,
+C-5210,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-05-22,2025-05-26,
+C-5211,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-05-22,2025-05-26,
+C-5212,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-05-22,2025-05-24,
+C-5213,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-05-22,2025-05-30,2025-06-06
+C-5214,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-05-23,2025-05-28,2025-05-26
+C-5215,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-05-23,2025-05-26,2025-06-02
+C-5216,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-05-23,2025-05-24,2025-05-31
+C-5217,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-05-24,2025-05-29,
+C-5218,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-05-26,2025-05-29,
+C-5219,IPS Valdemora,Salud,Julián Cuéllar,Aprobada,2025-05-26,2025-05-28,2025-06-06
+C-5220,Cooperativa Progresar,Oficina,Julián Cuéllar,Perdida,2025-05-26,2025-05-28,
+C-5221,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-05-27,2025-05-30,
+C-5222,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-05-27,2025-06-04,2025-06-09
+C-5223,Boutique Lino y Sal,Comercio,Paola Buitrago,Perdida,2025-05-28,2025-06-02,
+C-5224,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-05-29,2025-06-02,2025-06-07
+C-5225,Cooperativa Progresar,Oficina,Camila Saavedra,Perdida,2025-05-29,2025-06-02,
+C-5226,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-05-29,2025-06-02,2025-06-12
+C-5227,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-05-30,2025-06-09,
+C-5228,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-05-30,2025-06-05,
+C-5229,IPS Valdemora,Salud,Laura Quiroga,Perdida,2025-05-30,2025-06-02,
+C-5230,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-05-31,2025-06-04,2025-06-12
+C-5231,Laboratorio Clínico Prisma,Salud,Camila Saavedra,Perdida,2025-06-02,2025-06-09,
+C-5232,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-06-02,2025-06-09,
+C-5233,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-06-02,2025-06-09,2025-06-17
+C-5234,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-06-03,2025-06-07,2025-06-23
+C-5235,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-06-03,2025-06-07,
+C-5236,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-06-03,2025-06-06,
+C-5237,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-06-04,2025-06-09,
+C-5238,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-06-04,2025-06-07,
+C-5239,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-06-05,2025-06-11,2025-06-16
+C-5240,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-06-05,2025-06-07,
+C-5241,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-06-06,2025-06-11,
+C-5242,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-06-06,2025-06-18,2025-06-23
+C-5243,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-06-07,2025-06-10,2025-07-10
+C-5244,Farmacias Botiquín,Comercio,Laura Quiroga,Enviada,2025-06-07,2025-06-09,
+C-5245,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-06-09,2025-06-13,2025-06-17
+C-5246,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-06-09,2025-06-13,2025-06-21
+C-5247,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-06-09,2025-06-16,
+C-5248,Café Canela,Comercio,Laura Quiroga,Aprobada,2025-06-10,2025-06-14,2025-06-26
+C-5249,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-06-12,2025-06-14,2025-06-17
+C-5250,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-06-13,2025-06-16,
+C-5251,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-06-13,2025-06-17,
+C-5252,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-06-13,2025-06-18,
+C-5253,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2025-06-14,2025-06-17,
+C-5254,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-06-14,2025-06-21,2025-07-09
+C-5255,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-06-16,2025-06-18,2025-06-24
+C-5256,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-06-16,2025-06-20,
+C-5257,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-06-16,2025-06-20,2025-07-28
+C-5258,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-06-17,2025-06-24,
+C-5259,Hostería Las Luciérnagas,Hotelería,Camila Saavedra,Perdida,2025-06-18,2025-06-26,
+C-5260,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-06-18,2025-06-23,
+C-5261,Boutique Lino y Sal,Comercio,Paola Buitrago,Perdida,2025-06-18,2025-06-21,
+C-5262,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-06-19,2025-06-23,2025-07-05
+C-5263,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-06-19,2025-06-24,
+C-5264,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2025-06-20,2025-06-25,2025-07-04
+C-5265,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-06-20,2025-06-24,
+C-5266,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-06-20,2025-06-27,2025-06-30
+C-5267,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2025-06-21,2025-07-02,2025-07-21
+C-5268,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-06-21,2025-06-28,2025-07-01
+C-5269,Farmacias Botiquín,Comercio,Julián Cuéllar,Perdida,2025-06-23,2025-06-26,
+C-5270,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2025-06-23,2025-06-25,2025-06-30
+C-5271,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Aprobada,2025-06-24,2025-06-30,2025-07-15
+C-5272,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-06-24,2025-06-27,2025-07-04
+C-5273,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-06-24,2025-06-30,
+C-5274,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-06-25,2025-07-02,
+C-5275,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-06-25,2025-06-28,
+C-5276,Cadena Tiendas La Plazuela,Comercio,Julián Cuéllar,Aprobada,2025-06-25,2025-07-01,2025-07-12
+C-5277,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-06-26,2025-07-01,
+C-5278,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-06-26,2025-06-28,
+C-5279,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-06-27,2025-07-03,
+C-5280,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-06-30,2025-07-04,2025-07-16
+C-5281,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-07-01,2025-07-04,
+C-5282,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-07-02,2025-07-04,
+C-5283,Café Canela,Comercio,Andrés Pinilla,Aprobada,2025-07-03,2025-07-07,2025-07-16
+C-5284,Hotel Bruma Alta,Hotelería,Paola Buitrago,Aprobada,2025-07-04,2025-07-08,2025-08-06
+C-5285,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-07-04,2025-07-10,
+C-5286,Colegio Cometa Mayor,Educación,Andrés Pinilla,Perdida,2025-07-05,2025-07-09,
+C-5287,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-07-05,2025-07-07,
+C-5288,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-07-07,2025-07-14,2025-08-11
+C-5289,Odontología Sonrisa Amable,Salud,Laura Quiroga,Aprobada,2025-07-07,2025-07-12,2025-07-21
+C-5290,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-07-07,2025-07-10,
+C-5291,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-07-07,2025-07-10,
+C-5292,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-07-07,2025-07-10,2025-08-02
+C-5293,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-07-08,2025-07-12,
+C-5294,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-07-08,2025-07-17,
+C-5295,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2025-07-08,2025-07-12,2025-07-28
+C-5296,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-07-10,2025-07-18,2025-08-04
+C-5297,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-07-10,2025-07-12,2025-07-22
+C-5298,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-07-10,2025-07-11,2025-07-21
+C-5299,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2025-07-11,2025-07-14,
+C-5300,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-07-11,2025-07-14,
+C-5301,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-07-12,2025-07-17,
+C-5302,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-07-14,2025-07-17,2025-07-26
+C-5303,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-07-15,2025-07-16,2025-07-24
+C-5304,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-07-15,2025-07-21,
+C-5305,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-07-16,2025-07-25,
+C-5306,Café Canela,Comercio,Andrés Pinilla,Aprobada,2025-07-16,2025-07-21,2025-08-04
+C-5307,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-07-16,2025-07-18,2025-07-30
+C-5308,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-07-17,2025-07-19,2025-07-21
+C-5309,Hotel Bruma Alta,Hotelería,Ricardo Chaparro,Perdida,2025-07-17,2025-07-21,
+C-5310,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-07-17,2025-07-19,
+C-5311,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-07-17,2025-07-28,
+C-5312,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-07-18,2025-07-23,2025-08-08
+C-5313,Centro Empresarial Calle Nueve,Oficina,Paola Buitrago,Perdida,2025-07-18,2025-07-26,
+C-5314,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-07-18,2025-07-21,2025-07-24
+C-5315,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-07-19,2025-07-23,
+C-5316,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-07-19,2025-07-26,2025-08-21
+C-5317,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-07-19,2025-07-24,
+C-5318,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-07-19,2025-07-24,
+C-5319,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2025-07-19,2025-07-23,
+C-5320,Colegio Cometa Mayor,Educación,Julián Cuéllar,Perdida,2025-07-21,2025-07-28,
+C-5321,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-07-24,2025-07-28,2025-08-08
+C-5322,Aparta Hotel Nogalia,Hotelería,Andrés Pinilla,Perdida,2025-07-24,2025-07-28,
+C-5323,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-07-25,2025-08-02,
+C-5324,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-07-25,2025-07-28,
+C-5325,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-07-26,2025-07-30,
+C-5326,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-07-29,2025-08-01,2025-08-04
+C-5327,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Enviada,2025-07-29,2025-08-04,
+C-5328,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-07-30,2025-08-04,
+C-5329,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-07-30,2025-08-01,2025-08-11
+C-5330,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-07-30,2025-08-04,2025-08-15
+C-5331,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-07-31,2025-08-02,
+C-5332,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-07-31,2025-08-04,2025-08-25
+C-5333,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Enviada,2025-07-31,2025-08-02,
+C-5334,Fundación Universitaria Montejara,Educación,Laura Quiroga,Aprobada,2025-08-01,2025-08-04,2025-08-08
+C-5335,Constructora Murallones,Oficina,Julián Cuéllar,Aprobada,2025-08-01,2025-08-02,2025-08-06
+C-5336,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-08-02,2025-08-05,2025-08-11
+C-5337,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-08-04,2025-08-05,2025-08-20
+C-5338,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-08-05,2025-08-08,
+C-5339,Hotel Arroyuelo,Hotelería,Paola Buitrago,Aprobada,2025-08-05,2025-08-18,2025-08-22
+C-5340,Centro Empresarial Calle Nueve,Oficina,Paola Buitrago,Perdida,2025-08-05,2025-08-11,
+C-5341,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-08-05,2025-08-07,
+C-5342,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2025-08-05,2025-08-08,
+C-5343,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-08-06,2025-08-08,2025-08-15
+C-5344,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-08-07,2025-08-11,
+C-5345,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-08-07,2025-08-11,
+C-5346,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-08-07,2025-08-18,
+C-5347,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-08-07,2025-08-11,2025-08-18
+C-5348,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-08-08,2025-08-11,
+C-5349,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2025-08-08,2025-08-15,2025-08-18
+C-5350,Clínica Lumbre Nueva,Salud,Paola Buitrago,Perdida,2025-08-09,2025-08-16,
+C-5351,Café Canela,Comercio,Andrés Pinilla,Enviada,2025-08-11,2025-08-20,
+C-5352,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-08-11,2025-08-15,
+C-5353,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-08-11,2025-08-18,2025-08-26
+C-5354,Centro Médico Tornasol,Salud,Ricardo Chaparro,Aprobada,2025-08-12,2025-08-16,2025-10-22
+C-5355,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-08-13,2025-08-16,2025-08-25
+C-5356,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-08-14,2025-08-16,
+C-5357,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-08-14,2025-08-18,
+C-5358,Hostería Las Luciérnagas,Hotelería,Julián Cuéllar,Aprobada,2025-08-14,2025-08-16,2025-08-22
+C-5359,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-08-16,2025-08-25,
+C-5360,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-08-16,2025-08-23,
+C-5361,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-08-18,2025-08-27,2025-09-01
+C-5362,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-08-20,2025-08-25,2025-09-11
+C-5363,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-08-21,2025-08-25,
+C-5364,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-08-21,2025-08-25,
+C-5365,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-08-21,2025-08-26,
+C-5366,Hotel Arroyuelo,Hotelería,Laura Quiroga,Perdida,2025-08-21,2025-08-25,
+C-5367,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-08-21,2025-08-25,2025-08-29
+C-5368,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-08-22,2025-08-26,
+C-5369,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-08-22,2025-08-26,2025-09-04
+C-5371,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-08-22,2025-08-28,
+C-5372,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-08-23,2025-08-26,2025-09-01
+C-5373,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-08-25,2025-08-27,
+C-5374,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-08-25,2025-08-29,2025-08-26
+C-5375,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-08-25,2025-08-28,
+C-5376,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-08-26,2025-08-28,2025-09-03
+C-5377,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2025-08-26,2025-08-29,
+C-5378,Boutique Lino y Sal,Comercio,Andrés Pinilla,Perdida,2025-08-26,2025-08-30,
+C-5379,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-08-26,2025-08-30,2025-09-08
+C-5380,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-08-27,2025-08-28,
+C-5381,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-08-28,2025-09-04,
+C-5382,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-08-28,2025-09-01,2025-09-12
+C-5383,Boutique Lino y Sal,Comercio,Laura Quiroga,Enviada,2025-08-29,2025-09-02,
+C-5384,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-08-29,2025-09-04,2025-09-15
+C-5385,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-08-30,2025-09-04,
+C-5386,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-08-30,2025-09-02,2025-09-23
+C-5387,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-08-30,2025-09-02,
+C-5388,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2025-08-30,2025-09-01,2025-09-05
+C-5389,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-09-01,2025-09-08,
+C-5390,Agencia Tinta Fresca,Oficina,Andrés Pinilla,Perdida,2025-09-01,2025-09-10,
+C-5391,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-09-01,2025-09-04,
+C-5392,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-09-01,2025-09-04,2025-09-10
+C-5393,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-09-02,2025-09-09,
+C-5394,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2025-09-02,2025-09-04,2025-09-08
+C-5395,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-09-02,2025-09-05,
+C-5396,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-09-03,2025-09-09,
+C-5397,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-09-03,2025-09-08,
+C-5398,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-09-04,2025-09-08,2025-09-13
+C-5399,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-09-04,2025-09-08,2025-09-24
+C-5400,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2025-09-04,2025-09-11,2025-09-20
+C-5401,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-09-04,2025-09-08,
+C-5402,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-09-06,2025-09-10,
+C-5403,Liceo Valdeluna,Educación,Laura Quiroga,Aprobada,2025-09-08,,2025-09-24
+C-5404,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-09-09,2025-09-12,2025-09-20
+C-5405,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-09-10,2025-09-15,
+C-5406,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-09-10,2025-09-16,2025-09-26
+C-5407,Café Canela,Comercio,Andrés Pinilla,Aprobada,2025-09-10,2025-09-13,2025-09-19
+C-5408,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-09-10,2025-09-16,
+C-5409,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-09-10,2025-09-13,
+C-5410,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-09-11,2025-09-15,2025-09-29
+C-5411,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-09-11,2025-09-13,
+C-5412,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-09-11,2025-09-15,2025-09-23
+C-5413,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-09-12,2025-09-22,
+C-5414,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-09-12,2025-09-15,
+C-5415,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-09-12,2025-09-17,
+C-5416,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-09-12,2025-09-16,
+C-5417,Café Canela,Comercio,Laura Quiroga,Aprobada,2025-09-13,2025-09-15,2025-09-24
+C-5418,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-09-13,2025-09-16,
+C-5419,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-09-13,2025-09-17,2025-10-17
+C-5420,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-09-15,2025-09-19,
+C-5421,Clínica Lumbre Nueva,Salud,Ricardo Chaparro,Aprobada,2025-09-15,2025-09-25,2025-10-08
+C-5422,Firma Contable Olmedo y Asociados,Oficina,Andrés Pinilla,Perdida,2025-09-16,2025-09-19,
+C-5423,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-09-16,2025-09-19,2025-09-27
+C-5424,Cadena Tiendas La Plazuela,Comercio,Ricardo Chaparro,Perdida,2025-09-16,2025-09-23,
+C-5425,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-09-16,2025-09-22,
+C-5426,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-09-17,2025-09-22,2025-09-29
+C-5427,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-09-17,2025-09-22,
+C-5428,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-09-19,2025-09-22,
+C-5429,IPS Valdemora,Salud,Camila Saavedra,Aprobada,2025-09-20,2025-09-29,2025-10-07
+C-5430,Colegio Cometa Mayor,Educación,Julián Cuéllar,Perdida,2025-09-22,2025-09-24,
+C-5431,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-09-22,2025-09-27,
+C-5432,Jardín Infantil Garabatos,Educación,Andrés Pinilla,Aprobada,2025-09-23,2025-09-25,2025-10-07
+C-5433,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-09-23,2025-09-25,
+C-5434,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-09-23,2025-09-29,
+C-5435,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-09-23,2025-09-26,
+C-5436,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-09-24,2025-09-29,2025-10-13
+C-5437,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-09-24,2025-10-02,
+C-5438,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-09-25,2025-09-29,2025-10-13
+C-5439,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-09-25,2025-09-29,2025-10-06
+C-5440,Boutique Lino y Sal,Comercio,Paola Buitrago,Aprobada,2025-09-25,2025-09-30,2025-10-02
+C-5441,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2025-09-25,2025-10-08,2025-10-10
+C-5442,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-09-26,2025-10-01,
+C-5443,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2025-09-26,2025-09-29,
+C-5444,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-09-27,2025-09-29,
+C-5445,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-09-29,2025-10-06,2025-11-06
+C-5446,IPS Valdemora,Salud,Camila Saavedra,Aprobada,2025-09-29,2025-10-09,2025-10-20
+C-5447,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-10-01,2025-10-04,
+C-5448,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-10-01,2025-10-07,2025-10-13
+C-5449,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-01,2025-10-04,
+C-5450,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-10-01,2025-10-06,
+C-5451,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-10-01,2025-10-03,
+C-5452,Supermercados Canasta Feliz,Comercio,Laura Quiroga,Aprobada,2025-10-02,2025-10-04,2025-10-01
+C-5453,Colegio Cometa Mayor,Educación,Camila Saavedra,Perdida,2025-10-02,2025-10-04,
+C-5454,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2025-10-04,2025-10-14,2025-10-22
+C-5455,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-10-04,2025-10-08,
+C-5456,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-10-04,2025-10-13,2025-10-31
+C-5457,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-10-04,2025-10-08,
+C-5458,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-10-06,2025-10-09,
+C-5459,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-10-06,2025-10-13,
+C-5460,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-10-06,2025-10-13,
+C-5461,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-10-06,2025-10-10,2025-10-28
+C-5462,Clínica Lumbre Nueva,Salud,Paola Buitrago,Aprobada,2025-10-07,2025-10-09,2025-10-20
+C-5463,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-10-07,2025-10-11,
+C-5464,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-10-08,2025-10-13,2025-11-01
+C-5465,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-10-09,2025-10-13,2025-10-29
+C-5466,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-10-09,2025-10-14,
+C-5467,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-10-09,2025-10-14,
+C-5468,Hotel Boutique El Zaguán,Hotelería,Camila Saavedra,Aprobada,2025-10-10,2025-10-17,2025-10-20
+C-5469,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-10-10,2025-10-14,
+C-5470,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-10-10,2025-10-17,2025-12-15
+C-5471,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-11,2025-10-13,
+C-5472,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Aprobada,2025-10-11,2025-10-14,2025-10-27
+C-5474,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2025-10-11,2025-10-15,
+C-5475,Constructora Murallones,Oficina,Camila Saavedra,Perdida,2025-10-13,2025-10-16,
+C-5476,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2025-10-13,2025-10-20,
+C-5477,Hostería Las Luciérnagas,Hotelería,Andrés Pinilla,Perdida,2025-10-13,2025-10-15,
+C-5478,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-14,2025-10-16,
+C-5479,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-14,2025-10-18,
+C-5480,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2025-10-15,2025-10-18,2025-10-25
+C-5481,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-10-15,2025-10-20,2025-10-24
+C-5482,Constructora Murallones,Oficina,Ricardo Chaparro,Perdida,2025-10-15,2025-10-18,
+C-5483,Colegio Cometa Mayor,Educación,Laura Quiroga,Perdida,2025-10-16,2025-10-18,
+C-5484,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-10-16,2025-10-21,2025-11-03
+C-5485,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-10-16,2025-10-22,2025-11-18
+C-5486,Clínica Lumbre Nueva,Salud,Camila Saavedra,Aprobada,2025-10-16,2025-10-18,2025-11-04
+C-5487,Cadena Tiendas La Plazuela,Comercio,Ricardo Chaparro,Aprobada,2025-10-16,2025-10-18,2025-10-25
+C-5489,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-20,2025-10-21,
+C-5490,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-10-21,2025-10-23,
+C-5491,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-10-21,2025-10-24,2025-10-30
+C-5492,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-10-21,2025-10-24,
+C-5493,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-10-21,2025-10-23,
+C-5494,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-10-21,2025-10-25,
+C-5495,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-10-21,2025-10-27,
+C-5496,Grupo Empresarial Montelirio,Oficina,Paola Buitrago,Perdida,2025-10-22,2025-10-27,
+C-5497,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2025-10-22,2025-10-29,2025-12-06
+C-5498,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-10-23,2025-10-30,
+C-5499,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2025-10-23,2025-10-27,
+C-5500,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-10-24,2025-10-27,2025-11-03
+C-5501,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-10-24,2025-10-27,
+C-5502,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-10-25,2025-10-29,2025-11-05
+C-5503,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-10-25,2025-10-29,2025-10-30
+C-5504,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-25,2025-11-03,
+C-5505,Hotel Bruma Alta,Hotelería,Ricardo Chaparro,Perdida,2025-10-27,2025-11-03,
+C-5506,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-10-27,2025-10-29,2025-11-12
+C-5507,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-10-28,2025-11-03,
+C-5508,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-10-28,2025-10-30,
+C-5509,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-10-29,2025-11-01,
+C-5510,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2025-10-29,2025-11-01,2025-11-08
+C-5511,Cadena Tiendas La Plazuela,Comercio,Andrés Pinilla,Aprobada,2025-10-29,2025-11-05,2025-11-12
+C-5512,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2025-10-29,2025-11-03,2025-11-13
+C-5513,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2025-10-30,2025-11-03,
+C-5514,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-10-30,2025-11-05,2025-11-10
+C-5515,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-11-01,2025-11-05,
+C-5516,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-01,2025-11-07,
+C-5517,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-11-01,2025-11-04,2025-11-18
+C-5518,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-11-03,2025-11-05,
+C-5519,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2025-11-03,2025-11-06,2025-11-14
+C-5520,Constructora Murallones,Oficina,Laura Quiroga,Perdida,2025-11-03,2025-11-06,
+C-5521,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-11-03,2025-11-06,2025-11-11
+C-5522,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2025-11-04,2025-11-10,2025-11-24
+C-5523,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-11-04,2025-11-08,
+C-5524,Cadena Tiendas La Plazuela,Comercio,Paola Buitrago,Aprobada,2025-11-05,2025-11-12,2025-11-19
+C-5525,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-11-06,2025-11-10,
+C-5526,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-11-06,2025-11-11,2025-12-09
+C-5527,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-11-06,2025-11-10,
+C-5528,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-11-06,2025-11-12,2025-11-22
+C-5529,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-11-07,2025-11-10,
+C-5530,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-11-07,2025-11-10,
+C-5531,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-11-07,2025-11-11,
+C-5532,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-11-08,2025-11-10,
+C-5533,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-11-08,2025-11-13,2025-11-18
+C-5534,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-11-08,2025-11-13,2025-11-27
+C-5535,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-10,2025-11-13,
+C-5536,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-11-10,2025-11-17,
+C-5537,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-11-10,2025-11-29,
+C-5538,IPS Valdemora,Salud,Camila Saavedra,Aprobada,2025-11-11,2025-11-15,2025-11-20
+C-5539,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-11-11,2025-11-15,2025-11-19
+C-5540,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Aprobada,2025-11-11,2025-11-18,2025-12-22
+C-5541,Supermercados Canasta Feliz,Comercio,Camila Saavedra,Perdida,2025-11-12,2025-11-17,
+C-5542,Aparta Hotel Nogalia,Hotelería,Julián Cuéllar,Perdida,2025-11-12,2025-11-18,
+C-5543,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2025-11-13,2025-11-17,
+C-5544,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-13,2025-11-17,
+C-5545,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-11-13,2025-11-19,
+C-5546,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-11-13,2025-11-17,2025-11-22
+C-5547,Café Canela,Comercio,Andrés Pinilla,Aprobada,2025-11-14,2025-11-19,2025-12-03
+C-5548,Hotel Bruma Alta,Hotelería,Laura Quiroga,Enviada,2025-11-14,2025-11-18,
+C-5549,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2025-11-14,2025-11-19,
+C-5550,Clínica Lumbre Nueva,Salud,Laura Quiroga,Aprobada,2025-11-14,2025-11-19,2025-12-17
+C-5551,Colegio Cometa Mayor,Educación,Andrés Pinilla,Perdida,2025-11-14,2025-11-17,
+C-5552,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-11-15,2025-11-17,2025-11-26
+C-5553,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2025-11-17,2025-11-19,2025-11-28
+C-5554,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-11-17,2025-11-24,2025-12-01
+C-5555,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2025-11-18,2025-11-22,
+C-5556,Centro Médico Tornasol,Salud,Andrés Pinilla,Aprobada,2025-11-18,2025-11-25,2025-12-15
+C-5557,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-11-19,2025-11-26,
+C-5558,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2025-11-19,2025-11-22,2025-11-25
+C-5559,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-19,2025-11-25,
+C-5560,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-11-20,2025-11-24,
+C-5561,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2025-11-20,2025-11-24,2025-12-01
+C-5562,Constructora Murallones,Oficina,Ricardo Chaparro,Perdida,2025-11-20,2025-11-29,
+C-5563,Supermercados Canasta Feliz,Comercio,Paola Buitrago,Perdida,2025-11-20,2025-11-24,
+C-5564,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-11-21,2025-11-26,
+C-5565,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2025-11-21,2025-11-24,2025-11-29
+C-5566,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-11-21,2025-11-24,2025-11-29
+C-5567,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-11-21,2025-11-24,
+C-5568,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-11-21,2025-11-24,2025-12-19
+C-5569,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-11-22,2025-11-25,
+C-5570,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2025-11-22,2025-11-26,2025-11-29
+C-5571,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2025-11-25,2025-11-28,
+C-5572,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2025-11-25,2025-12-02,
+C-5573,Aseguradora Velamar,Oficina,Julián Cuéllar,Perdida,2025-11-25,2025-11-28,
+C-5574,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-11-25,2025-12-02,2025-12-27
+C-5575,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2025-11-25,2025-12-02,
+C-5576,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-25,2025-12-04,
+C-5577,Supermercados Canasta Feliz,Comercio,Camila Saavedra,Perdida,2025-11-25,2025-11-28,
+C-5578,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2025-11-26,2025-11-28,2025-12-01
+C-5579,IPS Valdemora,Salud,Camila Saavedra,Perdida,2025-11-26,2025-12-03,
+C-5580,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-11-26,2025-11-29,2025-12-09
+C-5581,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-27,2025-12-01,
+C-5582,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-11-27,2025-12-04,
+C-5583,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-11-27,2025-11-29,2025-12-06
+C-5584,Clínica Lumbre Nueva,Salud,Laura Quiroga,Perdida,2025-11-28,2025-12-03,
+C-5585,Boutique Lino y Sal,Comercio,Paola Buitrago,Perdida,2025-11-28,2025-12-04,
+C-5586,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-11-28,2025-11-29,2025-12-03
+C-5587,Cadena Tiendas La Plazuela,Comercio,Laura Quiroga,Aprobada,2025-11-28,2025-12-01,2025-12-23
+C-5588,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2025-11-29,2025-12-05,
+C-5589,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-12-02,2025-12-06,
+C-5590,IPS Valdemora,Salud,Camila Saavedra,Aprobada,2025-12-02,2025-12-06,2025-12-09
+C-5591,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-12-03,2025-12-12,2025-12-24
+C-5592,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-12-04,2025-12-16,2025-12-31
+C-5593,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2025-12-05,2025-12-10,
+C-5594,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2025-12-05,2025-12-08,
+C-5595,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2025-12-06,2025-12-08,
+C-5596,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-12-06,2025-12-09,2025-12-16
+C-5597,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-12-08,2025-12-15,2025-12-22
+C-5598,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-12-08,2025-12-10,
+C-5599,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-12-10,,2025-12-26
+C-5600,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-12-11,2025-12-18,
+C-5601,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-12-11,2025-12-16,
+C-5602,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Enviada,2025-12-11,2025-12-15,
+C-5603,Café Canela,Comercio,Andrés Pinilla,Perdida,2025-12-11,2025-12-13,
+C-5604,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2025-12-11,2025-12-13,
+C-5605,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2025-12-12,2025-12-18,2025-12-26
+C-5606,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2025-12-13,2025-12-17,
+C-5607,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2025-12-15,2025-12-18,
+C-5608,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2025-12-15,,2025-12-30
+C-5609,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2025-12-15,2025-12-22,
+C-5610,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2025-12-15,2025-12-20,2025-12-22
+C-5611,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2025-12-19,2025-12-24,2025-12-29
+C-5612,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-12-19,2025-12-22,2025-12-26
+C-5613,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2025-12-20,2025-12-23,2026-01-09
+C-5614,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-12-20,2025-12-22,
+C-5615,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-12-20,2025-12-23,2026-01-12
+C-5616,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2025-12-22,2025-12-29,2026-01-06
+C-5617,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2025-12-22,2025-12-25,
+C-5618,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2025-12-22,2025-12-27,
+C-5619,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-12-24,2025-12-29,
+C-5620,IPS Valdemora,Salud,Andrés Pinilla,Perdida,2025-12-25,2026-01-03,
+C-5621,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2025-12-25,2025-12-29,
+C-5622,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2025-12-26,2025-12-30,2026-01-08
+C-5623,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2025-12-27,2026-01-02,2026-01-05
+C-5624,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2025-12-27,2025-12-30,
+C-5625,Cadena Tiendas La Plazuela,Comercio,Laura Quiroga,Aprobada,2025-12-27,2025-12-31,2026-01-12
+C-5626,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2025-12-30,2026-01-02,
+C-5627,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2025-12-30,2026-01-01,2026-01-13
+C-5628,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-01-01,2026-01-08,
+C-5629,Centro Médico Tornasol,Salud,Laura Quiroga,Perdida,2026-01-01,2026-01-07,
+C-5630,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-01-01,2026-01-06,2026-01-22
+C-5631,Colegio Cometa Mayor,Educación,Laura Quiroga,Aprobada,2026-01-05,2026-01-08,2026-01-19
+C-5632,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-01-06,2026-01-10,2026-01-16
+C-5633,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-01-07,2026-01-10,
+C-5634,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-01-07,2026-01-09,
+C-5635,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2026-01-07,2026-01-10,2026-01-17
+C-5636,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-01-13,2026-01-19,
+C-5637,Centro Médico Tornasol,Salud,Julián Cuéllar,Enviada,2026-01-14,2026-01-19,
+C-5638,Hotel Arroyuelo,Hotelería,Andrés Pinilla,Perdida,2026-01-16,2026-01-22,
+C-5639,Cadena Tiendas La Plazuela,Comercio,Ricardo Chaparro,Perdida,2026-01-19,2026-01-22,
+C-5640,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-01-20,2026-01-29,
+C-5641,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-01-20,2026-01-23,2026-02-10
+C-5642,Café Canela,Comercio,Andrés Pinilla,Perdida,2026-01-21,2026-01-26,
+C-5643,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-01-21,2026-01-26,
+C-5644,Odontología Sonrisa Amable,Salud,Laura Quiroga,Aprobada,2026-01-23,2026-01-29,2026-02-09
+C-5645,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-01-24,2026-01-26,
+C-5646,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-01-24,2026-01-27,2026-01-31
+C-5647,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-01-28,2026-02-02,
+C-5648,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-01-29,2026-02-02,
+C-5649,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-01-29,2026-01-31,2026-02-16
+C-5650,Clínica Lumbre Nueva,Salud,Laura Quiroga,Perdida,2026-01-30,2026-02-03,
+C-5651,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-02-02,2026-02-09,2026-02-11
+C-5652,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-02-04,2026-02-09,
+C-5653,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-02-04,2026-02-09,2026-02-20
+C-5654,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-02-05,2026-02-10,
+C-5655,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2026-02-05,2026-02-09,
+C-5656,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-02-05,2026-02-09,2026-02-13
+C-5657,Farmacias Botiquín,Comercio,Laura Quiroga,Perdida,2026-02-05,2026-02-10,
+C-5658,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-02-06,2026-02-11,2026-02-13
+C-5659,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-02-06,2026-02-10,
+C-5660,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2026-02-09,2026-02-16,2026-02-26
+C-5661,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2026-02-10,2026-02-14,
+C-5662,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Aprobada,2026-02-10,2026-02-14,2026-02-17
+C-5663,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2026-02-11,2026-02-13,2026-03-02
+C-5664,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-02-12,2026-02-16,2026-02-24
+C-5665,Café Canela,Comercio,Andrés Pinilla,Perdida,2026-02-12,2026-02-16,
+C-5666,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-02-13,2026-02-14,2026-02-21
+C-5667,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-02-14,2026-02-16,
+C-5668,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-02-14,2026-02-19,2026-02-24
+C-5669,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-02-14,2026-02-18,
+C-5670,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-02-14,2026-02-18,
+C-5671,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2026-02-16,2026-02-20,
+C-5672,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-02-19,2026-02-24,
+C-5673,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-02-19,2026-02-23,
+C-5674,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-02-19,2026-02-23,2026-03-02
+C-5675,Aseguradora Velamar,Oficina,Julián Cuéllar,Aprobada,2026-02-20,2026-02-23,2026-03-05
+C-5676,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-02-21,2026-02-23,
+C-5678,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-02-24,2026-02-27,2026-03-03
+C-5679,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-02-24,2026-03-05,2026-03-13
+C-5680,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Perdida,2026-02-24,2026-02-28,
+C-5681,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-02-25,2026-03-02,
+C-5682,Boutique Lino y Sal,Comercio,Paola Buitrago,Perdida,2026-02-25,2026-03-02,
+C-5683,Hotel Boutique El Zaguán,Hotelería,Camila Saavedra,Perdida,2026-02-26,2026-02-28,
+C-5684,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-02-26,2026-02-28,2026-03-05
+C-5685,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-02-27,2026-03-02,
+C-5686,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2026-02-28,2026-03-02,2026-03-19
+C-5687,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-03-04,2026-03-05,
+C-5688,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-03-04,2026-03-09,
+C-5689,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2026-03-04,2026-03-07,
+C-5690,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-03-07,2026-03-13,2026-03-16
+C-5691,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-03-07,2026-03-10,
+C-5692,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2026-03-09,2026-03-19,
+C-5693,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-03-09,2026-03-13,2026-03-21
+C-5694,Colegio Cometa Mayor,Educación,Laura Quiroga,Aprobada,2026-03-10,2026-03-17,2026-04-07
+C-5695,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-03-10,2026-03-14,2026-03-27
+C-5696,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2026-03-11,2026-03-17,
+C-5697,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-03-12,2026-03-19,2026-03-31
+C-5698,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-03-13,2026-03-16,
+C-5699,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-03-13,2026-03-18,
+C-5700,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-03-13,2026-03-16,
+C-5701,Instituto Técnico Brújula,Educación,Paola Buitrago,Enviada,2026-03-13,2026-03-16,
+C-5702,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-03-14,2026-03-16,2026-03-24
+C-5703,Jardín Infantil Garabatos,Educación,Ricardo Chaparro,Perdida,2026-03-14,2026-03-25,
+C-5704,Farmacias Botiquín,Comercio,Laura Quiroga,Enviada,2026-03-14,2026-03-18,
+C-5705,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-03-16,2026-03-20,
+C-5706,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-03-16,2026-03-20,2026-03-31
+C-5707,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2026-03-17,2026-03-21,2026-03-28
+C-5708,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2026-03-17,2026-03-23,2026-03-31
+C-5709,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-03-18,2026-03-21,2026-04-07
+C-5710,Café Canela,Comercio,Laura Quiroga,Perdida,2026-03-18,2026-03-23,
+C-5711,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-03-19,2026-03-24,2026-03-25
+C-5712,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-03-19,2026-03-21,
+C-5713,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2026-03-20,2026-03-23,2026-03-31
+C-5714,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-03-21,2026-03-25,
+C-5715,Aseguradora Velamar,Oficina,Julián Cuéllar,Perdida,2026-03-23,2026-03-26,
+C-5716,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-03-23,2026-03-30,
+C-5717,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2026-03-26,2026-03-30,2026-04-15
+C-5718,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-03-26,2026-03-28,2026-04-11
+C-5719,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-03-27,2026-03-30,2026-04-14
+C-5720,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-03-28,2026-04-02,2026-04-14
+C-5721,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-03-30,2026-04-03,
+C-5722,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2026-03-30,2026-04-02,
+C-5723,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2026-03-30,2026-04-04,
+C-5724,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-03-30,2026-04-02,
+C-5725,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-03-31,2026-04-02,2026-04-11
+C-5726,Grupo Empresarial Montelirio,Oficina,Andrés Pinilla,Perdida,2026-03-31,2026-04-02,
+C-5727,Clínica Lumbre Nueva,Salud,Paola Buitrago,Perdida,2026-03-31,2026-04-06,
+C-5728,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-03-31,2026-04-04,2026-04-08
+C-5729,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-04-01,2026-04-04,2026-04-22
+C-5730,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2026-04-04,2026-04-13,
+C-5731,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2026-04-04,2026-04-08,2026-04-11
+C-5732,Liceo Valdeluna,Educación,Ricardo Chaparro,Perdida,2026-04-04,2026-04-06,
+C-5733,Cadena Tiendas La Plazuela,Comercio,Andrés Pinilla,Perdida,2026-04-06,2026-04-09,
+C-5734,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2026-04-06,2026-04-11,
+C-5735,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-04-06,2026-04-18,
+C-5736,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-04-06,2026-04-08,2026-04-18
+C-5737,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2026-04-09,2026-04-13,2026-05-09
+C-5738,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-04-10,2026-04-13,
+C-5739,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-04-10,2026-04-13,
+C-5740,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-04-10,2026-04-13,2026-04-16
+C-5741,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-04-10,2026-04-15,2026-04-30
+C-5742,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-04-10,2026-04-13,2026-04-21
+C-5743,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-04-11,2026-04-13,
+C-5744,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2026-04-13,2026-04-17,2026-05-09
+C-5745,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-04-13,2026-04-16,
+C-5746,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-04-13,2026-04-16,
+C-5747,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-04-13,2026-04-21,
+C-5748,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-04-13,2026-04-17,
+C-5749,Café Canela,Comercio,Andrés Pinilla,Perdida,2026-04-15,2026-04-17,
+C-5750,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-04-15,2026-04-20,2026-05-04
+C-5751,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-04-16,2026-04-20,
+C-5752,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-04-16,2026-04-29,
+C-5753,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-04-17,2026-04-20,2026-05-04
+C-5754,Colegio Cometa Mayor,Educación,Ricardo Chaparro,Perdida,2026-04-17,2026-04-20,
+C-5755,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-04-17,2026-04-22,2026-05-11
+C-5756,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-04-21,2026-04-24,
+C-5757,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-04-21,2026-04-27,
+C-5758,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2026-04-21,2026-04-27,2026-05-04
+C-5759,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-04-22,2026-04-23,
+C-5760,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Perdida,2026-04-22,2026-04-27,
+C-5761,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-04-24,2026-04-27,2026-05-11
+C-5762,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-04-24,2026-04-30,
+C-5763,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-04-25,2026-04-29,2026-05-07
+C-5764,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-04-25,2026-05-02,
+C-5765,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-04-27,2026-05-05,
+C-5766,Clínica Lumbre Nueva,Salud,Camila Saavedra,Aprobada,2026-04-28,2026-04-30,2026-06-05
+C-5767,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-04-28,2026-05-02,
+C-5768,Liceo Valdeluna,Educación,Ricardo Chaparro,Aprobada,2026-04-29,2026-05-08,2026-05-11
+C-5769,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2026-05-01,2026-05-07,2026-05-16
+C-5770,Hostería Las Luciérnagas,Hotelería,Andrés Pinilla,Perdida,2026-05-01,2026-05-09,
+C-5771,Firma Contable Olmedo y Asociados,Oficina,Laura Quiroga,Aprobada,2026-05-02,2026-05-05,2026-05-11
+C-5772,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-05-02,2026-05-11,2026-05-26
+C-5773,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2026-05-05,2026-05-09,
+C-5774,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-05-06,2026-05-11,
+C-5775,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-05-07,2026-05-13,2026-05-20
+C-5776,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-05-08,2026-05-13,
+C-5777,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-05-09,2026-05-14,2026-05-18
+C-5778,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-05-11,2026-05-14,
+C-5779,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-05-11,2026-05-18,
+C-5780,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-05-11,2026-05-16,2026-05-28
+C-5781,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-05-13,2026-05-16,2026-05-19
+C-5782,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-05-13,2026-05-19,
+C-5783,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-05-13,2026-05-18,
+C-5784,Fundación Universitaria Montejara,Educación,Camila Saavedra,Aprobada,2026-05-14,2026-05-25,2026-06-10
+C-5785,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-05-15,2026-05-18,2026-05-22
+C-5786,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-05-16,2026-05-21,2026-07-17
+C-5787,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-05-16,2026-05-25,
+C-5788,Café Canela,Comercio,Andrés Pinilla,Perdida,2026-05-19,2026-05-26,
+C-5789,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2026-05-19,2026-05-23,2026-06-20
+C-5790,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-05-19,2026-05-25,
+C-5791,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-05-20,2026-05-29,
+C-5792,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-05-21,2026-05-28,
+C-5793,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-05-21,2026-05-25,
+C-5794,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-05-22,2026-05-25,2026-06-04
+C-5795,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-05-23,2026-06-02,2026-06-08
+C-5796,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-05-25,2026-06-01,
+C-5797,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-05-25,2026-05-27,2026-06-08
+C-5798,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-05-25,2026-05-30,
+C-5799,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-05-25,2026-05-29,
+C-5800,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-05-26,2026-05-30,
+C-5801,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2026-05-26,2026-05-29,2026-06-02
+C-5802,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-05-26,2026-06-01,
+C-5803,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-05-26,2026-05-30,2026-06-08
+C-5804,Instituto Técnico Brújula,Educación,Andrés Pinilla,Perdida,2026-05-27,2026-06-01,
+C-5805,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-05-28,2026-06-01,
+C-5806,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-05-29,2026-06-02,2026-06-08
+C-5807,Farmacias Botiquín,Comercio,Paola Buitrago,Aprobada,2026-05-29,2026-06-02,2026-06-11
+C-5808,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-05-29,2026-06-01,2026-06-08
+C-5809,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-05-29,2026-06-02,2026-06-09
+C-5810,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-05-30,2026-06-04,2026-07-17
+C-5811,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-06-01,2026-06-04,
+C-5812,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-06-01,2026-06-04,
+C-5813,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-06-01,2026-06-04,2026-06-08
+C-5814,Colegio Cometa Mayor,Educación,Julián Cuéllar,Aprobada,2026-06-03,2026-06-08,2026-07-17
+C-5815,Supermercados Canasta Feliz,Comercio,Laura Quiroga,Perdida,2026-06-03,2026-06-09,
+C-5816,Café Canela,Comercio,Andrés Pinilla,Perdida,2026-06-04,2026-06-08,
+C-5817,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-06-04,2026-06-08,
+C-5818,Aseguradora Velamar,Oficina,Paola Buitrago,Enviada,2026-06-05,2026-06-08,
+C-5819,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-06-05,2026-06-13,
+C-5820,Liceo Valdeluna,Educación,Camila Saavedra,Perdida,2026-06-06,2026-06-13,
+C-5821,Colegio Cometa Mayor,Educación,Julián Cuéllar,Perdida,2026-06-08,2026-06-11,
+C-5822,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-06-08,2026-06-10,
+C-5823,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-06-08,2026-06-12,2026-06-16
+C-5824,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-06-09,2026-06-12,
+C-5825,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-06-10,2026-06-18,2026-07-03
+C-5826,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-06-11,2026-06-20,2026-07-09
+C-5827,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-06-12,2026-06-24,2026-06-26
+C-5828,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-06-12,2026-06-15,
+C-5829,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-06-12,2026-06-16,2026-06-26
+C-5830,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-06-13,2026-06-19,
+C-5831,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-06-16,2026-06-22,
+C-5832,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-06-17,2026-06-22,2026-07-03
+C-5833,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-06-17,2026-06-24,
+C-5834,Colegio Cometa Mayor,Educación,Andrés Pinilla,Aprobada,2026-06-19,2026-06-23,2026-07-03
+C-5835,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-06-19,2026-06-22,2026-07-06
+C-5836,Liceo Valdeluna,Educación,Ricardo Chaparro,Perdida,2026-06-20,2026-06-24,
+C-5837,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-06-20,2026-06-26,
+C-5838,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-06-20,2026-06-23,2026-07-09
+C-5839,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-06-22,2026-06-27,
+C-5840,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-06-22,2026-06-29,
+C-5841,Centro Médico Tornasol,Salud,Julián Cuéllar,Enviada,2026-06-23,2026-06-26,
+C-5842,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-06-23,2026-07-04,
+C-5843,Agencia Tinta Fresca,Oficina,Laura Quiroga,Aprobada,2026-06-24,2026-06-27,2026-06-29
+C-5844,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-06-25,2026-06-29,
+C-5845,Clínica Lumbre Nueva,Salud,Julián Cuéllar,Perdida,2026-06-25,2026-07-01,
+C-5846,Cadena Tiendas La Plazuela,Comercio,Laura Quiroga,Aprobada,2026-06-26,2026-06-29,2026-07-03
+C-5847,Supermercados Canasta Feliz,Comercio,Paola Buitrago,Perdida,2026-06-26,2026-07-03,
+C-5848,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-06-26,2026-07-01,2026-07-07
+C-5849,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-06-29,2026-07-01,2026-07-07
+C-5850,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-06-29,2026-07-03,
+C-5851,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2026-06-30,2026-07-04,
+C-5852,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-07-01,2026-07-13,
+C-5853,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-07-02,2026-07-06,2026-07-15
+C-5854,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-07-02,2026-07-06,
+C-5856,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2026-07-07,2026-07-13,2026-07-16
+C-5857,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-07-08,2026-07-13,
+C-5858,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-07-09,2026-07-13,2026-07-16
+C-5859,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Perdida,2026-07-10,2026-07-16,
+C-5860,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-07-10,2026-07-13,
+C-5861,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-07-10,2026-07-13,2026-07-20
+C-5862,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-07-10,2026-07-14,2026-07-20
+C-5863,Clínica Lumbre Nueva,Salud,Ricardo Chaparro,Perdida,2026-07-10,2026-07-16,
+C-5864,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-07-11,2026-07-14,2026-07-24
+C-5865,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-07-13,2026-07-20,2026-07-31
+C-5866,Odontología Sonrisa Amable,Salud,Laura Quiroga,Perdida,2026-07-13,2026-07-18,
+C-5867,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-07-13,2026-07-15,2026-07-27
+C-5868,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-07-13,2026-07-20,
+C-5869,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-07-14,2026-07-17,
+C-5870,Cadena Tiendas La Plazuela,Comercio,Ricardo Chaparro,Perdida,2026-07-14,2026-07-20,
+C-5871,Hotel Boutique El Zaguán,Hotelería,Laura Quiroga,Perdida,2026-07-14,2026-07-18,
+C-5872,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-07-15,2026-07-17,2026-07-23
+C-5873,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-07-16,2026-07-20,
+C-5874,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-07-17,2026-07-23,2026-07-27
+C-5875,Grupo Empresarial Montelirio,Oficina,Ricardo Chaparro,Perdida,2026-07-18,2026-07-21,
+C-5876,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-07-18,2026-07-21,
+C-5877,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-07-18,2026-07-20,2026-07-23
+C-5878,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-07-18,2026-07-21,
+C-5879,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-07-18,2026-07-28,
+C-5880,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-07-20,2026-07-24,2026-07-28
+C-5881,Colegio Cometa Mayor,Educación,Andrés Pinilla,Perdida,2026-07-20,2026-07-25,
+C-5882,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2026-07-21,2026-07-27,2026-08-03
+C-5883,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-07-23,2026-07-27,
+C-5884,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-07-24,2026-07-27,2026-08-12
+C-5885,Cadena Tiendas La Plazuela,Comercio,Julián Cuéllar,Aprobada,2026-07-25,2026-07-28,2026-08-11
+C-5886,Centro Empresarial Calle Nueve,Oficina,Andrés Pinilla,Perdida,2026-07-25,2026-07-29,
+C-5887,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-07-28,2026-08-01,2026-08-10
+C-5888,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-07-28,2026-08-05,
+C-5889,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Aprobada,2026-07-29,2026-08-03,2026-08-10
+C-5890,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-07-30,2026-08-04,2026-08-18
+C-5891,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-07-31,2026-08-06,
+C-5892,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-07-31,2026-08-04,
+C-5893,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-07-31,2026-08-04,2026-08-18
+C-5894,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-08-01,2026-08-04,
+C-5895,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-08-03,2026-08-07,
+C-5896,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-08-04,2026-08-10,
+C-5897,Aseguradora Velamar,Oficina,Andrés Pinilla,Perdida,2026-08-04,2026-08-06,
+C-5898,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-08-04,2026-08-12,
+C-5899,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Aprobada,2026-08-05,2026-08-10,2026-08-14
+C-5900,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-08-07,2026-08-12,2026-08-19
+C-5901,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-08-07,2026-08-10,2026-08-17
+C-5902,Boutique Lino y Sal,Comercio,Paola Buitrago,Perdida,2026-08-08,2026-08-11,
+C-5903,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-08-08,2026-08-10,2026-08-13
+C-5904,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-08-08,2026-08-13,
+C-5905,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-08-10,2026-08-18,
+C-5906,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-08-11,2026-08-17,
+C-5907,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-08-12,2026-08-19,
+C-5908,Colegio Cometa Mayor,Educación,Laura Quiroga,Aprobada,2026-08-13,2026-08-18,2026-08-21
+C-5909,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2026-08-13,2026-08-15,2026-08-18
+C-5910,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-08-13,2026-08-15,
+C-5911,Hotel Bruma Alta,Hotelería,Andrés Pinilla,Perdida,2026-08-14,2026-08-18,
+C-5912,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-08-15,2026-08-18,2026-08-25
+C-5913,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-08-17,2026-08-20,2026-09-08
+C-5914,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-08-18,2026-08-24,
+C-5915,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2026-08-19,2026-08-24,2026-08-29
+C-5916,Colegio Cometa Mayor,Educación,Laura Quiroga,Perdida,2026-08-19,2026-08-26,
+C-5917,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-08-20,2026-08-27,
+C-5918,Constructora Murallones,Oficina,Paola Buitrago,Aprobada,2026-08-20,2026-08-24,2026-08-29
+C-5919,Instituto Técnico Brújula,Educación,Ricardo Chaparro,Perdida,2026-08-20,2026-08-22,
+C-5920,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2026-08-20,2026-08-22,
+C-5921,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Perdida,2026-08-20,2026-08-27,
+C-5922,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2026-08-21,2026-08-24,2026-09-14
+C-5923,Colegio Cometa Mayor,Educación,Andrés Pinilla,Aprobada,2026-08-21,2026-08-27,2026-09-21
+C-5924,Constructora Murallones,Oficina,Andrés Pinilla,Perdida,2026-08-22,2026-08-24,
+C-5925,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-08-24,2026-08-27,
+C-5926,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-08-24,2026-08-31,2026-09-03
+C-5927,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-08-24,2026-08-29,
+C-5928,Clínica Lumbre Nueva,Salud,Laura Quiroga,Aprobada,2026-08-25,2026-08-29,2026-09-07
+C-5929,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-08-25,2026-08-29,
+C-5930,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Perdida,2026-08-26,2026-09-01,
+C-5931,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-08-26,2026-08-28,
+C-5932,Hotel Bruma Alta,Hotelería,Julián Cuéllar,Perdida,2026-08-26,2026-08-31,
+C-5933,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-08-28,2026-09-01,2026-09-21
+C-5934,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-08-28,2026-09-02,2026-09-10
+C-5935,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-08-29,2026-09-01,
+C-5936,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-08-29,2026-09-02,
+C-5937,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-08-31,2026-09-03,2026-09-09
+C-5938,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-09-02,2026-09-10,2026-09-21
+C-5939,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Aprobada,2026-09-02,2026-09-11,2026-09-16
+C-5940,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Aprobada,2026-09-02,2026-09-09,2026-09-29
+C-5941,Cooperativa Progresar,Oficina,Ricardo Chaparro,Perdida,2026-09-05,2026-09-08,
+C-5942,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-09-05,2026-09-07,
+C-5943,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-09-05,2026-09-08,2026-09-14
+C-5944,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-05,2026-09-10,
+C-5945,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-09-05,2026-09-11,2026-09-17
+C-5946,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-09-05,2026-09-08,
+C-5947,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-09-05,2026-09-09,
+C-5948,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-09-05,2026-09-11,2026-09-21
+C-5949,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-09-05,2026-09-09,
+C-5950,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-09-07,2026-09-09,
+C-5951,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2026-09-07,2026-09-10,2026-09-16
+C-5952,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-09-07,2026-09-09,
+C-5953,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-09-07,2026-09-11,
+C-5954,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-09-08,2026-09-11,
+C-5955,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-09-08,2026-09-14,2026-10-02
+C-5956,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2026-09-10,2026-09-14,2026-09-22
+C-5957,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-09-10,2026-09-14,
+C-5958,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2026-09-10,2026-09-14,
+C-5959,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-11,2026-09-14,
+C-5960,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-09-12,2026-09-16,2026-09-23
+C-5961,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-09-14,2026-09-17,
+C-5962,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-09-14,2026-09-19,2026-09-23
+C-5963,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2026-09-15,2026-09-19,2026-10-12
+C-5964,Constructora Murallones,Oficina,Camila Saavedra,Aprobada,2026-09-16,2026-09-21,2026-09-26
+C-5965,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-09-16,2026-09-21,
+C-5966,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-09-17,2026-09-21,2026-10-03
+C-5967,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-09-18,2026-09-24,
+C-5968,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-18,2026-09-28,
+C-5969,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-09-19,2026-09-24,
+C-5970,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-09-19,2026-09-25,2026-10-12
+C-5971,Jardín Infantil Garabatos,Educación,Camila Saavedra,Perdida,2026-09-19,2026-10-01,
+C-5972,Clínica Lumbre Nueva,Salud,Camila Saavedra,Aprobada,2026-09-21,2026-09-25,2026-09-28
+C-5973,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-09-21,2026-09-26,2026-09-29
+C-5974,Hotel Bruma Alta,Hotelería,Laura Quiroga,Perdida,2026-09-21,2026-09-25,
+C-5975,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-21,2026-09-24,
+C-5976,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-09-21,2026-09-24,2026-09-29
+C-5977,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2026-09-22,2026-09-28,2026-10-07
+C-5978,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-23,2026-09-28,
+C-5979,IPS Valdemora,Salud,Ricardo Chaparro,Perdida,2026-09-23,2026-09-28,
+C-5980,Hotel Bruma Alta,Hotelería,Laura Quiroga,Enviada,2026-09-23,2026-09-26,
+C-5981,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2026-09-24,2026-09-30,2026-10-05
+C-5982,Cooperativa Progresar,Oficina,Laura Quiroga,Perdida,2026-09-24,2026-09-28,
+C-5983,Colegio Cometa Mayor,Educación,Paola Buitrago,Perdida,2026-09-25,2026-09-29,
+C-5984,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Perdida,2026-09-25,2026-09-28,
+C-5985,Hotel Bruma Alta,Hotelería,Camila Saavedra,Perdida,2026-09-25,2026-10-03,
+C-5986,Liceo Valdeluna,Educación,Julián Cuéllar,Aprobada,2026-09-25,2026-09-28,2026-10-05
+C-5987,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-09-26,2026-10-01,2026-10-15
+C-5988,Centro Médico Tornasol,Salud,Ricardo Chaparro,Perdida,2026-09-26,2026-10-09,
+C-5989,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-09-26,2026-09-29,
+C-5990,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-09-26,2026-10-03,2026-10-19
+C-5991,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Aprobada,2026-09-28,2026-10-01,2026-10-07
+C-5992,Grupo Empresarial Montelirio,Oficina,Laura Quiroga,Perdida,2026-09-28,2026-10-02,
+C-5993,Jardín Infantil Garabatos,Educación,Camila Saavedra,Aprobada,2026-09-29,2026-10-02,2026-10-21
+C-5994,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-09-29,2026-10-05,
+C-5995,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-09-30,2026-10-01,
+C-5996,Liceo Valdeluna,Educación,Andrés Pinilla,Aprobada,2026-09-30,2026-10-05,2026-10-20
+C-5997,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-09-30,2026-10-05,2026-10-13
+C-5998,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Perdida,2026-09-30,2026-10-02,
+C-5999,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-09-30,2026-10-06,
+C-6000,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Perdida,2026-10-01,2026-10-05,
+C-6001,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-10-01,2026-10-03,2026-10-12
+C-6002,Liceo Valdeluna,Educación,Andrés Pinilla,Perdida,2026-10-01,2026-10-12,
+C-6003,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Perdida,2026-10-02,2026-10-07,
+C-6004,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-10-02,2026-10-05,
+C-6005,Aparta Hotel Nogalia,Hotelería,Paola Buitrago,Aprobada,2026-10-03,2026-10-05,2026-10-10
+C-6006,Aseguradora Velamar,Oficina,Paola Buitrago,Perdida,2026-10-03,2026-10-06,
+C-6007,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-10-03,2026-10-09,
+C-6008,Firma Contable Olmedo y Asociados,Oficina,Paola Buitrago,Aprobada,2026-10-03,2026-10-06,2026-10-12
+C-6009,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-10-05,2026-10-09,2026-10-19
+C-6010,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-10-05,2026-10-12,
+C-6011,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-10-06,2026-10-09,
+C-6012,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-10-06,2026-10-08,2026-10-21
+C-6013,Centro Médico Tornasol,Salud,Julián Cuéllar,Aprobada,2026-10-07,2026-10-10,2026-10-20
+C-6014,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Enviada,2026-10-07,2026-10-09,
+C-6015,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-10-07,2026-10-12,2026-10-21
+C-6016,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-10-08,2026-10-12,2026-10-16
+C-6017,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-10-08,2026-10-22,
+C-6018,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-10-08,2026-10-13,2026-10-23
+C-6019,Jardín Infantil Garabatos,Educación,Ricardo Chaparro,Perdida,2026-10-08,2026-10-13,
+C-6020,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Perdida,2026-10-08,2026-10-12,
+C-6021,Centro Empresarial Calle Nueve,Oficina,Julián Cuéllar,Perdida,2026-10-08,2026-10-12,
+C-6022,Cadena Tiendas La Plazuela,Comercio,Ricardo Chaparro,Enviada,2026-10-09,2026-10-12,
+C-6023,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-10-09,2026-10-12,
+C-6024,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2026-10-09,2026-10-14,2026-10-22
+C-6025,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-10-10,2026-10-14,
+C-6026,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-10-12,2026-10-16,2026-10-21
+C-6027,Cooperativa Progresar,Oficina,Laura Quiroga,Aprobada,2026-10-12,2026-10-14,2026-10-19
+C-6028,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-10-13,2026-10-19,
+C-6029,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-10-13,2026-10-19,
+C-6030,Centro Médico Tornasol,Salud,Julián Cuéllar,Perdida,2026-10-14,2026-10-17,
+C-6031,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-10-14,2026-10-19,2026-10-21
+C-6032,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Enviada,2026-10-14,2026-10-22,
+C-6033,Instituto Técnico Brújula,Educación,Paola Buitrago,Perdida,2026-10-14,2026-10-17,
+C-6034,Hostería Las Luciérnagas,Hotelería,Laura Quiroga,Perdida,2026-10-14,2026-10-19,
+C-6035,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Enviada,2026-10-16,2026-10-23,
+C-6036,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Aprobada,2026-10-16,2026-10-24,2026-10-31
+C-6037,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-10-16,2026-10-19,
+C-6038,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Aprobada,2026-10-16,2026-10-19,2026-10-24
+C-6039,Hotel Bruma Alta,Hotelería,Julián Cuéllar,Perdida,2026-10-16,2026-10-19,
+C-6040,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-10-17,2026-10-21,2026-10-29
+C-6041,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-10-17,2026-10-22,2026-10-30
+C-6042,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Perdida,2026-10-17,2026-10-21,
+C-6043,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Perdida,2026-10-19,2026-10-23,
+C-6044,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-10-19,2026-10-24,2026-10-30
+C-6045,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-10-19,2026-11-02,2026-11-06
+C-6046,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Perdida,2026-10-20,2026-10-27,
+C-6047,Aseguradora Velamar,Oficina,Camila Saavedra,Perdida,2026-10-20,2026-10-27,
+C-6048,Hotel Bruma Alta,Hotelería,Laura Quiroga,Aprobada,2026-10-20,2026-10-23,2026-11-09
+C-6049,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2026-10-21,2026-10-26,
+C-6050,Centro Médico Tornasol,Salud,Julián Cuéllar,Enviada,2026-10-21,2026-10-28,
+C-6051,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Enviada,2026-10-21,2026-10-24,
+C-6052,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-10-21,2026-10-24,2026-11-04
+C-6053,Laboratorio Clínico Prisma,Salud,Ricardo Chaparro,Enviada,2026-10-22,2026-10-26,
+C-6054,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Aprobada,2026-10-23,2026-10-28,2026-11-03
+C-6055,Café Canela,Comercio,Andrés Pinilla,Enviada,2026-10-24,2026-10-29,
+C-6056,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-10-26,2026-10-30,2026-11-25
+C-6057,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Perdida,2026-10-26,2026-10-29,
+C-6058,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-10-26,2026-10-28,
+C-6059,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Enviada,2026-10-27,2026-10-31,
+C-6060,Clínica Lumbre Nueva,Salud,Julián Cuéllar,Perdida,2026-10-27,2026-11-03,
+C-6061,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Aprobada,2026-10-27,2026-11-04,2026-11-10
+C-6062,Café Canela,Comercio,Andrés Pinilla,Aprobada,2026-10-27,2026-10-28,2026-11-12
+C-6063,Instituto Técnico Brújula,Educación,Paola Buitrago,Aprobada,2026-10-28,2026-11-02,2026-11-05
+C-6064,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-10-28,2026-11-02,
+C-6065,Hotel Bruma Alta,Hotelería,Laura Quiroga,Enviada,2026-10-28,2026-10-31,
+C-6066,Liceo Valdeluna,Educación,Andrés Pinilla,Enviada,2026-10-28,2026-11-02,
+C-6067,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Enviada,2026-10-29,2026-11-02,
+C-6068,Jardín Infantil Garabatos,Educación,Camila Saavedra,Enviada,2026-10-29,2026-11-03,
+C-6069,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-10-31,2026-11-04,2026-11-11
+C-6070,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-10-31,2026-11-04,
+C-6071,Café Canela,Comercio,Julián Cuéllar,Enviada,2026-10-31,2026-11-03,
+C-6072,IPS Valdemora,Salud,Camila Saavedra,Perdida,2026-10-31,2026-11-05,
+C-6073,Aseguradora Velamar,Oficina,Paola Buitrago,Aprobada,2026-10-31,2026-11-03,2026-11-04
+C-6074,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-02,2026-11-07,
+C-6075,Agencia Tinta Fresca,Oficina,Julián Cuéllar,Enviada,2026-11-02,2026-11-04,
+C-6076,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Enviada,2026-11-02,2026-11-04,
+C-6077,Hotel Bruma Alta,Hotelería,Ricardo Chaparro,Aprobada,2026-11-02,2026-11-05,2026-11-13
+C-6078,Farmacias Botiquín,Comercio,Laura Quiroga,Aprobada,2026-11-03,2026-11-06,2026-11-23
+C-6079,Cooperativa Progresar,Oficina,Laura Quiroga,Enviada,2026-11-03,2026-11-05,
+C-6080,Hotel Bruma Alta,Hotelería,Paola Buitrago,Enviada,2026-11-03,2026-11-16,
+C-6081,Laboratorio Clínico Prisma,Salud,Camila Saavedra,Aprobada,2026-11-04,2026-11-06,2026-11-17
+C-6082,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-11-04,2026-11-09,2026-11-24
+C-6083,Clínica Lumbre Nueva,Salud,Julián Cuéllar,Enviada,2026-11-04,2026-11-06,
+C-6084,Colegio Cometa Mayor,Educación,Laura Quiroga,Aprobada,2026-11-05,2026-11-10,2026-11-19
+C-6085,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Aprobada,2026-11-05,2026-11-11,2026-11-17
+C-6086,Farmacias Botiquín,Comercio,Laura Quiroga,Enviada,2026-11-05,2026-11-10,
+C-6087,Centro Médico Tornasol,Salud,Julián Cuéllar,Enviada,2026-11-05,2026-11-10,
+C-6088,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-11-06,2026-11-09,2026-11-16
+C-6089,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Enviada,2026-11-06,2026-11-11,
+C-6090,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-06,2026-11-09,
+C-6091,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-06,2026-11-11,
+C-6092,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-06,2026-11-09,
+C-6093,Colegio Cometa Mayor,Educación,Paola Buitrago,Aprobada,2026-11-07,2026-11-10,2026-11-11
+C-6094,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2026-11-07,2026-11-09,
+C-6095,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Enviada,2026-11-09,2026-11-13,
+C-6096,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Aprobada,2026-11-09,2026-11-14,2026-11-21
+C-6097,Clínica Lumbre Nueva,Salud,Julián Cuéllar,Enviada,2026-11-10,2026-11-18,
+C-6098,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Enviada,2026-11-11,2026-11-16,
+C-6099,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Enviada,2026-11-11,2026-11-16,
+C-6100,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Aprobada,2026-11-11,2026-11-14,2026-11-21
+C-6101,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Enviada,2026-11-11,2026-11-16,
+C-6102,Centro Médico Tornasol,Salud,Julián Cuéllar,Enviada,2026-11-12,2026-11-24,
+C-6103,Constructora Murallones,Oficina,Andrés Pinilla,Aprobada,2026-11-12,2026-11-17,2026-11-23
+C-6104,Colegio Cometa Mayor,Educación,Laura Quiroga,Enviada,2026-11-13,2026-11-17,
+C-6105,Constructora Murallones,Oficina,Andrés Pinilla,Enviada,2026-11-13,2026-11-16,
+C-6106,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Aprobada,2026-11-14,2026-11-17,2026-11-23
+C-6107,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2026-11-14,2026-11-16,
+C-6108,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Enviada,2026-11-14,2026-11-18,
+C-6109,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-11-14,2026-11-17,
+C-6110,Centro Médico Tornasol,Salud,Andrés Pinilla,Enviada,2026-11-16,2026-11-19,
+C-6111,Liceo Valdeluna,Educación,Ricardo Chaparro,Enviada,2026-11-16,2026-11-19,
+C-6112,Hotel Boutique El Zaguán,Hotelería,Andrés Pinilla,Enviada,2026-11-16,2026-11-20,
+C-6113,Liceo Valdeluna,Educación,Andrés Pinilla,Enviada,2026-11-17,2026-11-20,
+C-6114,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Aprobada,2026-11-17,2026-11-20,2026-11-27
+C-6115,Firma Contable Olmedo y Asociados,Oficina,Ricardo Chaparro,Enviada,2026-11-18,2026-11-24,
+C-6116,Grupo Empresarial Montelirio,Oficina,Julián Cuéllar,Enviada,2026-11-18,2026-11-25,
+C-6117,Aseguradora Velamar,Oficina,Paola Buitrago,Enviada,2026-11-18,2026-11-23,
+C-6118,Hotel Arroyuelo,Hotelería,Ricardo Chaparro,Enviada,2026-11-18,2026-11-23,
+C-6119,Hotel Bruma Alta,Hotelería,Paola Buitrago,Enviada,2026-11-18,2026-11-20,
+C-6120,Liceo Valdeluna,Educación,Andrés Pinilla,Enviada,2026-11-18,2026-11-21,
+C-6121,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Enviada,2026-11-19,2026-11-21,
+C-6122,Farmacias Botiquín,Comercio,Laura Quiroga,Enviada,2026-11-19,2026-11-23,
+C-6123,Hotel Bruma Alta,Hotelería,Laura Quiroga,Enviada,2026-11-19,2026-11-24,
+C-6124,Centro Empresarial Calle Nueve,Oficina,Camila Saavedra,Enviada,2026-11-20,2026-11-21,
+C-6125,Hotel Bruma Alta,Hotelería,Julián Cuéllar,Enviada,2026-11-20,2026-11-23,
+C-6126,Boutique Lino y Sal,Comercio,Julián Cuéllar,Enviada,2026-11-20,2026-11-23,
+C-6127,Café Canela,Comercio,Andrés Pinilla,Enviada,2026-11-20,2026-11-30,
+C-6128,Jardín Infantil Garabatos,Educación,Laura Quiroga,Enviada,2026-11-21,2026-11-23,
+C-6129,Supermercados Canasta Feliz,Comercio,Ricardo Chaparro,Enviada,2026-11-21,2026-11-25,
+C-6130,Farmacias Botiquín,Comercio,Laura Quiroga,Enviada,2026-11-21,2026-11-26,
+C-6131,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Enviada,2026-11-21,2026-11-26,
+C-6132,Hotel Bruma Alta,Hotelería,Laura Quiroga,Enviada,2026-11-21,2026-11-27,
+C-6133,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-23,2026-11-26,
+C-6134,Liceo Valdeluna,Educación,Andrés Pinilla,Enviada,2026-11-23,2026-11-24,
+C-6135,Cooperativa Progresar,Oficina,Laura Quiroga,Enviada,2026-11-23,2026-11-30,
+C-6136,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-11-23,2026-11-30,
+C-6137,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-11-24,2026-11-26,
+C-6138,Instituto Técnico Brújula,Educación,Paola Buitrago,En elaboración,2026-11-24,,
+C-6139,Fundación Universitaria Montejara,Educación,Julián Cuéllar,En elaboración,2026-11-24,,
+C-6140,Clínica Lumbre Nueva,Salud,Andrés Pinilla,Enviada,2026-11-25,2026-11-28,
+C-6141,Fundación Universitaria Montejara,Educación,Julián Cuéllar,Enviada,2026-11-25,2026-11-30,
+C-6142,Hotel Bruma Alta,Hotelería,Laura Quiroga,En elaboración,2026-11-25,,
+C-6143,Colegio Cometa Mayor,Educación,Paola Buitrago,Enviada,2026-11-25,2026-11-27,
+C-6144,Colegio Cometa Mayor,Educación,Laura Quiroga,Enviada,2026-11-25,2026-11-28,
+C-6145,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,Enviada,2026-11-26,2026-11-28,
+C-6146,Constructora Murallones,Oficina,Paola Buitrago,Enviada,2026-11-26,2026-11-30,
+C-6147,Hotel Bruma Alta,Hotelería,Laura Quiroga,En elaboración,2026-11-26,,
+C-6148,Agencia Tinta Fresca,Oficina,Julián Cuéllar,En elaboración,2026-11-27,,
+C-6149,Constructora Murallones,Oficina,Andrés Pinilla,Enviada,2026-11-27,2026-11-30,
+C-6150,Cooperativa Progresar,Oficina,Laura Quiroga,En elaboración,2026-11-27,,
+C-6151,Cadena Tiendas La Plazuela,Comercio,Camila Saavedra,En elaboración,2026-11-28,,
+C-6152,Farmacias Botiquín,Comercio,Camila Saavedra,En elaboración,2026-11-30,,

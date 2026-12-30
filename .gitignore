@@ -1,0 +1,11 @@
+# Estado local de Power BI Desktop
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/editorSettings.json
+
+# Python
+__pycache__/
+.pytest_cache/
+
+# Base simulada: se vuelve a crear con datos/generar_datos.py
+datos/sistemas.db
